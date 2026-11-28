@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Penzion.exe" version="1.0.2.6" publicKeyToken="f4def137e9d2f8d2" language="neutral" processorArchitecture="x86" type="win32" />
+  <description asmv2:iconFile="Penzion.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Penzion" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+    <commandLine file="Penzion.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="antlr.runtime.dll" size="106496">
+      <assemblyIdentity name="antlr.runtime" version="2.7.6.2" publicKeyToken="1790BA318EBC5D56" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>lsw3xqZSVrYhy1Js+QY3iZGVkks=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="DDay.Collections.dll" size="24576">
+      <assemblyIdentity name="DDay.Collections" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>paygn8v1E5DMEqFsnhcpTvbWBoo=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="DDay.iCal.dll" size="181760">
+      <assemblyIdentity name="DDay.iCal" version="1.0.2.575" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>L7ZJ4MEy+l7v/UbWG3k+zGIwD5E=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Penzion.exe" size="8184320">
+      <assemblyIdentity name="Penzion" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>ka7P8UCewX/piszYuLotoM/7JuQ=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="DataPenzion.mdb" size="1769472" writeableType="applicationData">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>HbLji4gi2duhT0/3rNn/r6C38Xg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Penzion.exe.config" size="1006">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>bboaZP7UNqnAdHRFO9GKn8Y5GR4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Penzion.ico" size="51262">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>hUGrh5Ay93QzuD3pWsDfHQSWNik=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=JAN-PC\Honza" issuerKeyHash="28d630630a1f83c4fa3d4cd6a64c296a242b4593" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>tYwHGopBH60jeTaTN+kzDxmb61k=</DigestValue></Reference></SignedInfo><SignatureValue>jTXSB7+kDWJD44JGdqxPAcq7D3L9Vd9vGVdTXoC9IaWfBfyxjN3t4dAqmcCAMuMdRmYLIBbFfD11sbfRqKbGeJ5HP3psPag+1/lrBSGeSBFr9HOmNot08KM+uCiq+ekqRah1coli1yXimqLZjem0rxt7CEhrZKMBIaWc1N0wlPE=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>qewnHwreytUxui4DrtfijIA3Oe3n6bBcGEkqn8GC4x9s2QW1jaryb7jDjWi9/MU9B4roO2RSO6UGV5sX09wK05xexDVZ0OHqaukGnCmkFDaCxPTdH0uv46tyAQDEbpBRUZoElsl/WG36Vinw388QbB3dLM+mrEzVFyAzkR9/CwU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="59eb9b190f33e93793367923ad1f418a1a078cb5" Description="" Url=""><as:assemblyIdentity name="Penzion.exe" version="1.0.2.6" publicKeyToken="f4def137e9d2f8d2" language="neutral" processorArchitecture="x86" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=JAN-PC\Honza</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>Gu96ESGBebG9tBcwue8M+zVdryw=</DigestValue></Reference></SignedInfo><SignatureValue>Vn4xSTI2Pqdbe68fzBEnmq+hIQa2iiBKWGgsQiHXZamTvY9Iv6iFgUODLId2hqo79Tz0e3U1vxmnEtUMWJGb4U6C7LSQLqQZpK9Kh5hYizhKcAdBZTG8DS+0pSbx4L3zqerM7/MrmdaRkvN26LjbwJYte8m0IGEkbwYY03F7V64=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>qewnHwreytUxui4DrtfijIA3Oe3n6bBcGEkqn8GC4x9s2QW1jaryb7jDjWi9/MU9B4roO2RSO6UGV5sX09wK05xexDVZ0OHqaukGnCmkFDaCxPTdH0uv46tyAQDEbpBRUZoElsl/WG36Vinw388QbB3dLM+mrEzVFyAzkR9/CwU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIByTCCATKgAwIBAgIQTLr4mSvGRJFMM8uVjEjuHzANBgkqhkiG9w0BAQUFADAjMSEwHwYDVQQDHhgASgBBAE4ALQBQAEMAXABIAG8AbgB6AGEwHhcNMTQwNDIzMjEyNDIwWhcNMTUwNDI0MDMyNDIwWjAjMSEwHwYDVQQDHhgASgBBAE4ALQBQAEMAXABIAG8AbgB6AGEwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAKnsJx8K3srVMbouA67X4oyANznt5+mwXBhJKp/BguMfbNkFtY2q8m+4w41ovfzFPQeK6DtkUjulBlebF9PcCtOcXsQ1WdDh6mrpBpwppBQ2gsT03R9Lr+OrcgEAxG6QUVGaBJbJf1ht+lYp8N/PEGwd3SzPpqxM1RcgM5EffwsFAgMBAAEwDQYJKoZIhvcNAQEFBQADgYEAiK0qX8lln91UDMQVsifKFuy+6BnZo9VpsOAv8BzostBx5YNTZU8j6oBwYryxPaWKFKZxNYQl8xchyzhKWcB9KC6s+JZ9CuadHQTB7qP8FqatvQTfwCzTkMqwmBFgeMZWp8dXqsOCXBgf9wfFGnjdbWT93481sNyVYORk+pMFK7c=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

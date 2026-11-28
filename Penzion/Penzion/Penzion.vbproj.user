@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectView>ProjectFiles</ProjectView>
+    <PublishUrlHistory>G:\Můj disk\Penzion Team Folder\Penzion\|C:\Users\Jan\OneDrive\Dokumenty\Visual Studio 2026\Penzion\|C:\Users\Honza\Dropbox\Penzion\Publish\|C:\Users\Honza\Dropbox\Penzion Team Folder\Publish\|C:\Users\Honza\Dropbox\Penzion Team Files\Publish\</PublishUrlHistory>
+    <InstallUrlHistory>\\localhost\Users\Honza\Qsync\DataPenzion\Publish\|http://localhost/Penzion/|http://93.99.64.117:8080/Public/Penzion/Publish/|http://93.99.64.117:8028/Public/Penzion/Publish/|http://93.99.64.117:21/Public/Penzion/Publish/</InstallUrlHistory>
+    <SupportUrlHistory />
+    <UpdateUrlHistory>http://127.0.0.1/P:/|http://localhost/C:/Users/Honza/Qsync/DataPenzion/Publish/|http://93.99.64.117:8080/Public/Penzion/Publish/|http://93.99.64.117:8028/Qsync/DataPenzion/Publish/|http://93.99.64.117:8028/Public/Penzion/Publish/</UpdateUrlHistory>
+    <BootstrapperUrlHistory />
+    <ErrorReportUrlHistory />
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+</Project>

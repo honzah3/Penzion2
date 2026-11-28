@@ -1,0 +1,1367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeAnalysis.FxCopAnalyzers.2.9.6\build\Microsoft.CodeAnalysis.FxCopAnalyzers.props" Condition="Exists('..\packages\Microsoft.CodeAnalysis.FxCopAnalyzers.2.9.6\build\Microsoft.CodeAnalysis.FxCopAnalyzers.props')" />
+  <Import Project="..\packages\Microsoft.NetFramework.Analyzers.2.9.6\build\Microsoft.NetFramework.Analyzers.props" Condition="Exists('..\packages\Microsoft.NetFramework.Analyzers.2.9.6\build\Microsoft.NetFramework.Analyzers.props')" />
+  <Import Project="..\packages\Microsoft.NetCore.Analyzers.2.9.6\build\Microsoft.NetCore.Analyzers.props" Condition="Exists('..\packages\Microsoft.NetCore.Analyzers.2.9.6\build\Microsoft.NetCore.Analyzers.props')" />
+  <Import Project="..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\build\Microsoft.CodeQuality.Analyzers.props" Condition="Exists('..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\build\Microsoft.CodeQuality.Analyzers.props')" />
+  <Import Project="..\packages\Microsoft.CodeAnalysis.VersionCheckAnalyzer.2.9.6\build\Microsoft.CodeAnalysis.VersionCheckAnalyzer.props" Condition="Exists('..\packages\Microsoft.CodeAnalysis.VersionCheckAnalyzer.2.9.6\build\Microsoft.CodeAnalysis.VersionCheckAnalyzer.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4361FD63-A776-42A5-A937-001CC5856213}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>WindowsApplication1.My.MyApplication</StartupObject>
+    <RootNamespace>WindowsApplication1</RootNamespace>
+    <AssemblyName>Penzion</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>G:\Můj disk\Penzion Team Folder\Penzion\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Background</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>false</MapFileExtensions>
+    <UpdateUrl>http://127.0.0.1/P:/</UpdateUrl>
+    <ProductName>Penzion</ProductName>
+    <PublisherName>Jan Hirsch</PublisherName>
+    <SuiteName>Jan Hirsch</SuiteName>
+    <WebPage>publish.htm</WebPage>
+    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
+    <ApplicationRevision>2573</ApplicationRevision>
+    <ApplicationVersion>1.17.3.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Penzion.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Penzion.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Penzion.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>3D90FF7E25F2D1720A4698C9CB14BAEF02373A5D</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>
+    </ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>Penzion_1_TemporaryKey.pfx</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DocumentationFile>Penzion.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DocumentationFile>Penzion.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DDay.Collections">
+      <HintPath>bin\Release\DDay.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="DDay.iCal">
+      <HintPath>bin\Release\DDay.iCal.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5.1\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="ADODB" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="CenikCelaBudova.Designer.vb">
+      <DependentUpon>CenikCelaBudova.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CenikCelaBudova.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CenikyUbytovani.Designer.vb">
+      <DependentUpon>CenikyUbytovani.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CenikyUbytovani.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CenikyVyber.Designer.vb">
+      <DependentUpon>CenikyVyber.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CenikyVyber.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePassword.Designer.vb">
+      <DependentUpon>ChangePassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administrace2.Designer.vb">
+      <DependentUpon>Administrace2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administrace2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administrace1.Designer.vb">
+      <DependentUpon>Administrace1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administrace1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ciselniky.Designer.vb">
+      <DependentUpon>Ciselniky.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Ciselniky.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataPenzionDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataPenzionDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataPenzionDataSet.vb">
+      <DependentUpon>DataPenzionDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DatumStatistikaZdroju.Designer.vb">
+      <DependentUpon>DatumStatistikaZdroju.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DatumStatistikaZdroju.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CenikStravovani.Designer.vb">
+      <DependentUpon>CenikStravovani.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CenikStravovani.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Budovy.Designer.vb">
+      <DependentUpon>Budovy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Budovy.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FiltrDatumKontrolaObsazeni.Designer.vb">
+      <DependentUpon>FiltrDatumKontrolaObsazeni.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FiltrDatumKontrolaObsazeni.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CenikSluzeb.Designer.vb">
+      <DependentUpon>CenikSluzeb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CenikSluzeb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpObjednavka.Designer.vb">
+      <DependentUpon>HelpObjednavka.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpObjednavka.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JednotnaCenaUbytovani.Designer.vb">
+      <DependentUpon>JednotnaCenaUbytovani.vb</DependentUpon>
+    </Compile>
+    <Compile Include="JednotnaCenaUbytovani.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MailSMTP.Designer.vb">
+      <DependentUpon>MailSMTP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MailSMTP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModConnectData.vb" />
+    <Compile Include="ModFont.vb" />
+    <Compile Include="ModSaveData.vb" />
+    <Compile Include="ModBindingSource.vb" />
+    <Compile Include="ModuleExit.vb" />
+    <Compile Include="ModuleObjednavkaPristup.vb" />
+    <Compile Include="ModuleObjednavkaZdroje.vb" />
+    <Compile Include="ModuleUbytovaciKnihaKontrola.vb" />
+    <Compile Include="ModuleZmenaFontu.vb" />
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="ObjednavkaZdrojePocet.Designer.vb">
+      <DependentUpon>ObjednavkaZdrojePocet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ObjednavkaZdrojePocet.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Porovnani.Designer.vb">
+      <DependentUpon>Porovnani.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Porovnani.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MailNastaveniPolozek.Designer.vb">
+      <DependentUpon>MailNastaveniPolozek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MailNastaveniPolozek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontrolaPotvrzeniObjednavky.Designer.vb">
+      <DependentUpon>KontrolaPotvrzeniObjednavky.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontrolaPotvrzeniObjednavky.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logy.Designer.vb">
+      <DependentUpon>Logy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logy.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mail.Designer.vb">
+      <DependentUpon>Mail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Mail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MailVyber.Designer.vb">
+      <DependentUpon>MailVyber.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MailVyber.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleNavratovyKod.vb" />
+    <Compile Include="ModulePorovnaniUkZak.vb" />
+    <Compile Include="ModuleProject.vb" />
+    <Compile Include="ModuleVyberObjednavek.vb" />
+    <Compile Include="PrintObjednavka.Designer.vb">
+      <DependentUpon>PrintObjednavka.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintObjednavka.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintProPokojskou.Designer.vb">
+      <DependentUpon>PrintProPokojskou.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintProPokojskou.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintProtokolNK.Designer.vb">
+      <DependentUpon>PrintProtokolNK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintProtokolNK.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintUbytovaciKnihaKontrola.Designer.vb">
+      <DependentUpon>PrintUbytovaciKnihaKontrola.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintUbytovaciKnihaKontrola.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontrolniSestavy.Designer.vb">
+      <DependentUpon>KontrolniSestavy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontrolniSestavy.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintRekapitulaceObjednavek.Designer.vb">
+      <DependentUpon>PrintRekapitulaceObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintRekapitulaceObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProtokolNK.Designer.vb">
+      <DependentUpon>ProtokolNK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProtokolNK.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProtokolZmen.Designer.vb">
+      <DependentUpon>ProtokolZmen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProtokolZmen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProtokolZmenPopisZmen.Designer.vb">
+      <DependentUpon>ProtokolZmenPopisZmen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProtokolZmenPopisZmen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisLogQry.Designer.vb">
+      <DependentUpon>ServisLogQry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisLogQry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeznamUbytovanych.Designer.vb">
+      <DependentUpon>SeznamUbytovanych.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SeznamUbytovanych.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisStatistika.Designer.vb">
+      <DependentUpon>ServisStatistika.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisStatistika.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StatistickyVykaz.Designer.vb">
+      <DependentUpon>StatistickyVykaz.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StatistickyVykaz.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemovaZprava1.Designer.vb">
+      <DependentUpon>SystemovaZprava1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SystemovaZprava1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemovaZprava2.Designer.vb">
+      <DependentUpon>SystemovaZprava2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SystemovaZprava2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemovaZprava3.Designer.vb">
+      <DependentUpon>SystemovaZprava3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SystemovaZprava3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemovaZprava4.Designer.vb">
+      <DependentUpon>SystemovaZprava4.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SystemovaZprava4.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UbytovaciKniha.Designer.vb">
+      <DependentUpon>UbytovaciKniha.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKniha.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UbytovaciKnihaNastaveni.Designer.vb">
+      <DependentUpon>UbytovaciKnihaNastaveni.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKnihaNastaveni.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UbytovaciKnihaKontrola.Designer.vb">
+      <DependentUpon>UbytovaciKnihaKontrola.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKnihaKontrola.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UbytovaciKnihaObjednavkaVyber.Designer.vb">
+      <DependentUpon>UbytovaciKnihaObjednavkaVyber.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKnihaObjednavkaVyber.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UbytovaciKnihaVyber.Designer.vb">
+      <DependentUpon>UbytovaciKnihaVyber.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKnihaVyber.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PSC.Designer.vb">
+      <DependentUpon>PSC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PSC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgressBar.Designer.vb">
+      <DependentUpon>ProgressBar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProgressBar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintUbytovaciKniha.Designer.vb">
+      <DependentUpon>PrintUbytovaciKniha.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintUbytovaciKniha.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisUbytovaciKniha.Designer.vb">
+      <DependentUpon>ServisUbytovaciKniha.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisUbytovaciKniha.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModulePrehledObjednavek.vb" />
+    <Compile Include="ModulePSC.vb" />
+    <Compile Include="UbytovaciKnihaZapis.Designer.vb">
+      <DependentUpon>UbytovaciKnihaZapis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UbytovaciKnihaZapis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Konstanty.Designer.vb">
+      <DependentUpon>Konstanty.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Konstanty.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleUbytovaciKniha.vb" />
+    <Compile Include="ModuleText.vb" />
+    <Compile Include="ModuleUpozorneni.vb" />
+    <Compile Include="ServisPlatbySouhrn.Designer.vb">
+      <DependentUpon>ServisPlatbySouhrn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisPlatbySouhrn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisPlatbyPoPokojich.Designer.vb">
+      <DependentUpon>ServisPlatbyPoPokojich.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisPlatbyPoPokojich.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisObsazenost.Designer.vb">
+      <DependentUpon>ServisObsazenost.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisObsazenost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleGraf.vb" />
+    <Compile Include="ObsazenostGraf.Designer.vb">
+      <DependentUpon>ObsazenostGraf.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ObsazenostGraf.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisObjednavka.Designer.vb">
+      <DependentUpon>ServisObjednavka.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisObjednavka.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Servis.Designer.vb">
+      <DependentUpon>Servis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Servis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServisZakaznik.Designer.vb">
+      <DependentUpon>ServisZakaznik.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisZakaznik.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintPodrobnyPrehledObjednavek.Designer.vb">
+      <DependentUpon>PrintPodrobnyPrehledObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintPodrobnyPrehledObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpKontrolaDat.Designer.vb">
+      <DependentUpon>HelpKontrolaDat.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpKontrolaDat.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintKontrolaDat.Designer.vb">
+      <DependentUpon>PrintKontrolaDat.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintKontrolaDat.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontrolaDatCelkova.Designer.vb">
+      <DependentUpon>KontrolaDatCelkova.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontrolaDatCelkova.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StatistikaSuma327.Designer.vb">
+      <DependentUpon>StatistikaSuma327.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StatistikaSuma327.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormExit.Designer.vb">
+      <DependentUpon>FormExit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormExit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FiltrDatumVyberObjednavek.Designer.vb">
+      <DependentUpon>FiltrDatumVyberObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FiltrDatumVyberObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintStatistika.Designer.vb">
+      <DependentUpon>PrintStatistika.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintStatistika.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintPrehledTrzeb.Designer.vb">
+      <DependentUpon>PrintPrehledTrzeb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintPrehledTrzeb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintKontrolaPokoju.Designer.vb">
+      <DependentUpon>PrintKontrolaPokoju.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintKontrolaPokoju.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pomocny.Designer.vb">
+      <DependentUpon>Pomocny.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Pomocny.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintUcty.Designer.vb">
+      <DependentUpon>PrintUcty.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintUcty.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InfoPrintDialog.Designer.vb">
+      <DependentUpon>InfoPrintDialog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="InfoPrintDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InfoPrint.Designer.vb">
+      <DependentUpon>InfoPrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="InfoPrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintPrehledObjednavek.Designer.vb">
+      <DependentUpon>PrintPrehledObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrintPrehledObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TrzbyPrehled.Designer.vb">
+      <DependentUpon>TrzbyPrehled.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TrzbyPrehled.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontrolaPokoju.Designer.vb">
+      <DependentUpon>KontrolaPokoju.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontrolaPokoju.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpZakaznici.Designer.vb">
+      <DependentUpon>HelpZakaznici.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpZakaznici.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpPlatby.Designer.vb">
+      <DependentUpon>HelpPlatby.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpPlatby.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpObsazeniPokoju.Designer.vb">
+      <DependentUpon>HelpObsazeniPokoju.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpObsazeniPokoju.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelpPrehledObjednavek.Designer.vb">
+      <DependentUpon>HelpPrehledObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HelpPrehledObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleTrzby.vb" />
+    <Compile Include="ModuleKontrolaObsazeniPokoju.vb" />
+    <Compile Include="ModuleTisk.vb" />
+    <Compile Include="StatistikaSuma.Designer.vb">
+      <DependentUpon>StatistikaSuma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StatistikaSuma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZakaznikPrehled.Designer.vb">
+      <DependentUpon>ZakaznikPrehled.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ZakaznikPrehled.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontrolaDat.Designer.vb">
+      <DependentUpon>KontrolaDat.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontrolaDat.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleKontrola.vb" />
+    <Compile Include="Trzby.Designer.vb">
+      <DependentUpon>Trzby.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Trzby.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TypPokoje.Designer.vb">
+      <DependentUpon>TypPokoje.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TypPokoje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleStatistika.vb" />
+    <Compile Include="Statistika.Designer.vb">
+      <DependentUpon>Statistika.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Statistika.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Obnova.Designer.vb">
+      <DependentUpon>Obnova.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Obnova.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OProgramu.Designer.vb">
+      <DependentUpon>OProgramu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="OProgramu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prepinace.Designer.vb">
+      <DependentUpon>Prepinace.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Prepinace.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZalohaKoduProjektu.Designer.vb">
+      <DependentUpon>ZalohaKoduProjektu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ZalohaKoduProjektu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZpusobUhrady.Designer.vb">
+      <DependentUpon>ZpusobUhrady.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ZpusobUhrady.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZakaznikKategorie.Designer.vb">
+      <DependentUpon>ZakaznikKategorie.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ZakaznikKategorie.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KontaktniUdaje.Designer.vb">
+      <DependentUpon>KontaktniUdaje.vb</DependentUpon>
+    </Compile>
+    <Compile Include="KontaktniUdaje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prava.Designer.vb">
+      <DependentUpon>Prava.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Prava.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PlacenoKomu.Designer.vb">
+      <DependentUpon>PlacenoKomu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PlacenoKomu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Komunikace.Designer.vb">
+      <DependentUpon>Komunikace.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Komunikace.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleCalendar.vb" />
+    <Compile Include="Pokoje.Designer.vb">
+      <DependentUpon>Pokoje.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Pokoje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleObsazenePokoje.vb" />
+    <Compile Include="ZalohaObnova.Designer.vb">
+      <DependentUpon>ZalohaObnova.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ZalohaObnova.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleZaloha.vb" />
+    <Compile Include="Platby.Designer.vb">
+      <DependentUpon>Platby.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Platby.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PlatbyPoPokojich.Designer.vb">
+      <DependentUpon>PlatbyPoPokojich.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PlatbyPoPokojich.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModulePlatby.vb" />
+    <Compile Include="Obsazenost.Designer.vb">
+      <DependentUpon>Obsazenost.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Obsazenost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogZaznam.Designer.vb">
+      <DependentUpon>LogZaznam.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LogZaznam.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Objednavka.Designer.vb">
+      <DependentUpon>Objednavka.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Objednavka.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleRights.vb" />
+    <Compile Include="UserRights.Designer.vb">
+      <DependentUpon>UserRights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UserRights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.vb">
+      <DependentUpon>LoginForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuleConstants.vb" />
+    <Compile Include="ModuleLog.vb" />
+    <Compile Include="Sluzby.Designer.vb">
+      <DependentUpon>Sluzby.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Sluzby.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Poznamka.Designer.vb">
+      <DependentUpon>Poznamka.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Poznamka.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Zakaznik.Designer.vb">
+      <DependentUpon>Zakaznik.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Zakaznik.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Zeme.Designer.vb">
+      <DependentUpon>Zeme.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Zeme.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrehledObjednavek.Designer.vb">
+      <DependentUpon>PrehledObjednavek.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PrehledObjednavek.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Administrace1.resx">
+      <DependentUpon>Administrace1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Budovy.resx">
+      <DependentUpon>Budovy.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CenikCelaBudova.resx">
+      <DependentUpon>CenikCelaBudova.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CenikSluzeb.resx">
+      <DependentUpon>CenikSluzeb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CenikyUbytovani.resx">
+      <DependentUpon>CenikyUbytovani.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CenikyVyber.resx">
+      <DependentUpon>CenikyVyber.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangePassword.resx">
+      <DependentUpon>ChangePassword.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administrace2.resx">
+      <DependentUpon>Administrace2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ciselniky.resx">
+      <DependentUpon>Ciselniky.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DatumStatistikaZdroju.resx">
+      <DependentUpon>DatumStatistikaZdroju.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CenikStravovani.resx">
+      <DependentUpon>CenikStravovani.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FiltrDatumKontrolaObsazeni.resx">
+      <DependentUpon>FiltrDatumKontrolaObsazeni.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpObjednavka.resx">
+      <DependentUpon>HelpObjednavka.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JednotnaCenaUbytovani.resx">
+      <DependentUpon>JednotnaCenaUbytovani.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontrolaPotvrzeniObjednavky.resx">
+      <DependentUpon>KontrolaPotvrzeniObjednavky.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontrolniSestavy.resx">
+      <DependentUpon>KontrolniSestavy.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logy.resx">
+      <DependentUpon>Logy.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mail.resx">
+      <DependentUpon>Mail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MailNastaveniPolozek.resx">
+      <DependentUpon>MailNastaveniPolozek.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MailSMTP.resx">
+      <DependentUpon>MailSMTP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MailVyber.resx">
+      <DependentUpon>MailVyber.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ObjednavkaZdrojePocet.resx">
+      <DependentUpon>ObjednavkaZdrojePocet.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Porovnani.resx">
+      <DependentUpon>Porovnani.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintObjednavka.resx">
+      <DependentUpon>PrintObjednavka.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintProPokojskou.resx">
+      <DependentUpon>PrintProPokojskou.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintProtokolNK.resx">
+      <DependentUpon>PrintProtokolNK.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintRekapitulaceObjednavek.resx">
+      <DependentUpon>PrintRekapitulaceObjednavek.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintUbytovaciKnihaKontrola.resx">
+      <DependentUpon>PrintUbytovaciKnihaKontrola.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProtokolNK.resx">
+      <DependentUpon>ProtokolNK.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProtokolZmen.resx">
+      <DependentUpon>ProtokolZmen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProtokolZmenPopisZmen.resx">
+      <DependentUpon>ProtokolZmenPopisZmen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisLogQry.resx">
+      <DependentUpon>ServisLogQry.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisStatistika.resx">
+      <DependentUpon>ServisStatistika.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeznamUbytovanych.resx">
+      <DependentUpon>SeznamUbytovanych.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatistickyVykaz.resx">
+      <DependentUpon>StatistickyVykaz.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemovaZprava1.resx">
+      <DependentUpon>SystemovaZprava1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemovaZprava2.resx">
+      <DependentUpon>SystemovaZprava2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemovaZprava3.resx">
+      <DependentUpon>SystemovaZprava3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemovaZprava4.resx">
+      <DependentUpon>SystemovaZprava4.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKniha.resx">
+      <DependentUpon>UbytovaciKniha.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKnihaNastaveni.resx">
+      <DependentUpon>UbytovaciKnihaNastaveni.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProgressBar.resx">
+      <DependentUpon>ProgressBar.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PSC.resx">
+      <DependentUpon>PSC.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Konstanty.resx">
+      <DependentUpon>Konstanty.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintUbytovaciKniha.resx">
+      <DependentUpon>PrintUbytovaciKniha.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisObsazenost.resx">
+      <DependentUpon>ServisObsazenost.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpKontrolaDat.resx">
+      <DependentUpon>HelpKontrolaDat.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ObsazenostGraf.resx">
+      <DependentUpon>ObsazenostGraf.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintKontrolaDat.resx">
+      <DependentUpon>PrintKontrolaDat.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontrolaDatCelkova.resx">
+      <DependentUpon>KontrolaDatCelkova.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormExit.resx">
+      <DependentUpon>FormExit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FiltrDatumVyberObjednavek.resx">
+      <DependentUpon>FiltrDatumVyberObjednavek.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pomocny.resx">
+      <DependentUpon>Pomocny.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InfoPrint.resx">
+      <DependentUpon>InfoPrint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InfoPrintDialog.resx">
+      <DependentUpon>InfoPrintDialog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontrolaPokoju.resx">
+      <DependentUpon>KontrolaPokoju.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpObsazeniPokoju.resx">
+      <DependentUpon>HelpObsazeniPokoju.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpPlatby.resx">
+      <DependentUpon>HelpPlatby.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpPrehledObjednavek.resx">
+      <DependentUpon>HelpPrehledObjednavek.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelpZakaznici.resx">
+      <DependentUpon>HelpZakaznici.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintStatistika.resx">
+      <DependentUpon>PrintStatistika.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintPodrobnyPrehledObjednavek.resx">
+      <DependentUpon>PrintPodrobnyPrehledObjednavek.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintUcty.resx">
+      <DependentUpon>PrintUcty.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintKontrolaPokoju.resx">
+      <DependentUpon>PrintKontrolaPokoju.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintPrehledObjednavek.resx">
+      <DependentUpon>PrintPrehledObjednavek.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintPrehledTrzeb.resx">
+      <DependentUpon>PrintPrehledTrzeb.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Servis.resx">
+      <DependentUpon>Servis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisObjednavka.resx">
+      <DependentUpon>ServisObjednavka.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisPlatbyPoPokojich.resx">
+      <DependentUpon>ServisPlatbyPoPokojich.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisPlatbySouhrn.resx">
+      <DependentUpon>ServisPlatbySouhrn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisUbytovaciKniha.resx">
+      <DependentUpon>ServisUbytovaciKniha.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisZakaznik.resx">
+      <DependentUpon>ServisZakaznik.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatistikaSuma.resx">
+      <DependentUpon>StatistikaSuma.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontrolaDat.resx">
+      <DependentUpon>KontrolaDat.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatistikaSuma327.resx">
+      <DependentUpon>StatistikaSuma327.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trzby.resx">
+      <DependentUpon>Trzby.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TrzbyPrehled.resx">
+      <DependentUpon>TrzbyPrehled.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TypPokoje.resx">
+      <DependentUpon>TypPokoje.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistika.resx">
+      <DependentUpon>Statistika.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OProgramu.resx">
+      <DependentUpon>OProgramu.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Komunikace.resx">
+      <DependentUpon>Komunikace.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PlacenoKomu.resx">
+      <DependentUpon>PlacenoKomu.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pokoje.resx">
+      <DependentUpon>Pokoje.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Platby.resx">
+      <DependentUpon>Platby.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PlatbyPoPokojich.resx">
+      <DependentUpon>PlatbyPoPokojich.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Obsazenost.resx">
+      <DependentUpon>Obsazenost.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogZaznam.resx">
+      <DependentUpon>LogZaznam.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Objednavka.resx">
+      <DependentUpon>Objednavka.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prava.resx">
+      <DependentUpon>Prava.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KontaktniUdaje.resx">
+      <DependentUpon>KontaktniUdaje.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prepinace.resx">
+      <DependentUpon>Prepinace.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKnihaKontrola.resx">
+      <DependentUpon>UbytovaciKnihaKontrola.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKnihaObjednavkaVyber.resx">
+      <DependentUpon>UbytovaciKnihaObjednavkaVyber.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKnihaZapis.resx">
+      <DependentUpon>UbytovaciKnihaZapis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UbytovaciKnihaVyber.resx">
+      <DependentUpon>UbytovaciKnihaVyber.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRights.resx">
+      <DependentUpon>UserRights.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sluzby.resx">
+      <DependentUpon>Sluzby.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Poznamka.resx">
+      <DependentUpon>Poznamka.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrehledObjednavek.resx">
+      <DependentUpon>PrehledObjednavek.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Zakaznik.resx">
+      <DependentUpon>Zakaznik.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZakaznikKategorie.resx">
+      <DependentUpon>ZakaznikKategorie.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Obnova.resx">
+      <DependentUpon>Obnova.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZakaznikPrehled.resx">
+      <DependentUpon>ZakaznikPrehled.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZalohaKoduProjektu.resx">
+      <DependentUpon>ZalohaKoduProjektu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZalohaObnova.resx">
+      <DependentUpon>ZalohaObnova.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Zeme.resx">
+      <DependentUpon>Zeme.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZpusobUhrady.resx">
+      <DependentUpon>ZpusobUhrady.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataPenzionDataSet.xsc">
+      <DependentUpon>DataPenzionDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DataPenzionDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataPenzionDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataPenzionDataSet.xss">
+      <DependentUpon>DataPenzionDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="mujklic.pfx" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Penzion_1_TemporaryKey.pfx" />
+    <None Include="vb_key.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Penzion.ico" />
+    <None Include="Resources\logo.jpg" />
+    <None Include="Resources\Penzion3.jpg" />
+    <None Include="Resources\Penzion.JPG" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 a x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{B691E011-1797-432E-907A-4D8C69339129}</Guid>
+      <VersionMajor>6</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Analyzer Include="..\packages\Microsoft.CodeAnalysis.VersionCheckAnalyzer.2.9.6\analyzers\dotnet\Microsoft.CodeAnalysis.VersionCheckAnalyzer.dll" />
+    <Analyzer Include="..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\analyzers\dotnet\vb\Humanizer.dll" />
+    <Analyzer Include="..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.CodeQuality.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.CodeQuality.VisualBasic.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetCore.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.NetCore.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetCore.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.NetCore.VisualBasic.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetFramework.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.NetFramework.Analyzers.dll" />
+    <Analyzer Include="..\packages\Microsoft.NetFramework.Analyzers.2.9.6\analyzers\dotnet\vb\Microsoft.NetFramework.VisualBasic.Analyzers.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Tenhle projekt odkazuje na balíčky NuGet, které nejsou v tomhle počítači k dispozici. Když je chcete stáhnout, použijte funkci obnovení balíčků NuGet.  Další informace najdete na adrese http://go.microsoft.com/fwlink/?LinkID=322105. Chybějícím souborem je soubor {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeAnalysis.VersionCheckAnalyzer.2.9.6\build\Microsoft.CodeAnalysis.VersionCheckAnalyzer.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeAnalysis.VersionCheckAnalyzer.2.9.6\build\Microsoft.CodeAnalysis.VersionCheckAnalyzer.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\build\Microsoft.CodeQuality.Analyzers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeQuality.Analyzers.2.9.6\build\Microsoft.CodeQuality.Analyzers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.NetCore.Analyzers.2.9.6\build\Microsoft.NetCore.Analyzers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.NetCore.Analyzers.2.9.6\build\Microsoft.NetCore.Analyzers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.NetFramework.Analyzers.2.9.6\build\Microsoft.NetFramework.Analyzers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.NetFramework.Analyzers.2.9.6\build\Microsoft.NetFramework.Analyzers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeAnalysis.FxCopAnalyzers.2.9.6\build\Microsoft.CodeAnalysis.FxCopAnalyzers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeAnalysis.FxCopAnalyzers.2.9.6\build\Microsoft.CodeAnalysis.FxCopAnalyzers.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
