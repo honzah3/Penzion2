@@ -516,6 +516,7 @@ Public Class LoginForm
 
             If IsDBNull(bsPrepinace.Current("PrihlasenyUzivatel")) Then
                 bsPrepinace.Current("PrihlasenyUzivatel") = ""
+                bsPrepinace.EndEdit()
                 Call UlozZmenyBS("tblPrepinace", bsPrepinace)
             End If
 
