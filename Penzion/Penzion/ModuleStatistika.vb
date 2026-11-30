@@ -1053,9 +1053,10 @@ Module ModuleStatistika
 
                 Case 12
                     Call subLog("STATISTICKÝ VÝKAZ - Zpracován statistický výkaz pro budovy 1 a 2", "", "")
-
+                    Call subCopyToDiskGoogle()
                 Case 3
                     Call subLog("STATISTICKÝ VÝKAZ - Zpracován statistický výkaz pro budovu 3", "", "")
+                    Call subCopyToDiskGoogle()
 
             End Select
 
@@ -1066,7 +1067,7 @@ Module ModuleStatistika
             My.Forms.Statistika.ProgressBar1.Visible = False
             MsgBox(Err.Description, MsgBoxStyle.Critical, System.Reflection.MethodBase.GetCurrentMethod.ReflectedType.Name & "_" & System.Reflection.MethodBase.GetCurrentMethod.Name)
             Call subLog("STATISTICKÝ VÝKAZ - statistický výkaz nebyl zpracován", "", "")
-
+            Call subCopyToDiskGoogle()
         End Try
     End Sub
 

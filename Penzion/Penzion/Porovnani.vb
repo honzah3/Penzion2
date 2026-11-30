@@ -31,6 +31,7 @@
             Me.Label1.Visible = False
             Me.ButtonDoplneni.Enabled = False
             Call subLog("UBYTOVACÍ KNIHA - porovnání UK a Zak, všechna data jsou aktuální. Zkontrolováno " & strZkontrolovanoUK & " záznamů.", "", "")
+            Call subCopyToDiskGoogle()
             MsgBox("Všechna data jsou aktuální." & vbCrLf & "Zkontrolováno " & strZkontrolovanoUK & " záznamů v UK.", MsgBoxStyle.Information, "Systémová zpráva")
         Else
             Me.Label1.Visible = True

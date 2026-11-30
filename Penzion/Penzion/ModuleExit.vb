@@ -13,6 +13,7 @@
             Call endCalendar()
 
             Call subLog("KONEC PROGRAMU - vynucený konec programu CTRL+DEL", "", "")
+            Call subCopyToDiskGoogle()
 
             Application.ExitThread()
             Application.Exit()

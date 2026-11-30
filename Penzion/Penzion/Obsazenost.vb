@@ -564,7 +564,9 @@
             cn.Close()
 
 
+
             Call subLog("OBSAZENOST (" & strJmenoLog & ") smazání pokoje - číslo: " & strOldPokoj, strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             ' Porovnání počtu ubytovaných na pokojích (obsazenost) s celkovým požadavkem na ubytování v tblObjednavka 
             ' Message o výsledku Kontroly počtu ubytovaných
@@ -615,7 +617,7 @@
             StrJmenoLog=fncJmenoZakaznika(strZak)
 
             Call subLog("OBSAZENOST (" & strJmenoLog & ") přidání pokoje", "", "")
-
+            Call subCopyToDiskGoogle()
 
         Catch ex As Exception
             MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
@@ -760,9 +762,11 @@
 
                         If strOldPokoj = 0 Then
                             Call subLog("OBSAZENOST (" & strJmenoLog & ") nový pokoj - číslo: " & strNewPokoj, strObj, strZak)
+                            Call subCopyToDiskGoogle()
                         Else
                             If strOldPokoj <> strNewPokoj Then
                                 Call subLog("OBSAZENOST (" & strJmenoLog & ") změna čísla pokoje - z: " & strOldPokoj & "   na: " & strNewPokoj, strObj, strZak)
+                                Call subCopyToDiskGoogle()
                             End If
                         End If
 
@@ -771,36 +775,43 @@
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Počet přistýlek - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 3
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Počet nocí - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 4
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Dospělí - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 5
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Děti 6-15 - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 6
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Děti 2-6 - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 7
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") Děti 0-2 - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     Case 8
                         strFilter = "ID=" & Me.TblObsazenostDataGridView(0, strCisloRadku).Value
                         rsPok.Filter = strFilter
                         strOldPokoj = rsPok.Fields("CisloPokoje").Value
                         Call subLog("OBSAZENOST (" & strJmenoLog & ", čís. pokoje " & strOldPokoj & ") změna Pes - z: " & strOld & "   na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                 End Select
             End If
 
@@ -919,6 +930,7 @@
                     Me.TblObsazenostDataGridView.Rows.RemoveAt(strRadekObsazenost)
 
                     Call subLog("OBSAZENOST (" & strJmenoLog & ") smazání pokoje - číslo: " & strOldPokoj, strObj, strZak)
+                    Call subCopyToDiskGoogle()
 
                     ' Porovnání počtu ubytovaných na pokojích (obsazenost) s celkovým požadavkem na ubytování v tblObjednavka 
                     ' Message o výsledku Kontroly počtu ubytovaných
@@ -1061,6 +1073,7 @@
 
             ' Zápis do logu
             Call subLog("OBSAZENOST (" & strJmenoLog & ") rychlé vyplnění Budova 1", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             ' Message o výsledku Kontroly počtu ubytovaných
             Call subKontrolaPoctuUbytovanych(strMessageObsazeniPokoju)
@@ -1119,6 +1132,7 @@
 
             ' Zápis do logu
             Call subLog("OBSAZENOST (" & strJmenoLog & ") rychlé vyplnění Budova 2", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             ' Message o výsledku Kontroly počtu ubytovaných
             Call subKontrolaPoctuUbytovanych(strMessageObsazeniPokoju)
@@ -1176,6 +1190,7 @@
 
             ' Zápis do logu
             Call subLog("OBSAZENOST (" & strJmenoLog & ") rychlé vyplnění Budova 3", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             ' Message o výsledku Kontroly počtu ubytovaných
             Call subKontrolaPoctuUbytovanych(strMessageObsazeniPokoju)
@@ -1238,6 +1253,7 @@
             Loop
 
             Call subLog("OBSAZENOST (" & strJmenoLog & ") Hromadné smazání pokojů", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             ' Porovnání počtu ubytovaných na pokojích (obsazenost) s celkovým požadavkem na ubytování v tblObjednavka 
             ' Message o výsledku Kontroly počtu ubytovaných
@@ -1621,6 +1637,7 @@
                         strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") oprava položky Budova v Ubytovací knize - z " & strBudovaUK & " na 1", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If
@@ -1649,6 +1666,7 @@
                         StrJmenoLog=fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 1", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If
@@ -1666,6 +1684,7 @@
                         strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") oprava položky Budova v Ubytovací knize - z " & strBudovaUK & " na 2", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If
@@ -1694,6 +1713,7 @@
                         StrJmenoLog=fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 2", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If
@@ -1711,6 +1731,7 @@
                         strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") oprava položky Budova v Ubytovací knize - z " & strBudovaUK & " na 3", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If
@@ -1739,6 +1760,7 @@
                         StrJmenoLog=fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 3", strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetOpravenychZaznamu = strPocetOpravenychZaznamu + 1
                     End If
                 End If

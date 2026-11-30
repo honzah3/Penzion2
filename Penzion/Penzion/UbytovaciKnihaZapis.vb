@@ -128,6 +128,7 @@ Public Class UbytovaciKnihaZapis
                         If strPoznamka.Contains("Doplněno z Ubytovací knihy") = False Then
                             Dim strZakaznik As String = rsZak.Fields("Prijmeni").Value & " " & rsZak.Fields("Jmeno").Value
                             Call subLog("UBYTOVACÍ KNIHA - nelze měnit údaje zákazníka " & strZakaznik, strObj, strZak)
+                            Call subCopyToDiskGoogle()
                             MsgBox("Nelze měnit jméno zákazníka uvedené v Objednávkách." & vbCrLf & "Doplňte jména ubytovaných pro tuto objednávku a potom" & vbCrLf & "řádek se jménem zákazníka, např. je-li to název firmy, smažte." & vbCrLf & vbCrLf & "Pokud potřebujete změnit údaje objednávajícíhozákazníka," & vbCrLf & "přejděte do okna Zákazníci.", MsgBoxStyle.Critical, "Systémová zpráva")
                             e.Cancel = True
                             Exit Sub
@@ -136,6 +137,7 @@ Public Class UbytovaciKnihaZapis
                         ' Poznámka neobsahuje žádnýtext
                         Dim strZakaznik As String = rsZak.Fields("Prijmeni").Value & " " & rsZak.Fields("Jmeno").Value
                         Call subLog("UBYTOVACÍ KNIHA - nelze měnit údaje zákazníka " & strZakaznik, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         MsgBox("Nelze měnit jméno zákazníka uvedené v Objednávkách." & vbCrLf & "Doplňte jména ubytovaných pro tuto objednávku a potom" & vbCrLf & "řádek se jménem zákazníka, např. je-li to název firmy, smažte." & vbCrLf & vbCrLf & "Pokud potřebujete změnit údaje objednávajícího zákazníka," & vbCrLf & "přejděte do okna Zákazníci.", MsgBoxStyle.Critical, "Systémová zpráva")
                         e.Cancel = True
                         Exit Sub
@@ -160,6 +162,7 @@ Public Class UbytovaciKnihaZapis
                 ' Když se JEDNÁ o nový záznam (je poslední v tabulce)
                 If e.ColumnIndex <= 1 Then
                     Call subLog("UBYTOVACÍ KNIHA (" & strJmenoLog & ") - nový záznam", strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
             End If
 
@@ -319,6 +322,7 @@ Public Class UbytovaciKnihaZapis
                     Dim strJmenoOpraveneho As String = TblUbytovaciKnihaDataGridView(0, e.RowIndex).Value & " " & TblUbytovaciKnihaDataGridView(1, e.RowIndex).Value
 
                     Call subLog("UBYTOVACÍ KNIHA (" & strJmenoLog & "):  - změna u " & strJmenoOpraveneho & " - " & strNazevSloupce & " z: " & strBeginEdit & " - na: " & strEndEdit, strObj, strZak)
+                    Call subCopyToDiskGoogle()
 
                     If e.ColumnIndex <= 6 And strIDZak > 0 Then
                         Dim strIDZakUK As String = Me.TblUbytovaciKnihaDataGridView(12, e.RowIndex).Value
@@ -348,6 +352,7 @@ Public Class UbytovaciKnihaZapis
                         StrJmenoLog=fncJmenoZakaznika(strZak)
 
                         Call subLog("UBYTOVACÍ KNIHA (" & strJmenoLog & "):  - změna " & strNazevSloupce & " z: " & strBeginEdit & " - na: " & strEndEdit, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 Else
                     ' Pouze pro další ubytované - Když se JEDNÁ o nový záznam (je poslední v tabulce)
@@ -359,6 +364,7 @@ Public Class UbytovaciKnihaZapis
                         StrJmenoLog=fncJmenoZakaznika(strZak)
 
                         Call subLog("UBYTOVACÍ KNIHA - nový záznam : " & strJmenoLog, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
             End If
@@ -394,6 +400,7 @@ Public Class UbytovaciKnihaZapis
             Dim strVymazaneJmeno As String = Me.TblUbytovaciKnihaDataGridView(0, strRadekUbytovaciKniha).Value & " " & Me.TblUbytovaciKnihaDataGridView(1, strRadekUbytovaciKniha).Value
 
             Call subLog("UBYTOVACÍ KNIHA (" & strJmenoLog & "): - vymazání záznamu  " & strVymazaneJmeno, strObj, strZak)
+            Call subCopyToDiskGoogle()
 
         Catch ex As Exception
             MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)

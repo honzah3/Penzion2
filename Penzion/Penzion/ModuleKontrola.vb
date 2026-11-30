@@ -120,6 +120,7 @@
                 strZak = ""
 
                 Call subLog("CELKOVÁ KONTROLA DAT bez závad, celkem zkontrolováno " & strPocetObjednavek & " objednávek.", "", "")
+                Call subCopyToDiskGoogle()
 
                 MsgBox("Kontrola dat bez závad." & vbCrLf & "Celkem zkontrolováno " & strPocetObjednavek & " objednávek.", MsgBoxStyle.Information, "Kontrola dat")
                 My.Forms.KontrolaDat.ButtonVysledekKontroly.Visible = False
@@ -130,6 +131,7 @@
                 strObj = ""
                 strZak = ""
                 Call subLog("CELKOVÁ KONTROLA DAT - při kontrole dat byly nalezeny chyby.", "", "")
+                Call subCopyToDiskGoogle()
 
                 MsgBox("Při kontrole dat byly nalezeny chyby!" & vbCrLf & vbCrLf & "Podrobnosti naleznete v tabulce Výsledek kontroly dat." & vbCrLf & "Celkem zkontrolováno " & strPocetObjednavek & " objednávek.", MsgBoxStyle.Critical, "Kontrola dat")
                 My.Forms.KontrolaDat.ButtonVysledekKontroly.Visible = True
@@ -1673,6 +1675,7 @@
                     For Each delId As Integer In toDelete
                         cn.Execute("DELETE FROM tblZakaznik WHERE ID=" & delId)
                         Call subLog("ZÁKAZNÍK - vymazání duplicity " & PrijmeniZakaznika & " " & JmenoZakaznika, "", delId)
+                        Call subCopyToDiskGoogle()
                     Next
                 End If
 
@@ -1799,6 +1802,7 @@
                 ' Smazat a zapsat do logu včetně jména
                 cn.Execute("DELETE FROM tblZakaznik WHERE ID=" & delId)
                 Call subLog("ZÁKAZNÍK - vymazání duplicity " & sPrijmeni & " " & sJmeno & " ID=" & delId, "", delId)
+                Call subCopyToDiskGoogle()
 
                 ' Aktualizovat ProgressBar
                 If strRezimOpravyChybKontrolyDat = False Then
@@ -2221,6 +2225,7 @@
                     Call subZapisKontrola(strObj, strJmenoZakaznika, strDatFltOd, strDatFltDo, "K Objednávce číslo " & strObj & " není zapsána Obsazenost (viz Logy).", strZak)
 
                     Call subLog("REFERENČNÍ INTEGRITA - k objednávce číslo " & strObj & " není zapsána Obsazenost", strObj, strZak)
+                    Call subCopyToDiskGoogle()
 
                     strFilterPlatby = "ID_Objednavka=" & strIDObjednavky
                     rsPla.Filter = strFilterPlatby
@@ -2234,6 +2239,7 @@
                         strPlatbySmazane = strPlatbySmazane + 1
 
                         Call subLog("REFERENČNÍ INTEGRITA - smazána platba v tblPlatby", strObj, strZak)
+                        Call subCopyToDiskGoogle()
 
                         rsPla.MoveNext()
                     Loop
@@ -2243,6 +2249,7 @@
                         strPlatbySmazane = strPlatbySmazane + 1
 
                         Call subLog("REFERENČNÍ INTEGRITA - smazána platba v tblPlatbyZaUbytovani", strObj, strZak)
+                        Call subCopyToDiskGoogle()
 
                         rsPlaZaUbyt.MoveNext()
                     Loop
@@ -2252,6 +2259,7 @@
                         strPlatbySmazaneSouhrn = strPlatbySmazaneSouhrn + 1
 
                         Call subLog("REFERENČNÍ INTEGRITA - smazána platba v tblPlatbyZaUbytovaniSouhrn", strObj, strZak)
+                        Call subCopyToDiskGoogle()
 
                         rsPlaZaUbytSou.MoveNext()
                     Loop

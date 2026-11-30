@@ -140,6 +140,7 @@
                     strZak = rsUK.Fields("ID_Zakaznik").Value
                     rsUK.Delete()
                     Call subLog("UBYTOVACÍ KNIHA vyčištění tabulky - smazán záznam s číslem objednávky " & strObj, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                     strPocetSmazanychZaznamu = strPocetSmazanychZaznamu + 1
                 End If
 
@@ -161,6 +162,7 @@
 
                             rsUK.Delete()
                             Call subLog("UBYTOVACÍ KNIHA vyčištění tabulky - smazán záznam s číslem objednávky " & strObj, strObj, strZak)
+                            Call subCopyToDiskGoogle()
                             strPocetSmazanychZaznamu = strPocetSmazanychZaznamu + 1
                         End If
                     Else
@@ -172,6 +174,7 @@
 
                         rsUK.Delete()
                         Call subLog("UBYTOVACÍ KNIHA vyčištění tabulky - smazán záznam s číslem objednávky " & strObj, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         strPocetSmazanychZaznamu = strPocetSmazanychZaznamu + 1
                     End If
 
@@ -196,8 +199,10 @@
             ' Zapíše Hlášení bez závad jenom když je spuštěno z Ubytovací knihy, nikoliv z Kontroly dat
             If strPocetSmazanychZaznamu = 0 Then
                 If HlaseniBezZavad = True Then Call subLog("UBYTOVACÍ KNIHA vyčištění tabulky - bez závad, zkontrolováno " & strRecordCountUK & " záznamů v UK a " & strRecordCountOBJ & " záznamů v OBJ", "", "")
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("UBYTOVACÍ KNIHA vyčištění tabulky - smazáno " & strPocetSmazanychZaznamu & " záznamů", "", "")
+                Call subCopyToDiskGoogle()
 
                 MsgBox("Vyčištění tabulky tblUbytovaciKniha (viz záznam logů):" & vbCrLf _
                  & "- počet kontrolovaných záznamů v evidenci objednávek " & strRecordCountOBJ & vbCrLf _
@@ -251,6 +256,7 @@
             Do While Not rsUKP.BOF And Not rsUKP.EOF
                 Dim strIDUK As String = rsUKP.Fields("ID").Value
                 Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") - vymazání záznamu ", strObj, strZak)
+                Call subCopyToDiskGoogle()
                 rsUKP.Delete()
                 rsUKP.MoveNext()
             Loop
@@ -338,6 +344,7 @@
                     Loop
 
                     Call subLog("UBYTOVACÍ KNIHA - přidání záznamu (" & strJmenoLog & ")", strObj, strZak)
+                    Call subCopyToDiskGoogle()
 
                 Case 1      ' oprava (aktualizace) prvního záznamu, pouze pokud je stejné příjmení v rsUKP a rsObj
 
@@ -349,6 +356,7 @@
                             If rsUKP.Fields("Prijmeni").Value <> rsObj.Fields("Prijmeni").Value Then
                                 Dim strIDUK As String = rsUKP.Fields("ID").Value
                                 Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Příjmení z: " & rsUKP.Fields("Prijmeni").Value & " - na: " & rsObj.Fields("Prijmeni").Value, strObj, strZak)
+                                Call subCopyToDiskGoogle()
                                 rsUKP.Fields("Prijmeni").Value = rsObj.Fields("Prijmeni").Value
                             End If
 
@@ -356,6 +364,7 @@
                                 If rsUKP.Fields("Jmeno").Value <> rsObj.Fields("Jmeno").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Jméno z: " & rsUKP.Fields("Jmeno").Value & " - na: " & rsObj.Fields("Jmeno").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("Jmeno").Value = rsObj.Fields("Jmeno").Value
                                 End If
                             Else
@@ -366,6 +375,7 @@
                                 If rsUKP.Fields("CisloOP").Value <> rsObj.Fields("CisloOP").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Číslo OP z: " & rsUKP.Fields("CisloOP").Value & " - na: " & rsObj.Fields("CisloOP").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("CisloOP").Value = rsObj.Fields("CisloOP").Value
                                 End If
                             Else
@@ -376,6 +386,7 @@
                                 If rsUKP.Fields("DatumNarozeni").Value <> rsObj.Fields("DatumNarozeni").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum narození z: " & rsUKP.Fields("DatumNarozeni").Value & " - na: " & rsObj.Fields("DatumNarozeni").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("DatumNarozeni").Value = rsObj.Fields("DatumNarozeni").Value
                                 End If
                             Else
@@ -386,6 +397,7 @@
                                 If rsUKP.Fields("ID_Zeme").Value <> rsObj.Fields("ID_Zeme").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace ID Země z: " & rsUKP.Fields("ID_Zeme").Value & " - na: " & rsObj.Fields("ID_Zeme").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("ID_Zeme").Value = rsObj.Fields("ID_Zeme").Value
                                 End If
                             Else
@@ -396,6 +408,7 @@
                                 If rsUKP.Fields("PSC").Value <> rsObj.Fields("PSC").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace PSČ z: " & rsUKP.Fields("PSC").Value & " - na: " & rsObj.Fields("PSC").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("PSC").Value = rsObj.Fields("PSC").Value
                                 End If
                             Else
@@ -406,6 +419,7 @@
                                 If rsUKP.Fields("Mesto").Value <> rsObj.Fields("Mesto").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Město z: " & rsUKP.Fields("Mesto").Value & " - na: " & rsObj.Fields("Mesto").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("Mesto").Value = rsObj.Fields("Mesto").Value
                                 End If
                             Else
@@ -416,6 +430,7 @@
                                 If rsUKP.Fields("Ulice").Value <> rsObj.Fields("Ulice").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Ulice z: " & rsUKP.Fields("Ulice").Value & " - na: " & rsObj.Fields("Ulice").Value, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("Ulice").Value = rsObj.Fields("Ulice").Value
                                 End If
                             Else
@@ -426,6 +441,7 @@
                                 If rsUKP.Fields("DatumOd").Value <> rsObj.Fields("DatumOd").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum Od z: " & rsUKP.Fields("DatumOd").Value & " - na " & rsObj.Fields("DatumOd").Value.ToString, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("DatumOd").Value = rsObj.Fields("DatumOd").Value.ToString
                                 End If
                             Else
@@ -433,6 +449,7 @@
                                 If rsUKP.Fields("DatumOd").Value <> rsObj.Fields("DatumOd").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum Od z: " & rsUKP.Fields("DatumOd").Value & " - na " & rsObj.Fields("DatumOd").Value.ToString, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("DatumOd").Value = rsObj.Fields("DatumOd").Value.ToString
                                 End If
                             End If
@@ -441,6 +458,7 @@
                                 If rsUKP.Fields("DatumDo").Value <> rsObj.Fields("DatumDo").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum Do z: " & rsUKP.Fields("DatumDo").Value & " - na: " & rsObj.Fields("DatumDo").Value.ToString, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("DatumDo").Value = rsObj.Fields("DatumDo").Value.ToString
                                 End If
                             Else
@@ -448,6 +466,7 @@
                                 If rsUKP.Fields("DatumDo").Value <> rsObj.Fields("DatumDo").Value Then
                                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum Do z: " & rsUKP.Fields("DatumDo").Value & " - na: " & rsObj.Fields("DatumDo").Value.ToString, strObj, strZak)
+                                    Call subCopyToDiskGoogle()
                                     rsUKP.Fields("DatumDo").Value = rsObj.Fields("DatumDo").Value.ToString
                                 End If
                             End If
@@ -526,6 +545,7 @@
                 If rsUKP.Fields("ID_Zakaznik").Value = 0 Or IsDBNull(rsUKP.Fields("ID_Zakaznik").Value) Then
                     Dim strIDUK As String = rsUKP.Fields("ID").Value
                     Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace ID_Zakaznik z: " & rsUKP.Fields("ID_Zakaznik").Value & " - na: " & strZak, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                     rsUKP.Fields("ID_Zakaznik").Value = strZak
                 End If
 
@@ -534,6 +554,7 @@
                     If rsUKP.Fields("Prijmeni").Value = "" And My.Forms.Zakaznik.PrijmeniTextBox.Text <> "" Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Příjmení z: " & rsUKP.Fields("Prijmeni").Value & " - na: " & My.Forms.Zakaznik.PrijmeniTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Prijmeni").Value = My.Forms.Zakaznik.PrijmeniTextBox.Text
                         'boAktualizovano = True
                     Else
@@ -545,6 +566,7 @@
                     If My.Forms.Zakaznik.PrijmeniTextBox.Text <> rsUKP.Fields("Prijmeni").Value Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Příjmení z: " & rsUKP.Fields("Prijmeni").Value & " - na: " & My.Forms.Zakaznik.PrijmeniTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Prijmeni").Value = My.Forms.Zakaznik.PrijmeniTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -561,6 +583,7 @@
                     If rsUKP.Fields("Jmeno").Value = "" And My.Forms.Zakaznik.JmenoTextBox.Text <> "" Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Jméno z: " & rsUKP.Fields("Jmeno").Value & " - na: " & My.Forms.Zakaznik.JmenoTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Jmeno").Value = My.Forms.Zakaznik.JmenoTextBox.Text
                         'boAktualizovano = True
                     Else
@@ -572,6 +595,7 @@
                     If My.Forms.Zakaznik.JmenoTextBox.Text <> rsUKP.Fields("Jmeno").Value Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Jméno z: " & rsUKP.Fields("Jmeno").Value & " - na: " & My.Forms.Zakaznik.JmenoTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Jmeno").Value = My.Forms.Zakaznik.JmenoTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -587,6 +611,7 @@
                     If (IsDBNull(rsUKP.Fields("CisloOP").Value) Or rsUKP.Fields("CisloOP").Value = "") And My.Forms.Zakaznik.CisloOPTextBox.Text <> "" Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Číslo OP z: " & rsUKP.Fields("CisloOP").Value & " - na: " & My.Forms.Zakaznik.CisloOPTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("CisloOP").Value = My.Forms.Zakaznik.CisloOPTextBox.Text
                         'boAktualizovano = True
                     Else
@@ -598,6 +623,7 @@
                     If My.Forms.Zakaznik.CisloOPTextBox.Text <> rsUKP.Fields("CisloOP").Value Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Číslo OP z: " & rsUKP.Fields("CisloOP").Value & " - na: " & My.Forms.Zakaznik.CisloOPTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("CisloOP").Value = My.Forms.Zakaznik.CisloOPTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -614,6 +640,7 @@
                     If IsDBNull(rsUKP.Fields("DatumNarozeni").Value) And Not IsDBNull(My.Forms.Zakaznik.DatumNarozeniTextBox.Text) Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum narození z: " & rsUKP.Fields("DatumNarozeni").Value & " - na: " & My.Forms.Zakaznik.DatumNarozeniTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("DatumNarozeni").Value = My.Forms.Zakaznik.DatumNarozeniTextBox.Text                        'boAktualizovano = True
                     Else
                         If Not IsDBNull(rsUKP.Fields("DatumNarozeni").Value) And IsDBNull(My.Forms.Zakaznik.DatumNarozeniTextBox.Text) Then
@@ -624,6 +651,7 @@
                     If My.Forms.Zakaznik.DatumNarozeniTextBox.Text <> rsUKP.Fields("DatumNarozeni").Value Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Datum narození z: " & rsUKP.Fields("DatumNarozeni").Value & " - na: " & My.Forms.Zakaznik.DatumNarozeniTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("DatumNarozeni").Value = My.Forms.Zakaznik.DatumNarozeniTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -642,6 +670,7 @@
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace ID Země z: " & rsUKP.Fields("ID_Zeme").Value & " - na: " & My.Forms.Zakaznik.Zeme_ComboBox.SelectedValue, strObj, strZak)
                         rsUKP.Fields("ID_Zeme").Value = My.Forms.Zakaznik.Zeme_ComboBox.SelectedValue
+                        Call subCopyToDiskGoogle()
                         'boAktualizovano = True
                     Else
                         If Not IsDBNull(rsUKP.Fields("ID_Zeme").Value) And IsDBNull(My.Forms.Zakaznik.Zeme_ComboBox.SelectedValue) Then
@@ -653,6 +682,7 @@
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace ID Země z: " & rsUKP.Fields("ID_Zeme").Value & " - na: " & My.Forms.Zakaznik.Zeme_ComboBox.SelectedValue, strObj, strZak)
                         rsUKP.Fields("ID_Zeme").Value = My.Forms.Zakaznik.Zeme_ComboBox.SelectedValue
+                        Call subCopyToDiskGoogle()
                         'boAktualizovano = True
                     End If
                 End If
@@ -668,6 +698,7 @@
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace PSČ z: " & rsUKP.Fields("PSC").Value & " - na: " & My.Forms.Zakaznik.PSC_MaskedTextBox.Text, strObj, strZak)
                         rsUKP.Fields("PSC").Value = My.Forms.Zakaznik.PSC_MaskedTextBox.Text
+                        Call subCopyToDiskGoogle()
                         'boAktualizovano = True
                     Else
                         If rsUKP.Fields("PSC").Value <> "" And My.Forms.Zakaznik.PSC_MaskedTextBox.Text = "" Then
@@ -679,6 +710,7 @@
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace PSČ z: " & rsUKP.Fields("PSC").Value & " - na: " & My.Forms.Zakaznik.PSC_MaskedTextBox.Text, strObj, strZak)
                         rsUKP.Fields("PSC").Value = My.Forms.Zakaznik.PSC_MaskedTextBox.Text
+                        Call subCopyToDiskGoogle()
                         'boAktualizovano = True
                     End If
                 End If
@@ -694,6 +726,7 @@
                         rsUKP.Fields("Mesto").Value = My.Forms.Zakaznik.MestoTextBox.Text
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Město z: " & rsUKP.Fields("Mesto").Value & " - na: " & My.Forms.Zakaznik.MestoTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         'boAktualizovano = True
                     Else
                         If rsUKP.Fields("Mesto").Value <> "" And My.Forms.Zakaznik.MestoTextBox.Text = "" Then
@@ -704,6 +737,7 @@
                     If rsUKP.Fields("Mesto").Value <> My.Forms.Zakaznik.MestoTextBox.Text Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Město z: " & rsUKP.Fields("Mesto").Value & " - na: " & My.Forms.Zakaznik.MestoTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Mesto").Value = My.Forms.Zakaznik.MestoTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -719,6 +753,7 @@
                     If rsUKP.Fields("Ulice").Value = "" And My.Forms.Zakaznik.UliceTextBox.Text <> "" Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Ulice z: " & rsUKP.Fields("Ulice").Value & " - na: " & My.Forms.Zakaznik.UliceTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Ulice").Value = My.Forms.Zakaznik.UliceTextBox.Text
                         'boAktualizovano = True
                     Else
@@ -730,6 +765,7 @@
                     If rsUKP.Fields("Ulice").Value <> My.Forms.Zakaznik.UliceTextBox.Text Then
                         Dim strIDUK As String = rsUKP.Fields("ID").Value
                         Call subLog("UBYTOVACÍ KNIHA (" & strIDUK & " - " & strJmenoLog & ") aktualizace Ulice z: " & rsUKP.Fields("Ulice").Value & " - na: " & My.Forms.Zakaznik.UliceTextBox.Text, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                         rsUKP.Fields("Ulice").Value = My.Forms.Zakaznik.UliceTextBox.Text
                         'boAktualizovano = True
                     End If
@@ -806,6 +842,7 @@
                 strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("ZÁKAZNÍK - aktualizace záznamu podle změny v ubytovací knize (" & strJmenoLog & ")", strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 rsZak.Close()
                 cn.Close()
@@ -864,6 +901,7 @@
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
             Call subLog("UBYTOVACÍ KNIHA - vyplnění aktuálního záznamu (" & rsUKP.Fields("Prijmeni").Value & " " & rsUKP.Fields("Jmeno").Value & ")", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             rsUKP.Close()
             cn.Close()
@@ -931,6 +969,7 @@
             strJmenoLog = fncJmenoZakaznika(strZak)
 
             Call subLog("UBYTOVACÍ KNIHA - vyplnění aktuálního záznamu (" & rsUKP.Fields("Prijmeni").Value & " " & rsUKP.Fields("Jmeno").Value & ")", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             rsUKP.Close()
             cn.Close()
@@ -1272,6 +1311,7 @@
 
 
             Call subLog("UBYTOVACÍ KNIHA změna datumu Od na " & DatOd, strID_Objed, "")
+            Call subCopyToDiskGoogle()
 
         Catch ex As Exception
 
@@ -1303,6 +1343,7 @@
             Loop
 
             Call subLog("UBYTOVACÍ KNIHA změna datumu Do na " & DatDO, strID_Objed, "")
+            Call subCopyToDiskGoogle()
 
             rsUK.Close()
             cn.Close()

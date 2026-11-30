@@ -177,15 +177,15 @@
 
             Call subToConfigTxt()
             Call subZapsaniZalohy()
-            Call subCopyToDiskGoogle()
 
             ' Zápis do kalendáře (TRUE generováno automaticky, FALSE generováno manuálně)
             strCalendarAutoOrMan = True
             Call endCalendar()
 
             Call subLog(strTextKonec, "", "")
+            Call subCopyToDiskGoogle()
 
-            ' Okno se zavírá
+            ' Vymaže přihlášeného uživatele z tabulky tblPrepinace
             Call subPrihlasenyUzivatel("KONEC")
 
             Application.ExitThread()

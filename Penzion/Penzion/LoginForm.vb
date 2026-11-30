@@ -144,6 +144,7 @@ Public Class LoginForm
                 Else
                     strFilterObjednavek = "Aktualni"
                     Call subLog("START PROGRAMU", "", "")
+                    Call subCopyToDiskGoogle()
 
                     Call subPrihlasenyUzivatel("START")
 
@@ -404,6 +405,7 @@ Public Class LoginForm
                     Else
                         strFilterObjednavek = "Aktualni"
                         Call subLog("START PROGRAMU", "", "")
+                        Call subCopyToDiskGoogle()
 
                         Call subPrihlasenyUzivatel("START")
 
