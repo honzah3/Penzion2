@@ -502,7 +502,7 @@ Public Class LoginForm
 
         Call subToConfigTxt()
 
-        ' Načtení dat z adresáře DiskGoogle do adresáře ProgramDataa
+        ' Načtení dat z úložiště Disk Google G do adresáře ProgramData
         Call subConnectData()
 
     End Sub
@@ -538,6 +538,7 @@ Public Class LoginForm
             End If
 
     End Sub
+
 
 
 End Class

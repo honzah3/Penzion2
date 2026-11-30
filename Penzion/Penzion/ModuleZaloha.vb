@@ -106,7 +106,7 @@
             ' Kopírování pomocného datového souboru do ostrého datového souboru
             IO.File.Copy(PracovniAdresar & "\DataPenzion_Obnova.accdb", PracovniAdresar & "\DataPenzion.accdb", True)
 
-            ' Kopírování datového souboru do Dropbox
+            ' Kopírování datového souboru do Disk Google G
             Call subCopyToDiskGoogle()
 
             Call subLog("OBNOVA DAT - úspěšně obnoveno ze souboru " & strJmenoZaloha, "", "")

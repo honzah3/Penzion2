@@ -172,13 +172,12 @@
 
             SystemovaZprava4.Show()
             SystemovaZprava4.Refresh()
-            Application.DoEvents() ' vynutí překreslení formuláře/labelu
 
-            ' Opakované spuštění aplikace
-            'OpakAPP = 0
+            Application.DoEvents() ' vynutí překreslení formuláře/labelu
 
             Call subToConfigTxt()
             Call subZapsaniZalohy()
+            Call subCopyToDiskGoogle()
 
             ' Zápis do kalendáře (TRUE generováno automaticky, FALSE generováno manuálně)
             strCalendarAutoOrMan = True

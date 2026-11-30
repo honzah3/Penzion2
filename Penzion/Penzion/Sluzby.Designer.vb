@@ -46,6 +46,8 @@ Partial Class Sluzby
         Me.ButtonCenikSluzeb = New System.Windows.Forms.Button()
         Me.ButtonKontrolniSestavy = New System.Windows.Forms.Button()
         Me.ButtonCelaBudova = New System.Windows.Forms.Button()
+        Me.ButtonDoUloziste = New System.Windows.Forms.Button()
+        Me.ButtonZUloziste = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'ButtonLog
@@ -242,7 +244,7 @@ Partial Class Sluzby
         Me.ButtonServis.BackColor = System.Drawing.Color.PowderBlue
         Me.ButtonServis.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonServis.Location = New System.Drawing.Point(31, 302)
-        Me.ButtonServis.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ButtonServis.Margin = New System.Windows.Forms.Padding(2)
         Me.ButtonServis.Name = "ButtonServis"
         Me.ButtonServis.Size = New System.Drawing.Size(120, 58)
         Me.ButtonServis.TabIndex = 17
@@ -265,7 +267,7 @@ Partial Class Sluzby
         Me.ButtonUbytovaciKniha.BackColor = System.Drawing.Color.PowderBlue
         Me.ButtonUbytovaciKniha.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonUbytovaciKniha.Location = New System.Drawing.Point(600, 16)
-        Me.ButtonUbytovaciKniha.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ButtonUbytovaciKniha.Margin = New System.Windows.Forms.Padding(2)
         Me.ButtonUbytovaciKniha.Name = "ButtonUbytovaciKniha"
         Me.ButtonUbytovaciKniha.Size = New System.Drawing.Size(120, 58)
         Me.ButtonUbytovaciKniha.TabIndex = 3
@@ -305,12 +307,36 @@ Partial Class Sluzby
         Me.ButtonCelaBudova.Text = "Ceny pronájmu celé &budovy (Alt+B)"
         Me.ButtonCelaBudova.UseVisualStyleBackColor = False
         '
+        'ButtonDoUloziste
+        '
+        Me.ButtonDoUloziste.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ButtonDoUloziste.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
+        Me.ButtonDoUloziste.Location = New System.Drawing.Point(172, 230)
+        Me.ButtonDoUloziste.Name = "ButtonDoUloziste"
+        Me.ButtonDoUloziste.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonDoUloziste.TabIndex = 23
+        Me.ButtonDoUloziste.Text = "Export dat do úložiště"
+        Me.ButtonDoUloziste.UseVisualStyleBackColor = False
+        '
+        'ButtonZUloziste
+        '
+        Me.ButtonZUloziste.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.ButtonZUloziste.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
+        Me.ButtonZUloziste.Location = New System.Drawing.Point(172, 302)
+        Me.ButtonZUloziste.Name = "ButtonZUloziste"
+        Me.ButtonZUloziste.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonZUloziste.TabIndex = 24
+        Me.ButtonZUloziste.Text = "Import dat z úložiště"
+        Me.ButtonZUloziste.UseVisualStyleBackColor = False
+        '
         'Sluzby
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.CancelButton = Me.ButtonKonec
         Me.ClientSize = New System.Drawing.Size(748, 473)
+        Me.Controls.Add(Me.ButtonZUloziste)
+        Me.Controls.Add(Me.ButtonDoUloziste)
         Me.Controls.Add(Me.ButtonCelaBudova)
         Me.Controls.Add(Me.ButtonKontrolniSestavy)
         Me.Controls.Add(Me.ButtonCenikSluzeb)
@@ -369,4 +395,6 @@ Partial Class Sluzby
     Friend WithEvents ButtonCenikSluzeb As Button
     Friend WithEvents ButtonKontrolniSestavy As Button
     Friend WithEvents ButtonCelaBudova As Button
+    Friend WithEvents ButtonDoUloziste As Button
+    Friend WithEvents ButtonZUloziste As Button
 End Class

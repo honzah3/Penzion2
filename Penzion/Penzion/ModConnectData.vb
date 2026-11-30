@@ -8,12 +8,14 @@ Module ModConnectData
     'Private NazevDatabaze As String = "DataPenzion.accdb"
 
 
-    'Private HlavniAdresar As String ' cesta k adresáři s daty programu v Dropbox
+    'Private HlavniAdresar As String ' cesta k adresáři s daty Disk Google G    
 
     'PrivateHlavniAdresarHelp As String
     'Private PracovniAdresarHelp As String
 
     Public Sub subConnectData()
+
+        ' Načtení dat z úložiště Disk Google G do adresáře ProgramData
 
         Try
 
@@ -67,8 +69,8 @@ Module ModConnectData
             'MsgBox(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData))
 
             ' Ověření cesty k hlavnímu adresáři s daty
-            'HlavniAdresar = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\Dropbox\" & NazevProgramu
-            'HlavniAdresar = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\Dropbox\Penzion Team Folder\"
+            'HlavniAdresar = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\G\" & NazevProgramu
+            'HlavniAdresar = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\G\Penzion Team Folder\"
 
             If HlavniAdresar = "" Then
                 HlavniAdresar = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\" & NazevProgramu & "\"
@@ -89,7 +91,7 @@ Module ModConnectData
                 ofd.Title = "Vybrat databázový soubor " & NazevDatabaze
                 ofd.FileName = NazevDatabaze
                 ofd.Filter = "Databázový soubor ACCDB|*.accdb"
-                ofd.InitialDirectory = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\Dropbox\"
+                ofd.InitialDirectory = IO.Directory.GetParent(IO.Directory.GetParent(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData)).FullName).FullName & "\G\"
                 ofd.CheckFileExists = True
 
                 If ofd.ShowDialog = DialogResult.OK Then
@@ -143,13 +145,14 @@ Module ModConnectData
 
         Try
 
-            ' Kopírování datového souboru z adresáře Dropbox do C:\ProgramData\
+            ' Kopírování datového souboru z úložiště Disk Google G do adresáře ProgramData
             'PracovniDatabaze = PracovniAdresar & NazevDatabaze
             IO.File.Copy(HlavniDatabaze, PracovniDatabaze, True)
-
+            CopyFromDiskG = True
             'MsgBox("DO PRACOVNÍHO ADRESÁŘE")
 
         Catch ex As OleDbException
+            CopyFromDiskG = False
             MsgBox(ex.Message, MsgBoxStyle.Critical, System.Reflection.MethodBase.GetCurrentMethod.ReflectedType.Name & "_" & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
@@ -180,7 +183,7 @@ Module ModConnectData
 
     Public Sub subCopyToDiskGoogle()
 
-        ' Kopírování datového souboru z adresáře C:\ProgramData do adresáře Dropbox
+        ' Kopírování datového souboru z adresáře C:\ProgramData do úložiště Disk Google G
         Try
 
             'PracovniAdresar = PrKCacovniAdresar & NazevDatabaze
@@ -201,8 +204,8 @@ Module ModConnectData
             'System.Threading.Thread.Sleep(500)
 
             ''' 3. SAMOTNÉ KOPÍROVÁNÍ
-            ''' Parametr True zajistí přepsání starého souboru v Dropboxu
-            ''IO.File.Copy(zdrojDb, cilDropbox, True)
+            ''' Parametr True zajistí přepsání starého souboru v Disk Google G      
+            ''IO.File.Copy(zdrojDb, cilDiskGoogleG, True)
 
 
 
@@ -226,10 +229,13 @@ Module ModConnectData
             ' Kopítrování dat z pracovního do hlavního adresáře
             IO.File.Copy(PracovniDatabaze, HlavniDatabaze, True)
 
+            CopyToDiskG = True
+
             'MsgBox("Kopírováno do hlavního adresáře")
 
 
         Catch ex As OleDbException
+            CopyToDiskG = False
             MsgBox(ex.Message, MsgBoxStyle.Critical, System.Reflection.MethodBase.GetCurrentMethod.ReflectedType.Name & "_" & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
@@ -238,9 +244,10 @@ Module ModConnectData
 
     Public Sub subCopyToDiskGoogle33333()
 
+        ' Toto je generováno AI
+
+
         Try
-            'Dim zdroj As String = IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "Penzion", "DataPenzion.accdb")
-            'Dim cil As String = IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Dropbox\Penzion Team Folder", "DataPenzion.accdb")
 
             Dim zdroj As String = PracovniDatabaze
             Dim cil As String = HlavniDatabaze
@@ -264,7 +271,7 @@ Module ModConnectData
             ' KROK D: Ověření, že tam soubor opravdu je
             If IO.File.Exists(cil) Then
                 Dim info As New IO.FileInfo(cil)
-                MsgBox("ÚSPĚCH! Soubor v Dropboxu je nový. Čas zápisu: " & info.LastWriteTime.ToString())
+                MsgBox("ÚSPĚCH! Soubor v Disk Google G je nový. Čas zápisu: " & info.LastWriteTime.ToString())
             Else
                 MsgBox("ZÁHADA: Kopírování proběhlo, ale soubor v cíli není!")
             End If
