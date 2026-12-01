@@ -56,7 +56,7 @@ Partial Class Sluzby
         Me.ButtonLog.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonLog.Location = New System.Drawing.Point(454, 159)
         Me.ButtonLog.Name = "ButtonLog"
-        Me.ButtonLog.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonLog.Size = New System.Drawing.Size(128, 59)
         Me.ButtonLog.TabIndex = 1
         Me.ButtonLog.Text = "Záznam &logů (Alt+L)"
         Me.ButtonLog.UseVisualStyleBackColor = False
@@ -67,7 +67,7 @@ Partial Class Sluzby
         Me.ButtonUserRights.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonUserRights.Location = New System.Drawing.Point(454, 16)
         Me.ButtonUserRights.Name = "ButtonUserRights"
-        Me.ButtonUserRights.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonUserRights.Size = New System.Drawing.Size(128, 59)
         Me.ButtonUserRights.TabIndex = 2
         Me.ButtonUserRights.Text = "&Moje uživatelská práva (Alt+M)"
         Me.ButtonUserRights.UseVisualStyleBackColor = False
@@ -78,7 +78,7 @@ Partial Class Sluzby
         Me.ButtonZmenaHesla.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonZmenaHesla.Location = New System.Drawing.Point(31, 159)
         Me.ButtonZmenaHesla.Name = "ButtonZmenaHesla"
-        Me.ButtonZmenaHesla.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonZmenaHesla.Size = New System.Drawing.Size(128, 59)
         Me.ButtonZmenaHesla.TabIndex = 8
         Me.ButtonZmenaHesla.Text = "Změna &hesla (Alt+H)"
         Me.ButtonZmenaHesla.UseVisualStyleBackColor = False
@@ -89,7 +89,7 @@ Partial Class Sluzby
         Me.ButtonZaloha.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonZaloha.Location = New System.Drawing.Point(454, 87)
         Me.ButtonZaloha.Name = "ButtonZaloha"
-        Me.ButtonZaloha.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonZaloha.Size = New System.Drawing.Size(128, 59)
         Me.ButtonZaloha.TabIndex = 6
         Me.ButtonZaloha.Text = "&Zálohování a obnova (Alt+Z)"
         Me.ButtonZaloha.UseVisualStyleBackColor = False
@@ -102,7 +102,7 @@ Partial Class Sluzby
         Me.ButtonKonec.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonKonec.Location = New System.Drawing.Point(312, 387)
         Me.ButtonKonec.Name = "ButtonKonec"
-        Me.ButtonKonec.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonKonec.Size = New System.Drawing.Size(128, 59)
         Me.ButtonKonec.TabIndex = 19
         Me.ButtonKonec.Text = "Konec (ESC)"
         Me.ButtonKonec.UseVisualStyleBackColor = False
@@ -113,7 +113,7 @@ Partial Class Sluzby
         Me.ButtonAdministrace.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonAdministrace.Location = New System.Drawing.Point(31, 230)
         Me.ButtonAdministrace.Name = "ButtonAdministrace"
-        Me.ButtonAdministrace.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonAdministrace.Size = New System.Drawing.Size(128, 59)
         Me.ButtonAdministrace.TabIndex = 12
         Me.ButtonAdministrace.Text = "&Administrace uživatelů (Alt+A)"
         Me.ButtonAdministrace.UseVisualStyleBackColor = False
@@ -124,7 +124,7 @@ Partial Class Sluzby
         Me.ButtonCiselniky.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCiselniky.Location = New System.Drawing.Point(454, 302)
         Me.ButtonCiselniky.Name = "ButtonCiselniky"
-        Me.ButtonCiselniky.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCiselniky.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCiselniky.TabIndex = 14
         Me.ButtonCiselniky.Text = "Číselník&y a seznamy (Alt+Y)"
         Me.ButtonCiselniky.UseVisualStyleBackColor = False
@@ -135,7 +135,7 @@ Partial Class Sluzby
         Me.ButtonPrepinace.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonPrepinace.Location = New System.Drawing.Point(454, 230)
         Me.ButtonPrepinace.Name = "ButtonPrepinace"
-        Me.ButtonPrepinace.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonPrepinace.Size = New System.Drawing.Size(128, 59)
         Me.ButtonPrepinace.TabIndex = 10
         Me.ButtonPrepinace.Text = "Přepína&če (Alt+Č)"
         Me.ButtonPrepinace.UseVisualStyleBackColor = False
@@ -146,7 +146,7 @@ Partial Class Sluzby
         Me.ButtonCenikUbytovani.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCenikUbytovani.Location = New System.Drawing.Point(312, 16)
         Me.ButtonCenikUbytovani.Name = "ButtonCenikUbytovani"
-        Me.ButtonCenikUbytovani.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCenikUbytovani.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCenikUbytovani.TabIndex = 13
         Me.ButtonCenikUbytovani.Text = "&Ceny ubytování po poko&jích (Alt+C)"
         Me.ButtonCenikUbytovani.UseVisualStyleBackColor = False
@@ -157,7 +157,7 @@ Partial Class Sluzby
         Me.ButtonOProgramu.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonOProgramu.Location = New System.Drawing.Point(31, 16)
         Me.ButtonOProgramu.Name = "ButtonOProgramu"
-        Me.ButtonOProgramu.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonOProgramu.Size = New System.Drawing.Size(128, 59)
         Me.ButtonOProgramu.TabIndex = 0
         Me.ButtonOProgramu.Text = "&O programu (Alt+O)"
         Me.ButtonOProgramu.UseVisualStyleBackColor = False
@@ -168,7 +168,7 @@ Partial Class Sluzby
         Me.ButtonCenikStravovani.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCenikStravovani.Location = New System.Drawing.Point(312, 159)
         Me.ButtonCenikStravovani.Name = "ButtonCenikStravovani"
-        Me.ButtonCenikStravovani.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCenikStravovani.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCenikStravovani.TabIndex = 16
         Me.ButtonCenikStravovani.Text = "Ceny st&ravování (Alt+R)"
         Me.ButtonCenikStravovani.UseVisualStyleBackColor = False
@@ -179,7 +179,7 @@ Partial Class Sluzby
         Me.ButtonIdentifikace.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonIdentifikace.Location = New System.Drawing.Point(31, 87)
         Me.ButtonIdentifikace.Name = "ButtonIdentifikace"
-        Me.ButtonIdentifikace.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonIdentifikace.Size = New System.Drawing.Size(128, 59)
         Me.ButtonIdentifikace.TabIndex = 4
         Me.ButtonIdentifikace.Text = "Kontaktní úda&je (Alt+J)"
         Me.ButtonIdentifikace.UseVisualStyleBackColor = False
@@ -190,7 +190,7 @@ Partial Class Sluzby
         Me.ButtonPrehledPokoju.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonPrehledPokoju.Location = New System.Drawing.Point(172, 87)
         Me.ButtonPrehledPokoju.Name = "ButtonPrehledPokoju"
-        Me.ButtonPrehledPokoju.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonPrehledPokoju.Size = New System.Drawing.Size(128, 59)
         Me.ButtonPrehledPokoju.TabIndex = 9
         Me.ButtonPrehledPokoju.Text = "&Přehled pokojů (Alt+P)"
         Me.ButtonPrehledPokoju.UseVisualStyleBackColor = False
@@ -201,7 +201,7 @@ Partial Class Sluzby
         Me.ButtonStatistika.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonStatistika.Location = New System.Drawing.Point(600, 159)
         Me.ButtonStatistika.Name = "ButtonStatistika"
-        Me.ButtonStatistika.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonStatistika.Size = New System.Drawing.Size(128, 59)
         Me.ButtonStatistika.TabIndex = 7
         Me.ButtonStatistika.Text = "Statistický &výkaz (Alt+V)"
         Me.ButtonStatistika.UseVisualStyleBackColor = False
@@ -212,7 +212,7 @@ Partial Class Sluzby
         Me.ButtonTrzby.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonTrzby.Location = New System.Drawing.Point(600, 87)
         Me.ButtonTrzby.Name = "ButtonTrzby"
-        Me.ButtonTrzby.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonTrzby.Size = New System.Drawing.Size(128, 59)
         Me.ButtonTrzby.TabIndex = 11
         Me.ButtonTrzby.Text = "&Tržby (Alt+T)"
         Me.ButtonTrzby.UseVisualStyleBackColor = False
@@ -223,7 +223,7 @@ Partial Class Sluzby
         Me.ButtonKontrola.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonKontrola.Location = New System.Drawing.Point(600, 302)
         Me.ButtonKontrola.Name = "ButtonKontrola"
-        Me.ButtonKontrola.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonKontrola.Size = New System.Drawing.Size(128, 59)
         Me.ButtonKontrola.TabIndex = 15
         Me.ButtonKontrola.Text = "Kontrola &dat (Alt+D)"
         Me.ButtonKontrola.UseVisualStyleBackColor = False
@@ -233,7 +233,7 @@ Partial Class Sluzby
         Me.ButtonCalendar.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCalendar.Location = New System.Drawing.Point(105, 387)
         Me.ButtonCalendar.Name = "ButtonCalendar"
-        Me.ButtonCalendar.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCalendar.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCalendar.TabIndex = 18
         Me.ButtonCalendar.Text = "Export do kalendáře"
         Me.ButtonCalendar.UseVisualStyleBackColor = True
@@ -246,7 +246,7 @@ Partial Class Sluzby
         Me.ButtonServis.Location = New System.Drawing.Point(31, 302)
         Me.ButtonServis.Margin = New System.Windows.Forms.Padding(2)
         Me.ButtonServis.Name = "ButtonServis"
-        Me.ButtonServis.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonServis.Size = New System.Drawing.Size(128, 59)
         Me.ButtonServis.TabIndex = 17
         Me.ButtonServis.Text = "&Servis (Alt+S)"
         Me.ButtonServis.UseVisualStyleBackColor = False
@@ -257,7 +257,7 @@ Partial Class Sluzby
         Me.ButtonUbytovaciKapacita.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonUbytovaciKapacita.Location = New System.Drawing.Point(172, 16)
         Me.ButtonUbytovaciKapacita.Name = "ButtonUbytovaciKapacita"
-        Me.ButtonUbytovaciKapacita.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonUbytovaciKapacita.Size = New System.Drawing.Size(128, 59)
         Me.ButtonUbytovaciKapacita.TabIndex = 5
         Me.ButtonUbytovaciKapacita.Text = "Ubytovací kapac&ita (Alt+I)"
         Me.ButtonUbytovaciKapacita.UseVisualStyleBackColor = False
@@ -269,7 +269,7 @@ Partial Class Sluzby
         Me.ButtonUbytovaciKniha.Location = New System.Drawing.Point(600, 16)
         Me.ButtonUbytovaciKniha.Margin = New System.Windows.Forms.Padding(2)
         Me.ButtonUbytovaciKniha.Name = "ButtonUbytovaciKniha"
-        Me.ButtonUbytovaciKniha.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonUbytovaciKniha.Size = New System.Drawing.Size(128, 59)
         Me.ButtonUbytovaciKniha.TabIndex = 3
         Me.ButtonUbytovaciKniha.Text = "&Ubytovací kniha (Alt+U)"
         Me.ButtonUbytovaciKniha.UseVisualStyleBackColor = False
@@ -280,7 +280,7 @@ Partial Class Sluzby
         Me.ButtonCenikSluzeb.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCenikSluzeb.Location = New System.Drawing.Point(312, 230)
         Me.ButtonCenikSluzeb.Name = "ButtonCenikSluzeb"
-        Me.ButtonCenikSluzeb.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCenikSluzeb.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCenikSluzeb.TabIndex = 20
         Me.ButtonCenikSluzeb.Text = "C&eny služeb (Alt+E)"
         Me.ButtonCenikSluzeb.UseVisualStyleBackColor = False
@@ -291,9 +291,9 @@ Partial Class Sluzby
         Me.ButtonKontrolniSestavy.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonKontrolniSestavy.Location = New System.Drawing.Point(600, 230)
         Me.ButtonKontrolniSestavy.Name = "ButtonKontrolniSestavy"
-        Me.ButtonKontrolniSestavy.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonKontrolniSestavy.Size = New System.Drawing.Size(128, 59)
         Me.ButtonKontrolniSestavy.TabIndex = 21
-        Me.ButtonKontrolniSestavy.Text = "&Kontrolní sestavy a statistika (Alt+K)"
+        Me.ButtonKontrolniSestavy.Text = "&Kontrolní sestavy a statistika" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10)
         Me.ButtonKontrolniSestavy.UseVisualStyleBackColor = False
         '
         'ButtonCelaBudova
@@ -302,7 +302,7 @@ Partial Class Sluzby
         Me.ButtonCelaBudova.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonCelaBudova.Location = New System.Drawing.Point(312, 87)
         Me.ButtonCelaBudova.Name = "ButtonCelaBudova"
-        Me.ButtonCelaBudova.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonCelaBudova.Size = New System.Drawing.Size(128, 59)
         Me.ButtonCelaBudova.TabIndex = 22
         Me.ButtonCelaBudova.Text = "Ceny pronájmu celé &budovy (Alt+B)"
         Me.ButtonCelaBudova.UseVisualStyleBackColor = False
@@ -313,7 +313,7 @@ Partial Class Sluzby
         Me.ButtonDoUloziste.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonDoUloziste.Location = New System.Drawing.Point(172, 230)
         Me.ButtonDoUloziste.Name = "ButtonDoUloziste"
-        Me.ButtonDoUloziste.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonDoUloziste.Size = New System.Drawing.Size(128, 59)
         Me.ButtonDoUloziste.TabIndex = 23
         Me.ButtonDoUloziste.Text = "Export dat do úložiště"
         Me.ButtonDoUloziste.UseVisualStyleBackColor = False
@@ -324,7 +324,7 @@ Partial Class Sluzby
         Me.ButtonZUloziste.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonZUloziste.Location = New System.Drawing.Point(172, 302)
         Me.ButtonZUloziste.Name = "ButtonZUloziste"
-        Me.ButtonZUloziste.Size = New System.Drawing.Size(120, 58)
+        Me.ButtonZUloziste.Size = New System.Drawing.Size(128, 59)
         Me.ButtonZUloziste.TabIndex = 24
         Me.ButtonZUloziste.Text = "Import dat z úložiště"
         Me.ButtonZUloziste.UseVisualStyleBackColor = False
