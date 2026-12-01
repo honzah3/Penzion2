@@ -249,10 +249,10 @@ Public Class Sluzby
 
                     If admKontrolaDatCelkova = 1 Or admKontrolaDatCelkova = 4 Then
                         Me.ButtonKontrola.Visible = True
-                        Me.ButtonKontrolniSestavy.Visible = True
+                        'Me.ButtonKontrolniSestavy.Visible = True
                     Else
                         Me.ButtonKontrola.Visible = False
-                        Me.ButtonKontrolniSestavy.Visible = False
+                        'Me.ButtonKontrolniSestavy.Visible = False
                     End If
 
                     If admIdentifikace = 1 Or admIdentifikace = 2 Or admIdentifikace = 4 Then
@@ -327,7 +327,7 @@ Public Class Sluzby
                     Me.ButtonStatistika.Visible = False
                     Me.ButtonTrzby.Visible = False
                     Me.ButtonKontrola.Visible = False
-                    Me.ButtonKontrolniSestavy.Visible = False
+                    'Me.ButtonKontrolniSestavy.Visible = False
 
             End Select
 
@@ -354,7 +354,7 @@ Public Class Sluzby
             Me.ButtonLog.Visible = False
             Me.ButtonStatistika.Visible = False
             Me.ButtonKontrola.Visible = False
-            Me.ButtonKontrolniSestavy.Visible = False
+            'Me.ButtonKontrolniSestavy.Visible = False
             Me.ButtonDoUloziste.Visible = False
             Me.ButtonZUloziste.Visible = False
 
