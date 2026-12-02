@@ -1939,10 +1939,14 @@ Public Class PrehledObjednavek
                         strFilterDatumu &= " AND Ubytovani=True AND VyberBudovy=True"
 
                     ElseIf boolRest Then
-                        strFilterDatumu &= " AND AkceRestaurace=True"
+                        If boolBudova1 = True OrElse boolBudova2 = True Then
+                            strFilterDatumu &= " AND AkceRestaurace=True"
+                        Else
+                            strFilterDatumu &= " AND 1=0"
+                        End If
 
                     Else
-                        strFilterDatumu &= " AND ID=-1"
+                            strFilterDatumu &= " AND ID=-1"
                     End If
 
                     Me.QryObjednavkaBindingSource.Filter = strFilterDatumu
@@ -2152,7 +2156,11 @@ Public Class PrehledObjednavek
                             strFilter &= " AND Ubytovani=True AND VyberBudovy=True"
 
                         ElseIf boolRest Then
-                            strFilter &= " AND AkceRestaurace=True"
+                            If boolBudova1 = True OrElse boolBudova2 = True Then
+                                strFilter &= " AND AkceRestaurace=True"
+                            Else
+                                strFilter &= " AND 1=0"
+                            End If
 
                         Else
                             strFilter &= " AND ID=-1"

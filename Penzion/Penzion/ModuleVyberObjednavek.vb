@@ -27,25 +27,6 @@
             My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Visible = True
             'My.Forms.FiltrDatumVyberObjednavek.LabelProgress.Visible = True
 
-            ' Filtr Přehledu objednávek jenom nezrušených /všech objednávek
-            'If boolZruseno = False Then
-            '    strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")" _
-            '            & " Or " _
-            '            & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")" _
-            '            & " Or " _
-            '            & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "# And  " & "Zruseno=False And Ubytovani=True" & ")" _
-            '            & " Or " _
-            '            & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")"
-            'Else
-            '    strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Ubytovani=True" & ")" _
-            '        & " Or " _
-            '        & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Ubytovani=True" & ")" _
-            '        & " Or " _
-            '        & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "# And  " & "Ubytovani=True" & ")" _
-            '        & " Or " _
-            '        & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Ubytovani=True" & ")"
-            'End If
-
             strFilter = "(DatumOd<=#" & strDateDo & "# And " & "DatumDo>=#" & strDateOd & "#)"
 
             If boolZruseno = False Then
