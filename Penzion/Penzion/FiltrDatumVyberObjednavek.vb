@@ -3,6 +3,8 @@
 Public Class FiltrDatumVyberObjednavek
     Private Sub ButtonKonec_Click(sender As System.Object, e As System.EventArgs) Handles ButtonKonec.Click
 
+        strFilterObjednavek = "VyberDatumu"
+        strFilterObjednavekOld = strFilterObjednavek
         Cursor = Cursors.WaitCursor
         Me.Close()
 
@@ -17,7 +19,11 @@ Public Class FiltrDatumVyberObjednavek
         End If
 
         ' F2 - Výběr objednávek
-        If e.KeyCode = Keys.F2 Then Me.Close()
+        If e.KeyCode = Keys.F2 Then
+            strFilterObjednavek = "VyberDatumu"
+            strFilterObjednavekOld = strFilterObjednavek
+            Me.Close()
+        End If
 
     End Sub
 
