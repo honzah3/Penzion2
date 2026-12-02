@@ -1933,19 +1933,23 @@ Public Class PrehledObjednavek
                     End If
 
                     If boolUbyt AndAlso boolRest Then
-                        strFilterDatumu &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
-
-                    ElseIf boolUbyt Then
-                        strFilterDatumu &= " AND Ubytovani=True AND VyberBudovy=True"
-
-                    ElseIf boolRest Then
                         If boolBudova1 = True OrElse boolBudova2 = True Then
-                            strFilterDatumu &= " AND AkceRestaurace=True"
+                            strFilterDatumu &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
                         Else
-                            strFilterDatumu &= " AND 1=0"
+                            strFilterDatumu &= " AND ((Ubytovani=True AND VyberBudovy=True))"
                         End If
 
-                    Else
+                    ElseIf boolUbyt Then
+                            strFilterDatumu &= " AND Ubytovani=True AND VyberBudovy=True"
+
+                        ElseIf boolRest Then
+                            If boolBudova1 = True OrElse boolBudova2 = True Then
+                                strFilterDatumu &= " AND AkceRestaurace=True"
+                            Else
+                                strFilterDatumu &= " AND 1=0"
+                            End If
+
+                        Else
                             strFilterDatumu &= " AND ID=-1"
                     End If
 
@@ -2150,20 +2154,24 @@ Public Class PrehledObjednavek
 
                         ' Ubytování / restaurace
                         If boolUbyt AndAlso boolRest Then
-                            strFilter &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
-
-                        ElseIf boolUbyt Then
-                            strFilter &= " AND Ubytovani=True AND VyberBudovy=True"
-
-                        ElseIf boolRest Then
                             If boolBudova1 = True OrElse boolBudova2 = True Then
-                                strFilter &= " AND AkceRestaurace=True"
+                                strFilter &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
                             Else
-                                strFilter &= " AND 1=0"
+                                strFilter &= " AND ((Ubytovani=True AND VyberBudovy=True))"
                             End If
 
-                        Else
-                            strFilter &= " AND ID=-1"
+                        ElseIf boolUbyt Then
+                                strFilter &= " AND Ubytovani=True AND VyberBudovy=True"
+
+                            ElseIf boolRest Then
+                                If boolBudova1 = True OrElse boolBudova2 = True Then
+                                    strFilter &= " AND AkceRestaurace=True"
+                                Else
+                                    strFilter &= " AND 1=0"
+                                End If
+
+                            Else
+                                strFilter &= " AND ID=-1"
                         End If
 
                         ' Filtr budov
