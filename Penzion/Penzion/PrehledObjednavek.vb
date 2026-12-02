@@ -1487,14 +1487,14 @@ Public Class PrehledObjednavek
 
             strFilterObjednavekOld = strFilterObjednavek
 
-            ' Když TRUE, tak budou zobrazeny nezrušené objednávky, když FALSE, tak budou zobrazeny všechny objednávky   
+            ' Když FALSE, tak budou zobrazeny nezrušené objednávky, když TRUE, tak budou zobrazeny všechny objednávky včetně zrušených   
             Select Case strFilterObjednavek
                 Case "Aktualni"
-                    boolZruseno = True
-                Case "Nezrusene"
-                    boolZruseno = True
-                Case "Vsechny"
                     boolZruseno = False
+                Case "Nezrusene"
+                    boolZruseno = False
+                Case "Vsechny"
+                    boolZruseno = True
             End Select
 
             strFilterObjednavek = "VyberDatumu"
@@ -2099,7 +2099,7 @@ Public Class PrehledObjednavek
 
                         ' Filtr Přehledu objednávek
                         ' Když boolZruseno=TRUE, tak budou zobrazeny nezrušené objednávky, když FALSE, tak budou zobrazeny všechny objednávky   
-                        If boolZruseno = True Then
+                        If boolZruseno = False Then
                             strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Zruseno=False" & ")" _
                             & " Or " _
                             & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False" & ")" _
