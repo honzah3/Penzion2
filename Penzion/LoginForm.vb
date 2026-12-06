@@ -144,6 +144,7 @@ Public Class LoginForm
                 Else
                     strFilterObjednavek = "Aktualni"
                     Call subLog("START PROGRAMU", "", "")
+                    Call subCopyToDiskGoogle()
 
                     Call subPrihlasenyUzivatel("START")
 
@@ -185,6 +186,7 @@ Public Class LoginForm
         Catch ex As Exception
 
             Cursor = Cursors.Default
+
             MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
 
         End Try
@@ -403,6 +405,7 @@ Public Class LoginForm
                     Else
                         strFilterObjednavek = "Aktualni"
                         Call subLog("START PROGRAMU", "", "")
+                        Call subCopyToDiskGoogle()
 
                         Call subPrihlasenyUzivatel("START")
 
@@ -501,7 +504,7 @@ Public Class LoginForm
 
         Call subToConfigTxt()
 
-        ' Načtení dat z adresáře DiskGoogle do adresáře ProgramDataa
+        ' Načtení dat z úložiště Disk Google G do adresáře ProgramData
         Call subConnectData()
 
     End Sub
@@ -513,25 +516,31 @@ Public Class LoginForm
             Dim bsPrepinace As New BindingSource
             Call NaplnBS("tblPrepinace", bsPrepinace)
 
-            Dim pokus As String = bsPrepinace.Current("PrihlasenyUzivatel")
+            If IsDBNull(bsPrepinace.Current("PrihlasenyUzivatel")) Then
+                bsPrepinace.Current("PrihlasenyUzivatel") = ""
+                bsPrepinace.EndEdit()
+                Call UlozZmenyBS("tblPrepinace", bsPrepinace)
+            End If
+
 
             If bsPrepinace.Current("PrihlasenyUzivatel") <> "" Then
 
-                If MsgBox("V programu již je přihlášený uživatel " & bsPrepinace.Current("PrihlasenyUzivatel"), 65, "Systémová zpráva") = MsgBoxResult.Cancel Then
+                    If MsgBox("V programu již je přihlášený uživatel " & bsPrepinace.Current("PrihlasenyUzivatel"), 65, "Systémová zpráva") = MsgBoxResult.Cancel Then
 
-                    'OpakAPP = 0
-                    Call subToConfigTxt()
-                    Application.ExitThread()
-                    Application.Exit()
+                        'OpakAPP = 0
+                        Call subToConfigTxt()
+                        Application.ExitThread()
+                        Application.Exit()
+
+                    End If
+
 
                 End If
 
-
             End If
 
-        End If
-
     End Sub
+
 
 
 End Class

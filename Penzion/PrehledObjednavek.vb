@@ -1487,14 +1487,14 @@ Public Class PrehledObjednavek
 
             strFilterObjednavekOld = strFilterObjednavek
 
-            ' Když TRUE, tak budou zobrazeny nezrušené objednávky, když FALSE, tak budou zobrazeny všechny objednávky   
+            ' Když FALSE, tak budou zobrazeny nezrušené objednávky, když TRUE, tak budou zobrazeny všechny objednávky včetně zrušených   
             Select Case strFilterObjednavek
                 Case "Aktualni"
-                    boolZruseno = True
-                Case "Nezrusene"
-                    boolZruseno = True
-                Case "Vsechny"
                     boolZruseno = False
+                Case "Nezrusene"
+                    boolZruseno = False
+                Case "Vsechny"
+                    boolZruseno = True
             End Select
 
             strFilterObjednavek = "VyberDatumu"
@@ -1910,12 +1910,57 @@ Public Class PrehledObjednavek
                 End If
 
 
-                Call subCopyFromDiskGoogle()
+                'Call subCopyFromDiskGoogle()
 
-                'TODO: This line of code loads data into the 'DataPenzionDataSet.tblVerzeDat' table. You can move, or remove it, as needed.
+                ''TODO: This line of code loads data into the 'DataPenzionDataSet.tblVerzeDat' table. You can move, or remove it, as needed.
+                'Me.TblVerzeDatTableAdapter.Fill(Me.DataPenzionDataSet.tblVerzeDat)
+                ''TODO: This line of code loads data into the 'DataPenzionDataSet.qryObjednavka' table. You can move, or remove it, as needed.
+                'Me.QryObjednavkaTableAdapter.Fill(Me.DataPenzionDataSet.qryObjednavka)
+
                 Me.TblVerzeDatTableAdapter.Fill(Me.DataPenzionDataSet.tblVerzeDat)
-                'TODO: This line of code loads data into the 'DataPenzionDataSet.qryObjednavka' table. You can move, or remove it, as needed.
                 Me.QryObjednavkaTableAdapter.Fill(Me.DataPenzionDataSet.qryObjednavka)
+
+                If strFilterObjednavek = "VyberDatumu" Then
+
+                    Dim strFilterDatumu As String
+
+                    strFilterDatumu = "(DatumOd<=#" & Format$(CDate(DDo), "MM/dd/yyyy") & "# And DatumDo>=#" & Format$(CDate(DOd), "MM/dd/yyyy") & "#)"
+
+                    If boolZruseno Then
+                        strFilterDatumu &= " AND Zruseno=True"
+                    Else
+                        strFilterDatumu &= " AND Zruseno=False"
+                    End If
+
+                    If boolUbyt AndAlso boolRest Then
+                        If boolBudova1 = True OrElse boolBudova2 = True Then
+                            strFilterDatumu &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
+                        Else
+                            strFilterDatumu &= " AND ((Ubytovani=True AND VyberBudovy=True))"
+                        End If
+
+                    ElseIf boolUbyt Then
+                            strFilterDatumu &= " AND Ubytovani=True AND VyberBudovy=True"
+
+                        ElseIf boolRest Then
+                            If boolBudova1 = True OrElse boolBudova2 = True Then
+                                strFilterDatumu &= " AND AkceRestaurace=True"
+                            Else
+                                strFilterDatumu &= " AND 1=0"
+                            End If
+
+                        Else
+                            strFilterDatumu &= " AND ID=-1"
+                    End If
+
+                    Me.QryObjednavkaBindingSource.Filter = strFilterDatumu
+
+                Else
+                    Call SubFilterObjednavek()
+                End If
+
+
+
 
                 Select Case strFilterObjednavek
                     Case "Aktualni"
@@ -1942,7 +1987,7 @@ Public Class PrehledObjednavek
                         Call SubButtonEnabled()
                     Case "VyberDatumu"
                         strFilterObjednavek = "VyberDatumu"
-                        Call SubFilterObjednavek()
+                        'Call SubFilterObjednavek()
                         Call SubButtonEnabled()
                         Call SubCenaZaDum()
                         Call SubSkokNaStejneIDObjednavky()
@@ -2001,6 +2046,7 @@ Public Class PrehledObjednavek
         ' X - Přehled objednávek - Aktuální objednávky
         ' JednohoZakaznika - objednávky jednoho zákazníka
 
+
         Try
 
             Dim cn As New ADODB.Connection
@@ -2019,7 +2065,7 @@ Public Class PrehledObjednavek
 
             rsPrepinace.Close()
             cn.Close()
-           
+
 
             Dim strDate As String
 
@@ -2049,7 +2095,7 @@ Public Class PrehledObjednavek
                     Call SubSkokNaStejneIDObjednavky()
 
                 Case "Vsechny"    ' všechny včetně zrušených
-                     Dim strDatum As Date = CDate("1/1/" & strRokHistorie)
+                    Dim strDatum As Date = CDate("1/1/" & strRokHistorie)
                     strFilter = "DatumOd>=#" & strDatum & "#"
                     Me.Text = "Přehled všech objednávek včetně zrušených od 1.1." & strRokHistorie
 
@@ -2097,32 +2143,41 @@ Public Class PrehledObjednavek
                             strDateDo = Format(DDo, "M/d/yyyy")
                         End If
 
-                        ' Filtr Přehledu objednávek
-                        ' Když boolZruseno=TRUE, tak budou zobrazeny nezrušené objednávky, když FALSE, tak budou zobrazeny všechny objednávky   
-                        If boolZruseno = True Then
-                            strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Zruseno=False" & ")" _
-                            & " Or " _
-                            & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False" & ")" _
-                            & " Or " _
-                            & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "# And  " & "Zruseno=False" & ")" _
-                            & " Or " _
-                            & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False" & ")"
+                        strFilter = "(DatumOd<=#" & strDateDo & "# And " & "DatumDo>=#" & strDateOd & "#)"
+
+                        If boolZruseno = False Then
+                            strFilter = strFilter & " AND Zruseno=False"
                         Else
-                            strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "#)" _
-                         & " Or " _
-                         & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "#)" _
-                         & " Or " _
-                         & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "#)" _
-                         & " Or " _
-                         & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "#)"
-
+                            strFilter = strFilter & " AND Zruseno=True"
                         End If
 
-                        strFilter = "(" & strFilter & ")" & " And (" & "Ubytovani=" & boolUbyt & " Or " & "AkceRestaurace=" & boolRest & ")"
 
-                        If boolBudova1 = False Or boolBudova2 = False Or boolBudova3 = False Then
-                            strFilter = "(" & strFilter & ")" & " And (VyberBudovy=True)"
+                        ' Ubytování / restaurace
+                        If boolUbyt AndAlso boolRest Then
+                            If boolBudova1 = True OrElse boolBudova2 = True Then
+                                strFilter &= " AND ((Ubytovani=True AND VyberBudovy=True) OR AkceRestaurace=True)"
+                            Else
+                                strFilter &= " AND ((Ubytovani=True AND VyberBudovy=True))"
+                            End If
+
+                        ElseIf boolUbyt Then
+                                strFilter &= " AND Ubytovani=True AND VyberBudovy=True"
+
+                            ElseIf boolRest Then
+                                If boolBudova1 = True OrElse boolBudova2 = True Then
+                                    strFilter &= " AND AkceRestaurace=True"
+                                Else
+                                    strFilter &= " AND 1=0"
+                                End If
+
+                            Else
+                                strFilter &= " AND ID=-1"
                         End If
+
+                        ' Filtr budov
+                        'If Not (boolBudova1 AndAlso boolBudova2 AndAlso boolBudova3) Then
+                        '    strFilter &= " AND VyberBudovy=True"
+                        'End If
 
                         Me.QryObjednavkaBindingSource.Filter = strFilter
                         Me.QryObjednavkaBindingNavigator.BindingSource.Filter = strFilter
@@ -2409,8 +2464,6 @@ Public Class PrehledObjednavek
         Next
 
     End Sub
-
-
 
 
 End Class

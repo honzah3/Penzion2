@@ -208,6 +208,7 @@ Public Class JednotnaCenaUbytovani
                 Call subVypocetDeti()
 
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Dospělí bez koupelny (s DPH) - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
 
@@ -357,6 +358,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_6_15 bez koupelny - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -372,6 +374,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_6_15 s koupelnou - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -387,6 +390,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_2_6 bez koupelny - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -402,6 +406,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_6_15 s koupelnou - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -417,6 +422,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_0_2 bez koupelny - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -432,6 +438,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Deti_0_2 s koupelnou - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -456,6 +463,7 @@ Public Class JednotnaCenaUbytovani
                 Dospeli_sK_bezDPHTextBox.Text = strZaokrouhleni
 
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Dospělí s koupelnou (s DPH) - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -499,6 +507,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Pes - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -514,6 +523,7 @@ Public Class JednotnaCenaUbytovani
 
             If strNew <> strOld Then
                 Call subLog("PLATBY (" & strJmenoLog & "):  JEDNOTNÁ CENA změna - Přistýlka - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -659,6 +669,7 @@ Public Class JednotnaCenaUbytovani
                 Call subVypocetDeti()
 
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Dospělí bez koupelny (bez DPH) - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 Me.Validate()
                 Me.RegCenikyJednotnaCenaBindingSource.EndEdit()
@@ -704,6 +715,7 @@ Public Class JednotnaCenaUbytovani
                 Dospeli_sK_sDPHTextBox.Text = strZaokrouhleni
 
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna - Dospělí s koupelnou (bez DPH) - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 Me.Validate()
                 Me.RegCenikyJednotnaCenaBindingSource.EndEdit()
@@ -781,6 +793,7 @@ Public Class JednotnaCenaUbytovani
                 Dospeli_sK_sDPHTextBox.Text = strZaokrouhleni
 
                 Call subLog("PLATBY (" & strJmenoLog & "): JEDNOTNÁ CENA změna sazby DPH - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 Me.Validate()
                 Me.RegCenikyJednotnaCenaBindingSource.EndEdit()

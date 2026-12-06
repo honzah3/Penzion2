@@ -582,6 +582,7 @@ Public Class Mail
 
         ' Zápis do Logů
         Call subLog("AUTOMATICKY GENEROVANÝ MAIL     " & strCisloMailu & "     OD:  " & Me.TextBoxOd.Text & "     KOMU:  " & TextBoxKomu.Text, strObj, strZak)
+        Call subCopyToDiskGoogle()
 
         ' Zápis do Poznámky
         If strPoznamka = "" Then
@@ -622,6 +623,7 @@ Public Class Mail
 
                 ' Zápis do Logů
                 Call subLog("AUTOMATICKY GENEROVANÝ MAIL (kopie)     " & strCisloMailu & "     OD:  " & Me.TextBoxOd.Text & "     KOMU: hirschj@volny.cz", strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 ' Zápis do Poznámky
                 If strPoznamka = "" Then
@@ -670,6 +672,7 @@ Public Class Mail
 
                 ' Zápis do Logů
                 Call subLog("AUTOMATICKY GENEROVANÝ MAIL (kopie)     " & strCisloMailu & "     OD:  " & Me.TextBoxOd.Text & "     KOMU:  info@zlebskalhotka.cz", strObj, strZak)
+                Call subCopyToDiskGoogle()
 
                 ' Zápis do Poznámky
                 If strPoznamka = "" Then

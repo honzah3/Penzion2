@@ -811,6 +811,7 @@ Module ModulePlatby
             If strZbyvaDoplatitOld <> strZbyvaDoplatit Then
                 Dim strCapture As String = "Změna účtované platby u objednávky " & JmenoZakaznika & ":" & vbCrLf & "- původní cena " & strZbyvaDoplatitOld & vbCrLf & "- nová cena " & strZbyvaDoplatit
                 Call subLog("PLATBY ZMĚNA (" & strJmenoLog & "): Změna účtované platby u objednávky - původní cena " & strZbyvaDoplatitOld & " - nová cena " & strZbyvaDoplatit, strID_Objednavka, strID_Zakaznik)
+                Call subCopyToDiskGoogle()
                 MsgBox(strCapture, MsgBoxStyle.Information, "Změna platby (objednávka " & strID_Objednavka & ")")
             End If
 

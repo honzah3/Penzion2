@@ -183,6 +183,7 @@ Module ModuleCalendar
                     strObj = My.Forms.Objednavka.IDTextBox.Text
                     strZak = ""
                     Call subLog("KALENDÁŘ: data pro kalendář Thunderbild byla úspěšně vygenerována", "", "")
+                    Call subCopyToDiskGoogle()
                 End If
 
                 cn.Close()
@@ -193,6 +194,7 @@ Module ModuleCalendar
                 strObj = ""
                 strZak = ""
                 Call subLog("KALENDÁŘ: Chyba - data pro kalendář Thunderbild nebyla vygenerována", "", "")
+                Call subCopyToDiskGoogle()
 
                 Dim strMessageError As String = “Chyba v modulu VygenerujICS.“ & vbCrLf & ex.Message
                 Dim strCaption As String = "Systémová zpráva"
@@ -221,6 +223,7 @@ Module ModuleCalendar
                 strObj = ""
                 strZak = ""
                 Call subLog("KALENDÁŘ: Chyba v modulu Zápis položky", "", "")
+                Call subCopyToDiskGoogle()
 
                 Dim strMessageError As String = “Chyba v modulu ZapisPolozky.“ & vbCrLf & ex.Message
                 Dim strCaption As String = "Systémová zpráva"
@@ -432,6 +435,7 @@ Module ModuleCalendar
                     strObj = ""
                     strZak = ""
                     Call subLog("EXPORT do přírůstkového kalendáře, exportováno " & strPocetZaznamu & " záznamů", "", "")
+                    Call subCopyToDiskGoogle()
                 End If
 
                 cn.Close()
@@ -442,6 +446,7 @@ Module ModuleCalendar
                 strObj = ""
                 strZak = ""
                 Call subLog("KALENDÁŘ: Chyba - data pro kalendář Google nebyla vygenerována", "", "")
+                Call subCopyToDiskGoogle()
 
                 Dim strMessageError As String = “Chyba v modulu CalendarPrirustkovyICS.“ & vbCrLf & ex.Message
                 Dim strCaption As String = "Systémová zpráva"
@@ -714,9 +719,11 @@ Module ModuleCalendar
                     If strCalendarAutoOrMan = False Then
                         MsgBox("SOUHRNNÝ KALENDÁŘ" & vbCrLf & "Data pro souhrnný kalendář byla úspěšně vygenerována." & vbCrLf & strTextMsg, 64, "Systémová zpráva")
                         Call subLog("EXPORT do souhrnného kalendáře, exportováno " & strPocetZaznamu & " záznamů", "", "")
+                        Call subCopyToDiskGoogle()
                     Else
                         'My.Forms.FormExit.LabelCalendar.Text = strTextMsg
                         Call subLog("AUTOMATICKÝ EXPORT do kalendáře, exportováno " & strPocetZaznamu & " záznamů", "", "")
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -728,7 +735,7 @@ Module ModuleCalendar
                 strObj = ""
                 strZak = ""
                 Call subLog("KALENDÁŘ: Chyba - data pro souhrnný kalendář nebyla vygenerována", "", "")
-
+                Call subCopyToDiskGoogle()
                 Dim strMessageError As String = “Chyba v modulu SouhrnnyICS.“ & vbCrLf & ex.Message
                 Dim strCaption As String = "Systémová zpráva"
                 System.Windows.Forms.MessageBox.Show(strMessageError, strCaption, MessageBoxButtons.OK, MessageBoxIcon.Error)

@@ -589,6 +589,7 @@ Public Class Objednavka
                     strJmenoLog = fncJmenoZakaznika(strZak)
 
                     Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna UBYTOVÁNÍ - na: " & Me.CheckBoxUbytovani.CheckState, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
             Else
                 If Me.DatumDoDateTimePicker.Value <= Me.DatumOdDateTimePicker.Value Then
@@ -605,6 +606,7 @@ Public Class Objednavka
                 strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna UBYTOVÁNÍ - na: " & Me.CheckBoxUbytovani.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
 
             End If
 
@@ -678,6 +680,7 @@ Public Class Objednavka
                     strZak = strID_Zakaznik
                     strJmenoLog = fncJmenoZakaznika(strZak)
                     Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna STRAVOVÁNÍ - na: " & Me.CheckBoxStravovani.CheckState, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
 
             Else
@@ -688,6 +691,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna STRAVOVÁNÍ - na: " & Me.CheckBoxStravovani.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
             If strNovaObjednavka = "True" Then
@@ -819,6 +823,8 @@ Public Class Objednavka
                     strZak = strID_Zakaznik
                     strJmenoLog = fncJmenoZakaznika(strZak)
                     Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") OBJEDNÁVKA OBNOVENA", strObj, strZak)
+                    Call subCopyToDiskGoogle()
+
                 End If
 
             Else
@@ -865,6 +871,7 @@ Public Class Objednavka
                     strZak = strID_Zakaznik
                     strJmenoLog = fncJmenoZakaznika(strZak)
                     Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") OBJEDNÁVKA ZRUŠENA", strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
 
             End If
@@ -959,6 +966,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Objednávka přijata - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -985,6 +993,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu ubytovaných Dospělí - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1011,6 +1020,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu ubytovaných Děti 6-15 - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1037,6 +1047,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu ubytovaných Děti 2-6 - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
         Catch ex As Exception
             MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
@@ -1062,6 +1073,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu ubytovaných Děti 0-2 - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1090,6 +1102,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtů Snídaně - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1118,6 +1131,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtů Oběd - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1146,6 +1160,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtů Večeře - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1174,6 +1189,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtů Polopenze - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1202,6 +1218,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtů Plná penze - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1219,8 +1236,10 @@ Public Class Objednavka
 
         If Me.CheckBoxSal.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Sál - na: " & Me.CheckBoxSal.CheckState, strObj, strZak)
+            Call subCopyToDiskGoogle()
         Else
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Sál - na: " & Me.CheckBoxSal.CheckState, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
     End Sub
@@ -1234,8 +1253,10 @@ Public Class Objednavka
             strJmenoLog = fncJmenoZakaznika(strZak)
             If Me.CheckBoxKola.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Kola - na: " & Me.CheckBoxKola.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Kola - na: " & Me.CheckBoxKola.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1255,8 +1276,10 @@ Public Class Objednavka
             strJmenoLog = fncJmenoZakaznika(strZak)
             If Me.CheckBoxDetskaPostylka.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Dětská postýlka - na: " & Me.CheckBoxDetskaPostylka.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Dětská postýlka - na: " & Me.CheckBoxDetskaPostylka.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1289,6 +1312,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Odpověď odeslána - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1322,6 +1346,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Závazně datum - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1348,6 +1373,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") Záloha vyžádána - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1374,6 +1400,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Záloha zaplacena - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1432,7 +1459,7 @@ Public Class Objednavka
                         strZak = strID_Zakaznik
                         strJmenoLog = fncJmenoZakaznika(strZak)
                         Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Datum Do - z: " & strOld & " - na: " & strNew, strObj, strZak)
-
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
             End If
@@ -1486,6 +1513,7 @@ Public Class Objednavka
                 End If
 
                 Call subLog(strLogPoznamka, strObj, strZak)
+                Call subCopyToDiskGoogle()
 
             End If
 
@@ -1599,6 +1627,8 @@ Public Class Objednavka
                     strJmenoLog = fncJmenoZakaznika(strZak)
 
                     Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna AKCE V RESTAURACI - na: " & Me.CheckBoxAkceRestaurace.CheckState, strObj, strZak)
+                    Call subCopyToDiskGoogle()
+
                     Me.PocetOsobAkceTextBox.Text = 0
                     Me.CheckBoxSvatba.Checked = False
                     Me.CheckBoxSvatbaVMiste.Checked = False
@@ -1613,6 +1643,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna AKCE V RESTAURACI - na: " & Me.CheckBoxAkceRestaurace.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
             If strNovaObjednavka = "TRUE" Then
@@ -1669,6 +1700,7 @@ Public Class Objednavka
                 strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu osob Akce v restauraci - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1687,8 +1719,10 @@ Public Class Objednavka
 
             If Me.CheckBoxNajem.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Nájem - na: " & Me.CheckBoxNajem.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Nájem - na: " & Me.CheckBoxNajem.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1707,8 +1741,10 @@ Public Class Objednavka
 
             If Me.CheckBoxOslava.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Oslava - na: " & Me.CheckBoxOslava.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Oslava - na: " & Me.CheckBoxOslava.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1727,8 +1763,10 @@ Public Class Objednavka
 
             If Me.CheckBoxSvatbaVMiste.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Svatba v místě - na: " & Me.CheckBoxSvatbaVMiste.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Svatba v místě - na: " & Me.CheckBoxSvatbaVMiste.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1747,8 +1785,10 @@ Public Class Objednavka
 
             If Me.CheckBoxSvatba.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Svatba - na: " & Me.CheckBoxSvatba.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Svatba - na: " & Me.CheckBoxSvatba.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1767,8 +1807,10 @@ Public Class Objednavka
 
             If Me.SnidaneCheckBox.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Snídaně - na: " & Me.SnidaneCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Snídaně - na: " & Me.SnidaneCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1787,8 +1829,10 @@ Public Class Objednavka
 
             If Me.ObedCheckBox.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Oběd - na: " & Me.ObedCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Oběd - na: " & Me.ObedCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1807,8 +1851,10 @@ Public Class Objednavka
 
             If Me.VecereCheckBox.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Večeře - na: " & Me.VecereCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Večeře - na: " & Me.VecereCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1827,8 +1873,10 @@ Public Class Objednavka
 
             If Me.PolopenzeCheckBox.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Polopenze - na: " & Me.PolopenzeCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Polopenze - na: " & Me.PolopenzeCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1847,8 +1895,10 @@ Public Class Objednavka
 
             If Me.PlnaPenzeCheckBox.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Plná penze - na: " & Me.PlnaPenzeCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Plná penze - na: " & Me.PlnaPenzeCheckBox.CheckState, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -2097,6 +2147,7 @@ Public Class Objednavka
             strJmenoLog = fncJmenoZakaznika(strZak)
 
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Zrušeno dne - z: " & strOld & " - na: " & strNew, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
     End Sub
@@ -2116,6 +2167,7 @@ Public Class Objednavka
             strJmenoLog = fncJmenoZakaznika(strZak)
 
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna počtu Psů - z: " & strOld & " - na: " & strNew, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
     End Sub
 
@@ -2156,8 +2208,10 @@ Public Class Objednavka
 
         If Me.CheckBoxTubus.CheckState = CheckState.Unchecked And strNovaObjednavka = "False" Then
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Tubus - na: " & Me.CheckBoxTubus.CheckState, strObj, strZak)
+            Call subCopyToDiskGoogle()
         Else
             Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Tubus - na: " & Me.CheckBoxTubus.CheckState, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
     End Sub
@@ -2308,6 +2362,7 @@ Public Class Objednavka
                 strZak = strID_Zakaznik
                 strJmenoLog = fncJmenoZakaznika(strZak)
                 Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") nová objednávka Datum Od: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 If strNew <> strOld Then
                     If MsgBox("Opravdu chcete změnit Datum Od?", 36, "Systémová zpráva") = vbNo Then
@@ -2346,7 +2401,7 @@ Public Class Objednavka
                         strZak = strID_Zakaznik
                         strJmenoLog = fncJmenoZakaznika(strZak)
                         Call subLog("OBJEDNÁVKA (" & strJmenoLog & ") změna Datum Od - z: " & strOld & " - na: " & strNew, strObj, strZak)
-
+                        Call subCopyToDiskGoogle()
                         'Me.DatumDoDateTimePicker.Select()
 
                     End If

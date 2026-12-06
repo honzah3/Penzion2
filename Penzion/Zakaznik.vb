@@ -550,9 +550,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") E-mail:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna E-mail - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -596,6 +598,7 @@ Public Class Zakaznik
                     End If
 
                     Call subLog(strLogPoznamka, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         strLogPoznamka = "ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Poznámka" & vbCrLf & "- z: " & strOld & vbCrLf & "  na: " & strNew
@@ -689,9 +692,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Titul:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Titul - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -766,6 +771,7 @@ Public Class Zakaznik
 
 
             Call subLog("ZÁKAZNÍK : Nový zákazník", "", "")
+            Call subCopyToDiskGoogle()
             Me.PrijmeniTextBox.Focus()
 
         Catch ex As Exception
@@ -809,6 +815,7 @@ Public Class Zakaznik
             strZak = strID_Zakaznik
 
             Call subLog("OBJEDNÁVKA (" & Me.PrijmeniTextBox.Text & " " & Me.JmenoTextBox.Text & ") NOVÁ OBJEDNÁVKA", strObj, strZak)
+            Call subCopyToDiskGoogle()
 
             strNovaObjednavka = True
 
@@ -870,9 +877,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") PSČ:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna PSČ - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -899,9 +908,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Ulice:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Ulice - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -936,9 +947,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Město:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Město - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -964,9 +977,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Země: " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Země - z: " & strOld & " na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -1202,8 +1217,10 @@ Public Class Zakaznik
 
             If strVarovani = True Then
                 Call subLog("ZÁKAZNÍK (" & strJmenoLog & ") NASTAVENO Problémový zákazník", strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("ZÁKAZNÍK (" & strJmenoLog & ") ZRUŠENO nastavení Problémový zákazník", strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1426,9 +1443,11 @@ Public Class Zakaznik
 
             If strNovyZakaznik = "True" Then
                 Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Telefon 1 - " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 If strNew <> strOld Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Telefon 1 - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
             End If
 
@@ -1448,9 +1467,11 @@ Public Class Zakaznik
 
             If strNovyZakaznik = "True" Then
                 Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Telefon 2 - " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 If strNew <> strOld Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Telefon 2 - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
             End If
 
@@ -1557,6 +1578,7 @@ Public Class Zakaznik
                 If strNovyZakaznik = True Then
                     'strJmenoLog = strNew
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & ") - NOVÝ ZÁKAZNÍK - Příjmení:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     ' Načtení proměnných a jména pro logy
                     strObj = ""
@@ -1565,6 +1587,7 @@ Public Class Zakaznik
 
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & ") změna Příjmení - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -1589,9 +1612,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & ") - NOVÝ ZÁKAZNÍK - Jméno:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & ") změna Jméno - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -1617,9 +1642,11 @@ Public Class Zakaznik
 
                 If strNovyZakaznik = "True" Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Datum narození:  " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 Else
                     If strNew <> strOld Then
                         Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Datum narození - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                        Call subCopyToDiskGoogle()
                     End If
                 End If
 
@@ -1643,9 +1670,11 @@ Public Class Zakaznik
 
             If strNovyZakaznik = "True" Then
                 Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") Číslo OP:  " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 If strNew <> strOld Then
                     Call subLog("ZÁKAZNÍK (" & Me.PrijmeniTextBox.Text & Me.JmenoTextBox.Text & ") změna Číslo OP - z: " & strOld & "  na: " & strNew, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                 End If
             End If
 

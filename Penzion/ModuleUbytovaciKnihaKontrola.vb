@@ -140,6 +140,7 @@ Module ModuleUbytovaciKnihaKontrola
                     End If
 
                     Call subLog("UBYTOVACÍ KNIHA zrušení záznamu " & strJmenoLog & " (" & bsUK.Current("DatumOd") & " - " & bsUK.Current("DatumDo") & ")", strObj, strZak)
+                    Call subCopyToDiskGoogle()
                     strPocetOpravenychZaznamu += 1
                     bsUK.RemoveCurrent()
                     bsUK.MoveNext()
@@ -210,6 +211,7 @@ Module ModuleUbytovaciKnihaKontrola
                                 bsUK.Current("Pokoje1") = " - aut"
                                 strPocetOpravenychZaznamu += 1
                                 Call subLog("UBYTOVACÍ KNIHA doplnění Budova 1 u " & strJmenoLog, strObj, strZak)
+                                Call subCopyToDiskGoogle()
                             End If
                         End If
 
@@ -220,6 +222,7 @@ Module ModuleUbytovaciKnihaKontrola
                                 bsUK.Current("Pokoje1") = " - aut"
                                 strPocetOpravenychZaznamu += 1
                                 Call subLog("UBYTOVACÍ KNIHA doplnění Budova 2 u " & strJmenoLog, strObj, strZak)
+                                Call subCopyToDiskGoogle()
                             End If
                         End If
 
@@ -230,6 +233,7 @@ Module ModuleUbytovaciKnihaKontrola
                                 bsUK.Current("Pokoje1") = " - aut"
                                 strPocetOpravenychZaznamu += 1
                                 Call subLog("UBYTOVACÍ KNIHA doplnění Budova 3 u " & strJmenoLog, strObj, strZak)
+                                Call subCopyToDiskGoogle()
                             End If
                         End If
 
@@ -260,8 +264,9 @@ Module ModuleUbytovaciKnihaKontrola
                                             bsUK.Current("ID_Budova") = 1
                                             bsUK.Current("Pokoje1") = " - aut"
                                             strPocetOpravenychZaznamu += 1
-                                            Call subLog("UBYTOVACÍ KNIHA doplnění Budova 1 u " & strJmenoLog, strObj, strZak)
-                                        End If
+                                        Call subLog("UBYTOVACÍ KNIHA doplnění Budova 1 u " & strJmenoLog, strObj, strZak)
+                                        Call subCopyToDiskGoogle()
+                                    End If
                                     End If
 
                                 If boolBudova2 = True Then
@@ -271,6 +276,7 @@ Module ModuleUbytovaciKnihaKontrola
                                         bsUK.Current("Pokoje1") = " - aut"
                                         strPocetOpravenychZaznamu += 1
                                         Call subLog("UBYTOVACÍ KNIHA doplnění Budova 2 u " & strJmenoLog, strObj, strZak)
+                                        Call subCopyToDiskGoogle()
                                     End If
                                 End If
 
@@ -281,6 +287,7 @@ Module ModuleUbytovaciKnihaKontrola
                                         bsUK.Current("Pokoje1") = " - aut"
                                         strPocetOpravenychZaznamu += 1
                                         Call subLog("UBYTOVACÍ KNIHA doplnění Budova 3 u " & strJmenoLog, strObj, strZak)
+                                        Call subCopyToDiskGoogle()
                                     End If
                                 End If
 
@@ -345,6 +352,7 @@ Module ModuleUbytovaciKnihaKontrola
                     End If
 
                     Call subLog("UBYTOVACÍ KNIHA není uvedeno číslo budovy u " & strJmenoLog, strObj, strZak)
+                    Call subCopyToDiskGoogle()
 
                     strPocetOpravenychZaznamu += 1
                 End If
@@ -375,9 +383,11 @@ Module ModuleUbytovaciKnihaKontrola
 
             If strPocetOpravenychZaznamu > 0 Then
                 Call subLog("UBYTOVACÍ KNIHA Zkontrolováno celkem " & strPocetZaznamu & " záznamů ", "", "")
+                Call subCopyToDiskGoogle()
                 MsgBox("Zkontrolováno celkem " & strPocetZaznamu & " záznamů v Ubytovací knize." & vbCrLf & "Opraveno " & strPocetOpravenychZaznamu & " záznamů (viz záznam logů).", MsgBoxStyle.Information, "Kontrola Ubytovací knihy")
             Else
                 Call subLog("UBYTOVACÍ KNIHA Zkontrolováno celkem " & strPocetZaznamu & " záznamů, opraveno " & strPocetOpravenychZaznamu & " záznamů.", "", "")
+                Call subCopyToDiskGoogle()
                 MsgBox("Zkontrolováno celkem " & strPocetZaznamu & " záznamů v Ubytovací knize." & vbCrLf & "Opraveno " & strPocetOpravenychZaznamu & " záznamů.", MsgBoxStyle.Information, "Kontrola Ubytovací knihy")
             End If
 
@@ -445,6 +455,7 @@ Module ModuleUbytovaciKnihaKontrola
             bsUK.EndEdit()
             strPocetOpravenychZaznamu += 1
             Call subLog("UBYTOVACÍ KNIHA doplnění záznamu do UK s nastavením Budova=1 u " & strJmenoLog, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
         If boolBudova2 = True Then
@@ -469,6 +480,7 @@ Module ModuleUbytovaciKnihaKontrola
             bsUK.EndEdit()
             strPocetOpravenychZaznamu += 1
             Call subLog("UBYTOVACÍ KNIHA doplnění záznamu do UK s nastavením Budova=2 u " & strJmenoLog, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
         If boolBudova3 = True Then
@@ -493,6 +505,7 @@ Module ModuleUbytovaciKnihaKontrola
             bsUK.EndEdit()
             strPocetOpravenychZaznamu += 1
             Call subLog("UBYTOVACÍ KNIHA doplnění záznamu do UK s nastavením Budova=3 u " & strJmenoLog, strObj, strZak)
+            Call subCopyToDiskGoogle()
         End If
 
         bsUK.EndEdit()

@@ -59,6 +59,7 @@
 
             ' Položka -1 znamená, že se při logování nezvýší číslo revize dat
             Call subLog("ZALOHA DAT - úspěšně zálohováno do souboru " & prgLastBackupFile, "", "")
+            Call subCopyToDiskGoogle()
 
             My.Forms.SystemovaZprava1.ShowDialog()
 
@@ -87,6 +88,8 @@
             If Not IO.Directory.Exists(AdresarZaloha) Then
                 MsgBox("Adresář se zálohovanými daty nebyl nelezen.", MsgBoxStyle.Critical, "Systémová zpráva")
                 Call subLog("OBNOVA - obnova dat nebyla úspěšně provedena", "", "")
+                Call subCopyToDiskGoogle()
+
                 Exit Sub
             End If
 
@@ -106,10 +109,11 @@
             ' Kopírování pomocného datového souboru do ostrého datového souboru
             IO.File.Copy(PracovniAdresar & "\DataPenzion_Obnova.accdb", PracovniAdresar & "\DataPenzion.accdb", True)
 
-            ' Kopírování datového souboru do Dropbox
+            ' Kopírování datového souboru do Disk Google G
             Call subCopyToDiskGoogle()
 
             Call subLog("OBNOVA DAT - úspěšně obnoveno ze souboru " & strJmenoZaloha, "", "")
+            Call subCopyToDiskGoogle()
 
             ' Smazání pomocného datového soubru
             If IO.File.Exists(PracovniAdresar & "\" & "DataPenzion_Obnova.accdb") Then

@@ -40,7 +40,7 @@
     <SuiteName>Jan Hirsch</SuiteName>
     <WebPage>publish.htm</WebPage>
     <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
-    <ApplicationRevision>2573</ApplicationRevision>
+    <ApplicationRevision>2584</ApplicationRevision>
     <ApplicationVersion>1.17.3.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <PublishWizardCompleted>true</PublishWizardCompleted>
@@ -377,12 +377,6 @@
       <DependentUpon>ServisLogQry.vb</DependentUpon>
     </Compile>
     <Compile Include="ServisLogQry.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ServisLogy.Designer.vb">
-      <DependentUpon>ServisLogy.vb</DependentUpon>
-    </Compile>
-    <Compile Include="ServisLogy.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="SeznamUbytovanych.Designer.vb">
@@ -975,9 +969,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ServisLogQry.resx">
       <DependentUpon>ServisLogQry.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ServisLogy.resx">
-      <DependentUpon>ServisLogy.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ServisStatistika.resx">
       <DependentUpon>ServisStatistika.vb</DependentUpon>

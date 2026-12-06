@@ -480,6 +480,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Sleva % - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -547,8 +548,10 @@ Public Class Platby
 
             If strJednotnaCena = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Nastavení jednotné ceny", strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("PLATBY (" & strJmenoLog & ") - Nastavení jednotné ceny ukončeno", strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
             Call SubTlacitkaPristup()
@@ -610,6 +613,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Sleva Kč - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -663,6 +667,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum splatnosti - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -719,6 +724,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum vystavení - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -772,6 +778,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum zaplacení - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -812,6 +819,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Číslo faktury - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -847,6 +855,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Placeno komu - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -882,6 +891,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Způsob úhrady - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -946,6 +956,7 @@ Public Class Platby
                 StrJmenoLog=fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Platba celkem - z: " & strOld & " - na: " & strNew, strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
             If strCenaZaDum = True And Me.IDComboBoxBudova.Text = "" Then
@@ -1025,8 +1036,10 @@ Public Class Platby
 
             If strCenaZaDum = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena za dům zapnuto", strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena za dům vypnuto", strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception
@@ -1085,11 +1098,13 @@ Public Class Platby
                 strNew = "TRUE"
 
                 Call subLog("PLATBY (" & strJmenoLog & ") nastavení ZAPLACENO - zamknutí záznamu", strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 strOld = "TRUE"
                 strNew = "FALSE"
 
                 Call subLog("PLATBY (" & strJmenoLog & ") zrušení ZAPLACENO - odemknutí záznamu", strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
             ''Me.TblPlatbyZaUbytovaniSouhrnBindingSource.Current("Zaplaceno") = strZaplaceno
@@ -1213,8 +1228,10 @@ Public Class Platby
 
             If strPlatneCeniky = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena dle ceníku zapnuto", strObj, strZak)
+                Call subCopyToDiskGoogle()
             Else
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena dle ceníku vypnuto", strObj, strZak)
+                Call subCopyToDiskGoogle()
             End If
 
         Catch ex As Exception

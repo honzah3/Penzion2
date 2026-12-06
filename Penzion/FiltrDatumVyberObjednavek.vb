@@ -3,6 +3,9 @@
 Public Class FiltrDatumVyberObjednavek
     Private Sub ButtonKonec_Click(sender As System.Object, e As System.EventArgs) Handles ButtonKonec.Click
 
+        strFilterObjednavek = "VyberDatumu"
+        strFilterObjednavekOld = strFilterObjednavek
+        Cursor = Cursors.WaitCursor
         Me.Close()
 
     End Sub
@@ -16,7 +19,11 @@ Public Class FiltrDatumVyberObjednavek
         End If
 
         ' F2 - Výběr objednávek
-        If e.KeyCode = Keys.F2 Then Me.Close()
+        If e.KeyCode = Keys.F2 Then
+            strFilterObjednavek = "VyberDatumu"
+            strFilterObjednavekOld = strFilterObjednavek
+            Me.Close()
+        End If
 
     End Sub
 
@@ -102,18 +109,18 @@ Public Class FiltrDatumVyberObjednavek
             Me.CheckBoxUbyt.Focus()
         End If
 
-        If Me.CheckBoxUbyt.Checked = False Then
-            CheckBoxBudova1.Enabled = False
-            CheckBoxBudova2.Enabled = False
-            CheckBoxBudova3.Enabled = False
-            boolBudova1 = True
-            boolBudova2 = True
-            boolBudova3 = True
-        Else
-            CheckBoxBudova1.Enabled = True
-            CheckBoxBudova2.Enabled = True
-            CheckBoxBudova3.Enabled = True
-        End If
+        'If Me.CheckBoxUbyt.Checked = False Then
+        '    CheckBoxBudova1.Enabled = False
+        '    CheckBoxBudova2.Enabled = False
+        '    CheckBoxBudova3.Enabled = False
+        '    boolBudova1 = True
+        '    boolBudova2 = True
+        '    boolBudova3 = True
+        'Else
+        '    CheckBoxBudova1.Enabled = True
+        '    CheckBoxBudova2.Enabled = True
+        '    CheckBoxBudova3.Enabled = True
+        'End If
 
         boolUbyt = Me.CheckBoxUbyt.Checked
 
@@ -172,7 +179,17 @@ Public Class FiltrDatumVyberObjednavek
             boolBudova1 = False
         End If
 
-        Call SubUbytovaniCheckBox()
+        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = False Then
+            CheckBoxBudova1.Checked = True
+            CheckBoxBudova2.Checked = True
+            CheckBoxBudova3.Checked = True
+            boolBudova1 = True
+            boolBudova2 = True
+            boolBudova3 = True
+            MsgBox("Musí být vybrána alespoň jedna budova.", MsgBoxStyle.Critical, "Systémová zpráva")
+        End If
+
+        'Call SubUbytovaniCheckBox()
 
     End Sub
 
@@ -184,7 +201,17 @@ Public Class FiltrDatumVyberObjednavek
             boolBudova2 = False
         End If
 
-        Call SubUbytovaniCheckBox()
+        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = False Then
+            CheckBoxBudova1.Checked = True
+            CheckBoxBudova2.Checked = True
+            CheckBoxBudova3.Checked = True
+            boolBudova1 = True
+            boolBudova2 = True
+            boolBudova3 = True
+            MsgBox("Musí být vybrána alespoň jedna budova.", MsgBoxStyle.Critical, "Systémová zpráva")
+        End If
+
+        'Call SubUbytovaniCheckBox()
 
     End Sub
 
@@ -196,22 +223,32 @@ Public Class FiltrDatumVyberObjednavek
             boolBudova3 = False
         End If
 
-        Call SubUbytovaniCheckBox()
-
-    End Sub
-
-
-    Private Sub SubUbytovaniCheckBox()
-
-        If CheckBoxBudova1.CheckState = CheckState.Unchecked And CheckBoxBudova2.CheckState = CheckState.Unchecked And CheckBoxBudova3.CheckState = CheckState.Checked Then
-            CheckBoxRest.Enabled = False
-            CheckBoxRest.CheckState = CheckState.Unchecked
-        Else
-            CheckBoxRest.Enabled = True
-            CheckBoxRest.CheckState = CheckState.Checked
+        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = False Then
+            CheckBoxBudova1.Checked = True
+            CheckBoxBudova2.Checked = True
+            CheckBoxBudova3.Checked = True
+            boolBudova1 = True
+            boolBudova2 = True
+            boolBudova3 = True
+            MsgBox("Musí být vybrána alespoň jedna budova.", MsgBoxStyle.Critical, "Systémová zpráva")
         End If
 
+        '''Call SubUbytovaniCheckBox()
+
     End Sub
+
+
+    'Private Sub SubUbytovaniCheckBox()
+
+    '    If CheckBoxBudova1.CheckState = CheckState.Unchecked And CheckBoxBudova2.CheckState = CheckState.Unchecked And CheckBoxBudova3.CheckState = CheckState.Checked Then
+    '        CheckBoxRest.Enabled = False
+    '        CheckBoxRest.CheckState = CheckState.Unchecked
+    '    Else
+    '        CheckBoxRest.Enabled = True
+    '        CheckBoxRest.CheckState = CheckState.Checked
+    '    End If
+
+    'End Sub
 
     Private Sub FiltrDatumVyberObjednavek_Activated(sender As Object, e As EventArgs) Handles Me.Activated
 

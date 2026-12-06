@@ -99,6 +99,7 @@
 
                     ' Kontrola a odstranění prázdných záznamů 
                     Call subLog("UBYTOVACÍ KNIHA - odstraněn prázdný záznam  ID=" & rsUK.Fields("ID").Value, strObj, strZak)
+                    Call subCopyToDiskGoogle()
                     rsUK.Delete()
 
                 Else
@@ -198,6 +199,7 @@
             End If
 
             Call subLog("UBYTOVACÍ KNIHA - Z UK do evidence Zákazníků doplněno " & strPocetZaznamu & " záznamů.", "", "")
+            Call subCopyToDiskGoogle()
 
             Do While Not rsPorovnani.BOF And Not rsPorovnani.EOF
                 rsZak.AddNew()
@@ -217,6 +219,7 @@
                 rsZak.Update()
 
                 Call subLog("ZÁKAZNÍK - Z UK do evidence Zákazníků doplněno: " & rsPorovnani.Fields("Prijmeni").Value & "  " & rsPorovnani.Fields("Jmeno").Value, "", "")
+                Call subCopyToDiskGoogle()
 
                 rsPorovnani.MoveNext()
             Loop
@@ -332,7 +335,7 @@
 
                 'MsgBox("V ubytovací knize není uvedeno ID zákazníka u záznamu " & strPrijmeni & " " & strJmeno & "(ID_UK=" & ID_UK & ")" & vbCrLf & "Záznam bude porovnán podle jména a příjmení.", MsgBoxStyle.Information, "Porovnání UK a Zak")
                 Call subLog("UBYTOVACÍ KNIHA - v záznamu ID_UK=" & ID_UK & " není uvedeno ID zákazníka. Záznam bude porovnán podle jména a příjmení.", "", "")
-
+                Call subCopyToDiskGoogle()
 
             Else
 
@@ -421,8 +424,10 @@
                             rsUK.Fields("ID_Zakaznik").Value = rsZak.Fields("ID").Value
                             rsUK.Update()
                             Call subLog("UBYTOVACÍ KNIHA - doplnění ID Zákazníka:  " & rsUK.Fields("Prijmeni").Value & " " & rsUK.Fields("Jmeno").Value, "", idZak)
+                            Call subCopyToDiskGoogle()
                         Else
                             Call subLog("UBYTOVACÍ KNIHA - nemohlo být doplněno ID Zákazníka v záznamu " & rsUK.Fields("ID").Value, "", "")
+                            Call subCopyToDiskGoogle()
                         End If
                     End If
 
@@ -571,6 +576,7 @@
 
                 Call subLog("UBYTOVACÍ KNIHA - z UK do evidence Zákazníků doplněno:  " & Prijmeni & " " & Jmeno, IDObj, "")
                 Call subLog("ZÁKAZNÍK - z UK do evidence Zákazníků doplněno:  " & Prijmeni & " " & Jmeno, IDObj, "")
+                Call subCopyToDiskGoogle()
             End If
 
             rsObj.Close()

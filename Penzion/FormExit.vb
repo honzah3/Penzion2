@@ -172,10 +172,8 @@
 
             SystemovaZprava4.Show()
             SystemovaZprava4.Refresh()
-            Application.DoEvents() ' vynutí překreslení formuláře/labelu
 
-            ' Opakované spuštění aplikace
-            'OpakAPP = 0
+            Application.DoEvents() ' vynutí překreslení formuláře/labelu
 
             Call subToConfigTxt()
             Call subZapsaniZalohy()
@@ -185,8 +183,9 @@
             Call endCalendar()
 
             Call subLog(strTextKonec, "", "")
+            Call subCopyToDiskGoogle()
 
-            ' Okno se zavírá
+            ' Vymaže přihlášeného uživatele z tabulky tblPrepinace
             Call subPrihlasenyUzivatel("KONEC")
 
             Application.ExitThread()

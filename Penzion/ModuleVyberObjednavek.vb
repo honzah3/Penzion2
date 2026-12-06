@@ -1,5 +1,6 @@
 ﻿Module ModuleVyberObjednavek
     Private strPocetRadku As Integer = 0
+
     Public Sub SubVyberObjednavekDleBudovy(ByVal intBudova As Integer)
 
         Try
@@ -19,33 +20,28 @@
             rsObj.Open("qryObjednavka", cn, ADODB.CursorTypeEnum.adOpenStatic, ADODB.LockTypeEnum.adLockOptimistic)
             rsObs.Open("tblObsazenost", cn, ADODB.CursorTypeEnum.adOpenStatic, ADODB.LockTypeEnum.adLockOptimistic)
 
-            ' Filtr Přehledu objednávek jenom nezrušených /všech objednávek
-            If boolZruseno = True Then
-                strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")" _
-                        & " Or " _
-                        & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")" _
-                        & " Or " _
-                        & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "# And  " & "Zruseno=False And Ubytovani=True" & ")" _
-                        & " Or " _
-                        & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Zruseno=False And Ubytovani=True" & ")"
+            ' Inicializace teploměru
+            Dim i As Integer
+            'My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Maximum = i
+            My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Value = 0
+            My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Visible = True
+            'My.Forms.FiltrDatumVyberObjednavek.LabelProgress.Visible = True
+
+            strFilter = "(DatumOd<=#" & strDateDo & "# And " & "DatumDo>=#" & strDateOd & "#)"
+
+            If boolZruseno = False Then
+                strFilter = strFilter & " AND Zruseno=False"
             Else
-                strFilter = "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumOd<=#" & strDateDo & "# And " & "Ubytovani=True" & ")" _
-                    & " Or " _
-                    & "(" & "DatumDo>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Ubytovani=True" & ")" _
-                    & " Or " _
-                    & "(" & "DatumOd<=#" & strDateOd & "# And " & "DatumDo>=#" & strDateDo & "# And  " & "Ubytovani=True" & ")" _
-                    & " Or " _
-                    & "(" & "DatumOd>=#" & strDateOd & "# And " & "DatumDo<=#" & strDateDo & "# And " & "Ubytovani=True" & ")"
+                strFilter = strFilter & " AND Zruseno=True"
             End If
 
             rsObj.Filter = strFilter
-
-            'strPocetRadku = rsObj.RecordCount
-
-            'MsgBox("Počet řádků = " & strPocetRadku)
-            'Exit Sub
+            i = rsObj.RecordCount
+            My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Maximum = i
 
             Do While Not rsObj.BOF And Not rsObj.EOF
+
+                My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Value = My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Value + 1
 
                 Select Case intBudova
                     Case 1
@@ -81,6 +77,9 @@
             rsObs.Close()
             cn.Close()
 
+            ' Ukončení teploměru
+            My.Forms.FiltrDatumVyberObjednavek.ProgressBar1.Visible = False
+            'My.Forms.FiltrDatumVyberObjednavek.LabelProgress.Visible = False
 
         Catch ex As Exception
 
@@ -89,10 +88,5 @@
         End Try
 
     End Sub
-
-
-
-
-
 
 End Module

@@ -21,8 +21,8 @@
     Public PracovniAdresar As String        ' cesta k adresáři projektu v C:\ProgramData
     Public PracovniDatabaze As String       ' celá cesta k databázi v C:\ProgramData
 
-    Public HlavniAdresar As String         ' cesta k adresáři projektu v Dropbox
-    Public HlavniDatabaze As String        ' celá cesta k databázi v Dropbox
+    Public HlavniAdresar As String         ' cesta k adresáři projektu v Disk Google G
+    Public HlavniDatabaze As String        ' celá cesta k databázi v Disk Google G
 
     Public SaveTrue As Boolean = False      ' příznak, zda se podařilo uložení dat do databáze
 
@@ -34,6 +34,8 @@
     Public AdresarZaloha As String
     Public strJmenoZaloha As String
 
+    Public CopyFromDiskG As Boolean = False     ' určuje, zda se podařilo zkopírovat datový soubor z úložiště Disk Google G do adresáře ProgramData
+    Public CopyToDiskG As Boolean = False        ' určuje, zda se podařilo zkopírovat datový soubor z adresáře ProgramData do úložiště Disk Google G
 
     Public con As String                               ' připojovací řetězec databáze 
 

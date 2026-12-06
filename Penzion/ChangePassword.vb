@@ -57,10 +57,12 @@ Public Class ChangePassword
             rs.Update()
             MsgBox("Heslo bylo úspěšně změněno", 64, "Systémová zpráva")
             Call subLog("ADMINISTRACE: Změna hesla - heslo bylo úspěšně změněno", "", "")
+            Call subCopyToDiskGoogle()
             Cursor = Cursors.WaitCursor
         Else
             MsgBox("Heslo nebylo změněno", 16, "Systémová zpráva")
             Call subLog("ADMINISTRACE: Změna hesla - heslo NEBYLO změněno", "", "")
+            Call subCopyToDiskGoogle()
             Cursor = Cursors.WaitCursor
         End If
 
@@ -76,6 +78,8 @@ Public Class ChangePassword
         Me.DialogResult = System.Windows.Forms.DialogResult.Cancel
         MsgBox("Heslo nebylo změněno", 16, "Systémová zpráva")
         Call subLog("ADMINISTRACE: Změna hesla - heslo NEBYLO změněno", "", "")
+        Call subCopyToDiskGoogle()
+
         Cursor = Cursors.WaitCursor
 
         Me.Close()

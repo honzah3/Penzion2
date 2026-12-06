@@ -87,7 +87,7 @@
                 End If
 
                 Call subLog(strLogPoznamka, strObj, strZak)
-
+                Call subCopyToDiskGoogle()
             End If
 
             If strPoznamkaClose = "Prehled" Then

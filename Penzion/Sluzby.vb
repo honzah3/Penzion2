@@ -249,10 +249,10 @@ Public Class Sluzby
 
                     If admKontrolaDatCelkova = 1 Or admKontrolaDatCelkova = 4 Then
                         Me.ButtonKontrola.Visible = True
-                        Me.ButtonKontrolniSestavy.Visible = True
+                        'Me.ButtonKontrolniSestavy.Visible = True
                     Else
                         Me.ButtonKontrola.Visible = False
-                        Me.ButtonKontrolniSestavy.Visible = False
+                        'Me.ButtonKontrolniSestavy.Visible = False
                     End If
 
                     If admIdentifikace = 1 Or admIdentifikace = 2 Or admIdentifikace = 4 Then
@@ -327,7 +327,7 @@ Public Class Sluzby
                     Me.ButtonStatistika.Visible = False
                     Me.ButtonTrzby.Visible = False
                     Me.ButtonKontrola.Visible = False
-                    Me.ButtonKontrolniSestavy.Visible = False
+                    'Me.ButtonKontrolniSestavy.Visible = False
 
             End Select
 
@@ -354,7 +354,9 @@ Public Class Sluzby
             Me.ButtonLog.Visible = False
             Me.ButtonStatistika.Visible = False
             Me.ButtonKontrola.Visible = False
-            Me.ButtonKontrolniSestavy.Visible = False
+            'Me.ButtonKontrolniSestavy.Visible = False
+            Me.ButtonDoUloziste.Visible = False
+            Me.ButtonZUloziste.Visible = False
 
             If admZalohovani = 1 Or admZalohovani = 4 Then
                 Me.ButtonZaloha.Visible = True
@@ -479,6 +481,44 @@ Public Class Sluzby
         End If
 
     End Sub
+
+    Private Sub ButtonZUloziste_Click(sender As Object, e As EventArgs) Handles ButtonZUloziste.Click
+
+        ' Načtení dat z úložiště Disk Google G do adresáře ProgramData
+
+        Call subConnectData()
+
+        If CopyFromDiskG = True Then
+            Call subLog("Data byla úspěšně načtena z úložiště Disk Google G.", "", "")
+            Call subCopyToDiskGoogle()
+            MsgBox("Data byla úspěšně načtena z úložiště Disk Google G.", 64, "Systémová zpráva")
+        Else
+            Call subLog("Data nebyla načtena z úložiště Disk Google G.", "", "")
+            Call subCopyToDiskGoogle()
+            MsgBox("Data nebyla načtena z úložiště Disk Google G.", 48, "Systémová zpráva")
+        End If
+
+    End Sub
+
+    Private Sub ButtonDoUloziste_Click(sender As Object, e As EventArgs) Handles ButtonDoUloziste.Click
+
+        ' Zapsání  dat do úložiště Disk Google G z adresáře ProgramData
+
+        Call subCopyToDiskGoogle()
+
+        If CopyToDiskG = True Then
+            Call subLog("Data byla úspěšně zapsána do úložiště Disk Google G.", "", "")
+            Call subCopyToDiskGoogle()
+            MsgBox("Data byla úspěšně zapsána do úložiště Disk Google G.", 64, "Systémová zpráva")
+        Else
+            Call subLog("Data nebyla zapsána do úložiště Disk Google G.", "", "")
+            Call subCopyToDiskGoogle()
+            MsgBox("Data nebyla zapsána do úložiště Disk Google G.", 48, "Systémová zpráva")
+        End If
+
+
+    End Sub
+
 
 
 End Class
