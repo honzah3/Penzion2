@@ -192,197 +192,203 @@ Public Class Sluzby
 
     Private Sub Sluzby_Load(sender As Object, e As System.EventArgs) Handles Me.Load
 
-        If strPismo > 0 Then
-            ZmenLabel(Me, strPismo)
-            MakeExcludedControlsExplicit(Me)
-            Dim appFont As New System.Drawing.Font(TypPisma, strPismo) ' upravte podle potřeby
-            ApplyFontToForm(Me, appFont)
-        End If
+        Try
+
+            If strPismo > 0 Then
+                ZmenLabel(Me, strPismo)
+                MakeExcludedControlsExplicit(Me)
+                Dim appFont As New System.Drawing.Font(TypPisma, strPismo) ' upravte podle potřeby
+                ApplyFontToForm(Me, appFont)
+            End If
 
 
-        Dim cn As New ADODB.Connection
-        Dim rsPrep As New ADODB.Recordset
+            Dim cn As New ADODB.Connection
+            Dim rsPrep As New ADODB.Recordset
 
-        Dim strPrirustkovyCalendar As Boolean
-        Dim strSouhrnnyCalendar As Boolean
+            Dim strPrirustkovyCalendar As Boolean
+            Dim strSouhrnnyCalendar As Boolean
 
-        ''''''''''''''''''''''''''''''''''''''''''''''
-        ' Otestování přepínačů pro výběr kalendář
-        ''''''''''''''''''''''''''''''''''''''''''''''
-        cn.Open(con)
-        rsPrep.Open("tblPrepinace", cn, ADODB.CursorTypeEnum.adOpenForwardOnly, ADODB.LockTypeEnum.adLockOptimistic)
+            ''''''''''''''''''''''''''''''''''''''''''''''
+            ' Otestování přepínačů pro výběr kalendář
+            ''''''''''''''''''''''''''''''''''''''''''''''
+            cn.Open(con)
+            rsPrep.Open("tblPrepinace", cn, ADODB.CursorTypeEnum.adOpenForwardOnly, ADODB.LockTypeEnum.adLockOptimistic)
 
-        strPrirustkovyCalendar = rsPrep.Fields("CalendarPrirustkovy").Value
-        strSouhrnnyCalendar = rsPrep.Fields("CalendarSouhrnny").Value
+            strPrirustkovyCalendar = rsPrep.Fields("CalendarPrirustkovy").Value
+            strSouhrnnyCalendar = rsPrep.Fields("CalendarSouhrnny").Value
 
-        rsPrep.Close()
-        cn.Close()
-
-
-        If strSouhrnnyCalendar = True Or strPrirustkovyCalendar = True Then
-            Me.ButtonCalendar.Visible = True
-        Else
-            Me.ButtonCalendar.Visible = False
-        End If
+            rsPrep.Close()
+            cn.Close()
 
 
+            If strSouhrnnyCalendar = True Or strPrirustkovyCalendar = True Then
+                Me.ButtonCalendar.Visible = True
+            Else
+                Me.ButtonCalendar.Visible = False
+            End If
 
-        ' Přístupová práva
 
-        If admLite = False Then
 
-            Select Case admSluzby
-                Case 1, 4
-                    'If admAdministrace = True Then
-                    '    Me.ButtonServis.Visible = True
-                    '    Me.ButtonAdministrace.Visible = True
-                    '    Me.ButtonLog.Visible = True
-                    '    Me.ButtonPrepinace.Visible = True
-                    '    Me.ButtonCiselniky.Visible = True
-                    'Else
-                    '    Me.ButtonServis.Visible = False
-                    '    Me.ButtonAdministrace.Visible = False
-                    '    Me.ButtonLog.Visible = False
-                    '    Me.ButtonPrepinace.Visible = False
-                    '    Me.ButtonCiselniky.Visible = False
-                    'End If
+            ' Přístupová práva
 
-                    If admKontrolaDatCelkova = 1 Or admKontrolaDatCelkova = 4 Then
-                        Me.ButtonKontrola.Visible = True
-                        'Me.ButtonKontrolniSestavy.Visible = True
-                    Else
+            If admLite = False Then
+
+                Select Case admSluzby
+                    Case 1, 4
+                        'If admAdministrace = True Then
+                        '    Me.ButtonServis.Visible = True
+                        '    Me.ButtonAdministrace.Visible = True
+                        '    Me.ButtonLog.Visible = True
+                        '    Me.ButtonPrepinace.Visible = True
+                        '    Me.ButtonCiselniky.Visible = True
+                        'Else
+                        '    Me.ButtonServis.Visible = False
+                        '    Me.ButtonAdministrace.Visible = False
+                        '    Me.ButtonLog.Visible = False
+                        '    Me.ButtonPrepinace.Visible = False
+                        '    Me.ButtonCiselniky.Visible = False
+                        'End If
+
+                        If admKontrolaDatCelkova = 1 Or admKontrolaDatCelkova = 4 Then
+                            Me.ButtonKontrola.Visible = True
+                            'Me.ButtonKontrolniSestavy.Visible = True
+                        Else
+                            Me.ButtonKontrola.Visible = False
+                            'Me.ButtonKontrolniSestavy.Visible = False
+                        End If
+
+                        If admIdentifikace = 1 Or admIdentifikace = 2 Or admIdentifikace = 4 Then
+                            Me.ButtonIdentifikace.Visible = True
+                        Else
+                            Me.ButtonIdentifikace.Visible = False
+                        End If
+
+                        If admCiselniky = 1 Or admCiselniky = 2 Or admCiselniky = 4 Then
+                            Me.ButtonCiselniky.Visible = True
+                        Else
+                            Me.ButtonCiselniky.Visible = False
+                        End If
+
+                        If admZalohovani = 1 Or admZalohovani = 4 Then
+                            Me.ButtonZaloha.Visible = True
+                        Else
+                            Me.ButtonZaloha.Visible = False
+                        End If
+
+                        If admPrepinace = 1 Or admPrepinace = 2 Or admPrepinace = 4 Then
+                            Me.ButtonPrepinace.Visible = True
+                        Else
+                            Me.ButtonPrepinace.Visible = False
+                        End If
+
+                        If admLogy = 1 Or admLogy = 4 Then
+                            Me.ButtonLog.Visible = True
+                        Else
+                            Me.ButtonLog.Visible = False
+                        End If
+
+                        If admTrzby = 1 Or admTrzby = 2 Or admTrzby = 4 Then
+                            Me.ButtonTrzby.Visible = True
+                        Else
+                            Me.ButtonTrzby.Visible = False
+                        End If
+
+                        If admCeniky = 1 Or admCeniky = 2 Or admCeniky = 4 Then
+                            Me.ButtonCenikUbytovani.Visible = True
+                            Me.ButtonCenikStravovani.Visible = True
+                            Me.ButtonCelaBudova.Visible = True
+                            Me.ButtonCenikSluzeb.Visible = True
+                        Else
+                            Me.ButtonCenikUbytovani.Visible = False
+                            Me.ButtonCenikStravovani.Visible = False
+                            Me.ButtonCelaBudova.Visible = False
+                            Me.ButtonCenikSluzeb.Visible = False
+                        End If
+
+                        If admKontrolaDatProUbytKnihu = 1 Or admKontrolaDatProUbytKnihu = 2 Or admKontrolaDatProUbytKnihu = 4 Then
+                            Me.ButtonUbytovaciKniha.Visible = True
+                        Else
+                            Me.ButtonUbytovaciKniha.Visible = False
+                        End If
+
+                        If admVyberProStatVykaz = 1 Or admVyberProStatVykaz = 2 Or admVyberProStatVykaz = 4 Then
+                            Me.ButtonStatistika.Visible = True
+                        Else
+                            Me.ButtonStatistika.Visible = False
+                        End If
+
+                    Case Else
+                        Me.ButtonAdministrace.Visible = False
+                        Me.ButtonServis.Visible = False
+
+                        Me.ButtonZaloha.Visible = False
+                        Me.ButtonPrepinace.Visible = False
+                        Me.ButtonCiselniky.Visible = False
+                        Me.ButtonLog.Visible = False
+                        Me.ButtonUbytovaciKniha.Visible = False
+                        Me.ButtonStatistika.Visible = False
+                        Me.ButtonTrzby.Visible = False
                         Me.ButtonKontrola.Visible = False
                         'Me.ButtonKontrolniSestavy.Visible = False
-                    End If
 
-                    If admIdentifikace = 1 Or admIdentifikace = 2 Or admIdentifikace = 4 Then
-                        Me.ButtonIdentifikace.Visible = True
-                    Else
-                        Me.ButtonIdentifikace.Visible = False
-                    End If
+                End Select
 
-                    If admCiselniky = 1 Or admCiselniky = 2 Or admCiselniky = 4 Then
-                        Me.ButtonCiselniky.Visible = True
-                    Else
-                        Me.ButtonCiselniky.Visible = False
-                    End If
+                'If admAdministrace = True Then
+                '    Me.ButtonServis.Visible = True
+                '    Me.ButtonAdministrace.Visible = True
+                '    Me.ButtonLog.Visible = True
+                '    Me.ButtonPrepinace.Visible = True
+                '    Me.ButtonCiselniky.Visible = True
+                'Else
+                '    Me.ButtonServis.Visible = False
+                '    Me.ButtonAdministrace.Visible = False
+                '    Me.ButtonLog.Visible = False
+                '    Me.ButtonPrepinace.Visible = False
+                '    Me.ButtonCiselniky.Visible = False
+                'End If
 
-                    If admZalohovani = 1 Or admZalohovani = 4 Then
-                        Me.ButtonZaloha.Visible = True
-                    Else
-                        Me.ButtonZaloha.Visible = False
-                    End If
-
-                    If admPrepinace = 1 Or admPrepinace = 2 Or admPrepinace = 4 Then
-                        Me.ButtonPrepinace.Visible = True
-                    Else
-                        Me.ButtonPrepinace.Visible = False
-                    End If
-
-                    If admLogy = 1 Or admLogy = 4 Then
-                        Me.ButtonLog.Visible = True
-                    Else
-                        Me.ButtonLog.Visible = False
-                    End If
-
-                    If admTrzby = 1 Or admTrzby = 2 Or admTrzby = 4 Then
-                        Me.ButtonTrzby.Visible = True
-                    Else
-                        Me.ButtonTrzby.Visible = False
-                    End If
-
-                    If admCeniky = 1 Or admCeniky = 2 Or admCeniky = 4 Then
-                        Me.ButtonCenikUbytovani.Visible = True
-                        Me.ButtonCenikStravovani.Visible = True
-                        Me.ButtonCelaBudova.Visible = True
-                        Me.ButtonCenikSluzeb.Visible = True
-                    Else
-                        Me.ButtonCenikUbytovani.Visible = False
-                        Me.ButtonCenikStravovani.Visible = False
-                        Me.ButtonCelaBudova.Visible = False
-                        Me.ButtonCenikSluzeb.Visible = False
-                    End If
-
-                    If admKontrolaDatProUbytKnihu = 1 Or admKontrolaDatProUbytKnihu = 2 Or admKontrolaDatProUbytKnihu = 4 Then
-                        Me.ButtonUbytovaciKniha.Visible = True
-                    Else
-                        Me.ButtonUbytovaciKniha.Visible = False
-                    End If
-
-                    If admVyberProStatVykaz = 1 Or admVyberProStatVykaz = 2 Or admVyberProStatVykaz = 4 Then
-                        Me.ButtonStatistika.Visible = True
-                    Else
-                        Me.ButtonStatistika.Visible = False
-                    End If
-
-                Case Else
-                    Me.ButtonAdministrace.Visible = False
-                    Me.ButtonServis.Visible = False
-
-                    Me.ButtonZaloha.Visible = False
-                    Me.ButtonPrepinace.Visible = False
-                    Me.ButtonCiselniky.Visible = False
-                    Me.ButtonLog.Visible = False
-                    Me.ButtonUbytovaciKniha.Visible = False
-                    Me.ButtonStatistika.Visible = False
-                    Me.ButtonTrzby.Visible = False
-                    Me.ButtonKontrola.Visible = False
-                    'Me.ButtonKontrolniSestavy.Visible = False
-
-            End Select
-
-            'If admAdministrace = True Then
-            '    Me.ButtonServis.Visible = True
-            '    Me.ButtonAdministrace.Visible = True
-            '    Me.ButtonLog.Visible = True
-            '    Me.ButtonPrepinace.Visible = True
-            '    Me.ButtonCiselniky.Visible = True
-            'Else
-            '    Me.ButtonServis.Visible = False
-            '    Me.ButtonAdministrace.Visible = False
-            '    Me.ButtonLog.Visible = False
-            '    Me.ButtonPrepinace.Visible = False
-            '    Me.ButtonCiselniky.Visible = False
-            'End If
-
-        Else
-
-            Me.ButtonAdministrace.Visible = False
-            Me.ButtonServis.Visible = False
-            Me.ButtonPrepinace.Visible = False
-            Me.ButtonCiselniky.Visible = False
-            Me.ButtonLog.Visible = False
-            Me.ButtonStatistika.Visible = False
-            Me.ButtonKontrola.Visible = False
-            'Me.ButtonKontrolniSestavy.Visible = False
-            Me.ButtonDoUloziste.Visible = False
-            Me.ButtonZUloziste.Visible = False
-
-            If admZalohovani = 1 Or admZalohovani = 4 Then
-                Me.ButtonZaloha.Visible = True
             Else
-                Me.ButtonZaloha.Visible = False
-            End If
 
-            If admTrzby = 1 Or admTrzby = 2 Or admTrzby = 4 Then
-                Me.ButtonTrzby.Visible = True
-            Else
-                Me.ButtonTrzby.Visible = False
-            End If
-
-            If admKontrolaDatProUbytKnihu = 1 Or admKontrolaDatProUbytKnihu = 2 Or admKontrolaDatProUbytKnihu = 4 Then
-                Me.ButtonUbytovaciKniha.Visible = True
-            Else
-                Me.ButtonUbytovaciKniha.Visible = False
-            End If
-
-            If admVyberProStatVykaz = 1 Or admVyberProStatVykaz = 2 Or admVyberProStatVykaz = 4 Then
-                Me.ButtonStatistika.Visible = True
-            Else
+                Me.ButtonAdministrace.Visible = False
+                Me.ButtonServis.Visible = False
+                Me.ButtonPrepinace.Visible = False
+                Me.ButtonCiselniky.Visible = False
+                Me.ButtonLog.Visible = False
                 Me.ButtonStatistika.Visible = False
+                Me.ButtonKontrola.Visible = False
+                'Me.ButtonKontrolniSestavy.Visible = False
+                Me.ButtonDoUloziste.Visible = False
+                Me.ButtonZUloziste.Visible = False
+
+                If admZalohovani = 1 Or admZalohovani = 4 Then
+                    Me.ButtonZaloha.Visible = True
+                Else
+                    Me.ButtonZaloha.Visible = False
+                End If
+
+                If admTrzby = 1 Or admTrzby = 2 Or admTrzby = 4 Then
+                    Me.ButtonTrzby.Visible = True
+                Else
+                    Me.ButtonTrzby.Visible = False
+                End If
+
+                If admKontrolaDatProUbytKnihu = 1 Or admKontrolaDatProUbytKnihu = 2 Or admKontrolaDatProUbytKnihu = 4 Then
+                    Me.ButtonUbytovaciKniha.Visible = True
+                Else
+                    Me.ButtonUbytovaciKniha.Visible = False
+                End If
+
+                If admVyberProStatVykaz = 1 Or admVyberProStatVykaz = 2 Or admVyberProStatVykaz = 4 Then
+                    Me.ButtonStatistika.Visible = True
+                Else
+                    Me.ButtonStatistika.Visible = False
+                End If
+
             End If
 
-        End If
+        Catch ex As Exception
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
+        End Try
 
     End Sub
 
@@ -486,17 +492,22 @@ Public Class Sluzby
 
         ' Načtení dat z úložiště Disk Google G do adresáře ProgramData
 
-        Call subConnectData()
+        Try
+            Call subConnectData()
 
-        If CopyFromDiskG = True Then
-            Call subLog("Data byla úspěšně načtena z úložiště Disk Google G.", "", "")
-            Call subCopyToDiskGoogle()
-            MsgBox("Data byla úspěšně načtena z úložiště Disk Google G.", 64, "Systémová zpráva")
-        Else
-            Call subLog("Data nebyla načtena z úložiště Disk Google G.", "", "")
-            Call subCopyToDiskGoogle()
-            MsgBox("Data nebyla načtena z úložiště Disk Google G.", 48, "Systémová zpráva")
-        End If
+            If CopyFromDiskG = True Then
+                Call subLog("Data byla úspěšně načtena z úložiště Disk Google G.", "", "")
+                Call subCopyToDiskGoogle()
+                MsgBox("Data byla úspěšně načtena z úložiště Disk Google G.", 64, "Systémová zpráva")
+            Else
+                Call subLog("Data nebyla načtena z úložiště Disk Google G.", "", "")
+                Call subCopyToDiskGoogle()
+                MsgBox("Data nebyla načtena z úložiště Disk Google G.", 48, "Systémová zpráva")
+            End If
+
+        Catch ex As Exception
+            MsgBox("Data nebyla načtena z úložiště Disk Google G." & vbCrLf & ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
+        End Try
 
     End Sub
 
@@ -504,17 +515,22 @@ Public Class Sluzby
 
         ' Zapsání  dat do úložiště Disk Google G z adresáře ProgramData
 
-        Call subCopyToDiskGoogle()
+        Try
+            Call subCopyToDiskGoogle()
 
-        If CopyToDiskG = True Then
-            Call subLog("Data byla úspěšně zapsána do úložiště Disk Google G.", "", "")
-            Call subCopyToDiskGoogle()
-            MsgBox("Data byla úspěšně zapsána do úložiště Disk Google G.", 64, "Systémová zpráva")
-        Else
-            Call subLog("Data nebyla zapsána do úložiště Disk Google G.", "", "")
-            Call subCopyToDiskGoogle()
-            MsgBox("Data nebyla zapsána do úložiště Disk Google G.", 48, "Systémová zpráva")
-        End If
+            If CopyToDiskG = True Then
+                Call subLog("Data byla úspěšně zapsána do úložiště Disk Google G.", "", "")
+                Call subCopyToDiskGoogle()
+                MsgBox("Data byla úspěšně zapsána do úložiště Disk Google G.", 64, "Systémová zpráva")
+            Else
+                Call subLog("Data nebyla zapsána do úložiště Disk Google G.", "", "")
+                Call subCopyToDiskGoogle()
+                MsgBox("Data nebyla zapsána do úložiště Disk Google G.", 48, "Systémová zpráva")
+            End If
+
+        Catch ex As Exception
+            MsgBox("Data nebyla zapsána do úložiště Disk Google G." & vbCrLf & ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
+        End Try
 
 
     End Sub
