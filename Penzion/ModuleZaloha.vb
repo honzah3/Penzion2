@@ -23,7 +23,7 @@
             rsVer.Open("tblVerzeDat", cn, ADODB.CursorTypeEnum.adOpenForwardOnly, ADODB.LockTypeEnum.adLockOptimistic)
 
             strRevizeDat = rsVer.Fields("RevizeDat").Value.ToString
-            strJmenoZaloha = "Zaloha_" & CStr(Now.Date) & "_" & strRevizeDat & ".accdb"
+            strJmenoZaloha = "Zaloha_" & strRevizeDat & ".accdb"
 
 
 

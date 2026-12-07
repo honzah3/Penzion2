@@ -32,4 +32,4 @@ Imports System.Runtime.InteropServices
 ' <Assembly: AssemblyVersion("1.0.*")> 
 
 <Assembly: AssemblyVersion("5.2026.15.606")>
-<Assembly: AssemblyFileVersion("5.2026.15.864")>
+<Assembly: AssemblyFileVersion("5.2026.15.865")>
