@@ -253,6 +253,8 @@ Module ModulePlatby
             strFilter = "ID_Objednavka=" & strID_Objednavka
             rsObs.Filter = strFilter
 
+            'MsgBox(rsObs.RecordCount)
+
             Do While Not rsObs.EOF
 
                 ''''''''''''''''''''''''''

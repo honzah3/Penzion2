@@ -1,4 +1,6 @@
-﻿Public Class Obsazenost
+﻿Imports System.ComponentModel
+
+Public Class Obsazenost
 
     Private strMouseMove As Boolean
     Private TempObsazenostDataTable As New DataPenzionDataSet.tblObsazenostDataTable
@@ -32,8 +34,8 @@
 
             'Uložení dat
             Call SaveObsazenost()
-            'Call subCopyToDiskGoogle()
-            'Call subCopyFromDiskGoogle()
+            Call subCopyToDiskGoogle()
+            Call subCopyFromDiskGoogle()
 
             If strCloseToPrehled = True Then
 
@@ -66,7 +68,7 @@
 
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -188,7 +190,7 @@
             End If
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -236,7 +238,7 @@
             End If
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -543,7 +545,7 @@
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             strFilter = "ID=" & strID_Zakaznik
             rsZak.Filter = strFilter
@@ -614,7 +616,7 @@
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             Call subLog("OBSAZENOST (" & strJmenoLog & ") přidání pokoje", "", "")
             Call subCopyToDiskGoogle()
@@ -738,7 +740,7 @@
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 strFilter = "ID=" & strID_Zakaznik
                 rsZak.Filter = strFilter
@@ -856,6 +858,7 @@
             Cursor = Cursors.WaitCursor
             'strRadekObsazenost = Me.TblObsazenostDataGridView.CurrentCell.RowIndex
 
+            Call SaveObsazenost()
             My.Forms.Platby.Show()
             Me.Close()
 
@@ -915,7 +918,7 @@
                         ' Načtení proměnných a jména pro logy
                         strObj = strID_Objednavka
                         strZak = strID_Zakaznik
-                        StrJmenoLog=fncJmenoZakaznika(strZak)
+                        strJmenoLog = fncJmenoZakaznika(strZak)
 
                         strFilter = "ID=" & strID_Zakaznik
                         rsZak.Filter = strFilter
@@ -1232,7 +1235,7 @@
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             strZak = strID_Zakaznik
             strFilter = "ID=" & strID_Zakaznik
@@ -1643,7 +1646,7 @@
                 End If
 
                 If ObsBudova1 = True And (ObsBudova2 = True Or ObsBudova3 = True) Then
-                    If UKBudova1 = False  Then
+                    If UKBudova1 = False Then
                         rsUK.AddNew()
                         rsUK.Fields("ID_Objednavka").Value = strID_Objednavka
                         rsUK.Fields("ID_Zakaznik").Value = strID_Zakaznik
@@ -1663,7 +1666,7 @@
                         ' Načtení proměnných a jména pro logy
                         strObj = strID_Objednavka
                         strZak = strID_Zakaznik
-                        StrJmenoLog=fncJmenoZakaznika(strZak)
+                        strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 1", strObj, strZak)
                         Call subCopyToDiskGoogle()
@@ -1710,7 +1713,7 @@
                         ' Načtení proměnných a jména pro logy
                         strObj = strID_Objednavka
                         strZak = strID_Zakaznik
-                        StrJmenoLog=fncJmenoZakaznika(strZak)
+                        strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 2", strObj, strZak)
                         Call subCopyToDiskGoogle()
@@ -1757,7 +1760,7 @@
                         ' Načtení proměnných a jména pro logy
                         strObj = strID_Objednavka
                         strZak = strID_Zakaznik
-                        StrJmenoLog=fncJmenoZakaznika(strZak)
+                        strJmenoLog = fncJmenoZakaznika(strZak)
 
                         Call subLog("OBSAZENOST (" & strJmenoLog & ") do Ubytovací knihy automaticky doplněn záznam s položkou Budova 3", strObj, strZak)
                         Call subCopyToDiskGoogle()
@@ -1845,7 +1848,7 @@
 
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -1869,7 +1872,7 @@
             End If
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
