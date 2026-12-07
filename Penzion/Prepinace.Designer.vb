@@ -128,10 +128,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         LogZaznamLabel.AutoSize = True
         LogZaznamLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        LogZaznamLabel.Location = New System.Drawing.Point(980, 70)
-        LogZaznamLabel.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        LogZaznamLabel.Location = New System.Drawing.Point(655, 46)
         LogZaznamLabel.Name = "LogZaznamLabel"
-        LogZaznamLabel.Size = New System.Drawing.Size(275, 25)
+        LogZaznamLabel.Size = New System.Drawing.Size(185, 16)
         LogZaznamLabel.TabIndex = 13
         LogZaznamLabel.Text = "Počet záznamů v log souboru:"
         '
@@ -141,10 +140,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         CalendarPrirustkovyLabel.AutoSize = True
         CalendarPrirustkovyLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        CalendarPrirustkovyLabel.Location = New System.Drawing.Point(99, 700)
-        CalendarPrirustkovyLabel.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        CalendarPrirustkovyLabel.Location = New System.Drawing.Point(66, 455)
         CalendarPrirustkovyLabel.Name = "CalendarPrirustkovyLabel"
-        CalendarPrirustkovyLabel.Size = New System.Drawing.Size(492, 25)
+        CalendarPrirustkovyLabel.Size = New System.Drawing.Size(339, 16)
         CalendarPrirustkovyLabel.TabIndex = 47
         CalendarPrirustkovyLabel.Text = "Manuální export do přírůstkového kalendáře pro Google"
         CalendarPrirustkovyLabel.Visible = False
@@ -155,10 +153,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         CalendarSouhrnnyLabel.AutoSize = True
         CalendarSouhrnnyLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        CalendarSouhrnnyLabel.Location = New System.Drawing.Point(99, 734)
-        CalendarSouhrnnyLabel.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        CalendarSouhrnnyLabel.Location = New System.Drawing.Point(66, 477)
         CalendarSouhrnnyLabel.Name = "CalendarSouhrnnyLabel"
-        CalendarSouhrnnyLabel.Size = New System.Drawing.Size(378, 25)
+        CalendarSouhrnnyLabel.Size = New System.Drawing.Size(257, 16)
         CalendarSouhrnnyLabel.TabIndex = 49
         CalendarSouhrnnyLabel.Text = "Manuální export do souhrnného kalendáře"
         CalendarSouhrnnyLabel.Visible = False
@@ -166,10 +163,9 @@ Partial Class Prepinace
         'CalendarAutoLabel
         '
         CalendarAutoLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        CalendarAutoLabel.Location = New System.Drawing.Point(99, 765)
-        CalendarAutoLabel.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        CalendarAutoLabel.Location = New System.Drawing.Point(66, 497)
         CalendarAutoLabel.Name = "CalendarAutoLabel"
-        CalendarAutoLabel.Size = New System.Drawing.Size(537, 62)
+        CalendarAutoLabel.Size = New System.Drawing.Size(358, 40)
         CalendarAutoLabel.TabIndex = 51
         CalendarAutoLabel.Text = "Automatický export do souhrnného kalendáře při ukončení programu"
         CalendarAutoLabel.Visible = False
@@ -180,10 +176,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         PocetPokojuProInvalidy1Label.AutoSize = True
         PocetPokojuProInvalidy1Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        PocetPokojuProInvalidy1Label.Location = New System.Drawing.Point(930, 147)
-        PocetPokojuProInvalidy1Label.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        PocetPokojuProInvalidy1Label.Location = New System.Drawing.Point(620, 100)
         PocetPokojuProInvalidy1Label.Name = "PocetPokojuProInvalidy1Label"
-        PocetPokojuProInvalidy1Label.Size = New System.Drawing.Size(322, 25)
+        PocetPokojuProInvalidy1Label.Size = New System.Drawing.Size(221, 16)
         PocetPokojuProInvalidy1Label.TabIndex = 17
         PocetPokojuProInvalidy1Label.Text = "Počet pokojů pro invalidy Budova 1:"
         '
@@ -193,10 +188,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         PocetPokojuProInvalidy2Label.AutoSize = True
         PocetPokojuProInvalidy2Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        PocetPokojuProInvalidy2Label.Location = New System.Drawing.Point(930, 184)
-        PocetPokojuProInvalidy2Label.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        PocetPokojuProInvalidy2Label.Location = New System.Drawing.Point(620, 124)
         PocetPokojuProInvalidy2Label.Name = "PocetPokojuProInvalidy2Label"
-        PocetPokojuProInvalidy2Label.Size = New System.Drawing.Size(322, 25)
+        PocetPokojuProInvalidy2Label.Size = New System.Drawing.Size(221, 16)
         PocetPokojuProInvalidy2Label.TabIndex = 19
         PocetPokojuProInvalidy2Label.Text = "Počet pokojů pro invalidy Budova 2:"
         '
@@ -206,10 +200,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         PocetPokojuProInvalidy3Label.AutoSize = True
         PocetPokojuProInvalidy3Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        PocetPokojuProInvalidy3Label.Location = New System.Drawing.Point(933, 222)
-        PocetPokojuProInvalidy3Label.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        PocetPokojuProInvalidy3Label.Location = New System.Drawing.Point(622, 150)
         PocetPokojuProInvalidy3Label.Name = "PocetPokojuProInvalidy3Label"
-        PocetPokojuProInvalidy3Label.Size = New System.Drawing.Size(322, 25)
+        PocetPokojuProInvalidy3Label.Size = New System.Drawing.Size(221, 16)
         PocetPokojuProInvalidy3Label.TabIndex = 21
         PocetPokojuProInvalidy3Label.Text = "Počet pokojů pro invalidy Budova 3:"
         '
@@ -219,9 +212,10 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         DatumZalohyLabel.AutoSize = True
         DatumZalohyLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        DatumZalohyLabel.Location = New System.Drawing.Point(980, 671)
+        DatumZalohyLabel.Location = New System.Drawing.Point(653, 436)
+        DatumZalohyLabel.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         DatumZalohyLabel.Name = "DatumZalohyLabel"
-        DatumZalohyLabel.Size = New System.Drawing.Size(268, 25)
+        DatumZalohyLabel.Size = New System.Drawing.Size(184, 16)
         DatumZalohyLabel.TabIndex = 35
         DatumZalohyLabel.Text = "Datum posledního zálohování"
         '
@@ -231,9 +225,10 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Pxx4Label1.AutoSize = True
         Pxx4Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Pxx4Label1.Location = New System.Drawing.Point(815, 710)
+        Pxx4Label1.Location = New System.Drawing.Point(543, 463)
+        Pxx4Label1.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Pxx4Label1.Name = "Pxx4Label1"
-        Pxx4Label1.Size = New System.Drawing.Size(434, 25)
+        Pxx4Label1.Size = New System.Drawing.Size(297, 16)
         Pxx4Label1.TabIndex = 37
         Pxx4Label1.Text = "Datum posledního přepočtu  statistického výkazu"
         '
@@ -243,9 +238,10 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         JmenoZalohyLabel.AutoSize = True
         JmenoZalohyLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        JmenoZalohyLabel.Location = New System.Drawing.Point(962, 633)
+        JmenoZalohyLabel.Location = New System.Drawing.Point(641, 411)
+        JmenoZalohyLabel.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         JmenoZalohyLabel.Name = "JmenoZalohyLabel"
-        JmenoZalohyLabel.Size = New System.Drawing.Size(288, 25)
+        JmenoZalohyLabel.Size = New System.Drawing.Size(197, 16)
         JmenoZalohyLabel.TabIndex = 33
         JmenoZalohyLabel.Text = "Jméno souboru poslední zálohy"
         '
@@ -253,9 +249,10 @@ Partial Class Prepinace
         '
         Pxx7Label.AutoSize = True
         Pxx7Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Pxx7Label.Location = New System.Drawing.Point(1037, 261)
+        Pxx7Label.Location = New System.Drawing.Point(698, 177)
+        Pxx7Label.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Pxx7Label.Name = "Pxx7Label"
-        Pxx7Label.Size = New System.Drawing.Size(215, 25)
+        Pxx7Label.Size = New System.Drawing.Size(141, 16)
         Pxx7Label.TabIndex = 23
         Pxx7Label.Text = "Splatnost faktury (dnů):"
         '
@@ -263,9 +260,10 @@ Partial Class Prepinace
         '
         Pxx3Label.AutoSize = True
         Pxx3Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Pxx3Label.Location = New System.Drawing.Point(789, 299)
+        Pxx3Label.Location = New System.Drawing.Point(526, 203)
+        Pxx3Label.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Pxx3Label.Name = "Pxx3Label"
-        Pxx3Label.Size = New System.Drawing.Size(463, 25)
+        Pxx3Label.Size = New System.Drawing.Size(312, 16)
         Pxx3Label.TabIndex = 25
         Pxx3Label.Text = "Počet roků pro porovnání UK a Zak z okna SERVIS:"
         '
@@ -273,9 +271,10 @@ Partial Class Prepinace
         '
         Pxx2Label.AutoSize = True
         Pxx2Label.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Pxx2Label.Location = New System.Drawing.Point(984, 787)
+        Pxx2Label.Location = New System.Drawing.Point(656, 516)
+        Pxx2Label.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Pxx2Label.Name = "Pxx2Label"
-        Pxx2Label.Size = New System.Drawing.Size(271, 25)
+        Pxx2Label.Size = New System.Drawing.Size(184, 16)
         Pxx2Label.TabIndex = 28
         Pxx2Label.Text = "Poslední porovnání UK a Zak:"
         '
@@ -283,9 +282,10 @@ Partial Class Prepinace
         '
         RokHistorieLabel.AutoSize = True
         RokHistorieLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        RokHistorieLabel.Location = New System.Drawing.Point(753, 338)
+        RokHistorieLabel.Location = New System.Drawing.Point(495, 232)
+        RokHistorieLabel.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         RokHistorieLabel.Name = "RokHistorieLabel"
-        RokHistorieLabel.Size = New System.Drawing.Size(499, 25)
+        RokHistorieLabel.Size = New System.Drawing.Size(344, 16)
         RokHistorieLabel.TabIndex = 30
         RokHistorieLabel.Text = "Rok od kterého se zobrazí historie Přehledu objednávek:"
         '
@@ -293,9 +293,10 @@ Partial Class Prepinace
         '
         PrihlasenyUzivatelLabel.AutoSize = True
         PrihlasenyUzivatelLabel.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        PrihlasenyUzivatelLabel.Location = New System.Drawing.Point(1032, 496)
+        PrihlasenyUzivatelLabel.Location = New System.Drawing.Point(677, 333)
+        PrihlasenyUzivatelLabel.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         PrihlasenyUzivatelLabel.Name = "PrihlasenyUzivatelLabel"
-        PrihlasenyUzivatelLabel.Size = New System.Drawing.Size(220, 25)
+        PrihlasenyUzivatelLabel.Size = New System.Drawing.Size(160, 17)
         PrihlasenyUzivatelLabel.TabIndex = 60
         PrihlasenyUzivatelLabel.Text = "Další přihlášený uživatel"
         '
@@ -314,9 +315,9 @@ Partial Class Prepinace
         Me.TblPrepinaceBindingNavigator.MoveNextItem = Me.BindingNavigatorMoveNextItem
         Me.TblPrepinaceBindingNavigator.MovePreviousItem = Me.BindingNavigatorMovePreviousItem
         Me.TblPrepinaceBindingNavigator.Name = "TblPrepinaceBindingNavigator"
-        Me.TblPrepinaceBindingNavigator.Padding = New System.Windows.Forms.Padding(0, 0, 3, 0)
+        Me.TblPrepinaceBindingNavigator.Padding = New System.Windows.Forms.Padding(0, 0, 2, 0)
         Me.TblPrepinaceBindingNavigator.PositionItem = Me.BindingNavigatorPositionItem
-        Me.TblPrepinaceBindingNavigator.Size = New System.Drawing.Size(1939, 40)
+        Me.TblPrepinaceBindingNavigator.Size = New System.Drawing.Size(1293, 26)
         Me.TblPrepinaceBindingNavigator.TabIndex = 0
         Me.TblPrepinaceBindingNavigator.Text = "BindingNavigator1"
         Me.TblPrepinaceBindingNavigator.Visible = False
@@ -327,7 +328,7 @@ Partial Class Prepinace
         Me.BindingNavigatorAddNewItem.Image = CType(resources.GetObject("BindingNavigatorAddNewItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorAddNewItem.Name = "BindingNavigatorAddNewItem"
         Me.BindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorAddNewItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorAddNewItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorAddNewItem.Text = "Add new"
         '
         'TblPrepinaceBindingSource
@@ -343,7 +344,7 @@ Partial Class Prepinace
         'BindingNavigatorCountItem
         '
         Me.BindingNavigatorCountItem.Name = "BindingNavigatorCountItem"
-        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(67, 35)
+        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(42, 23)
         Me.BindingNavigatorCountItem.Text = "z {0}"
         Me.BindingNavigatorCountItem.ToolTipText = "Total number of items"
         '
@@ -353,7 +354,7 @@ Partial Class Prepinace
         Me.BindingNavigatorDeleteItem.Image = CType(resources.GetObject("BindingNavigatorDeleteItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorDeleteItem.Name = "BindingNavigatorDeleteItem"
         Me.BindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorDeleteItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorDeleteItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorDeleteItem.Text = "Delete"
         '
         'BindingNavigatorMoveFirstItem
@@ -362,7 +363,7 @@ Partial Class Prepinace
         Me.BindingNavigatorMoveFirstItem.Image = CType(resources.GetObject("BindingNavigatorMoveFirstItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorMoveFirstItem.Name = "BindingNavigatorMoveFirstItem"
         Me.BindingNavigatorMoveFirstItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorMoveFirstItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorMoveFirstItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorMoveFirstItem.Text = "Move first"
         '
         'BindingNavigatorMovePreviousItem
@@ -371,13 +372,13 @@ Partial Class Prepinace
         Me.BindingNavigatorMovePreviousItem.Image = CType(resources.GetObject("BindingNavigatorMovePreviousItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorMovePreviousItem.Name = "BindingNavigatorMovePreviousItem"
         Me.BindingNavigatorMovePreviousItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorMovePreviousItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorMovePreviousItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorMovePreviousItem.Text = "Move previous"
         '
         'BindingNavigatorSeparator
         '
         Me.BindingNavigatorSeparator.Name = "BindingNavigatorSeparator"
-        Me.BindingNavigatorSeparator.Size = New System.Drawing.Size(6, 40)
+        Me.BindingNavigatorSeparator.Size = New System.Drawing.Size(6, 26)
         '
         'BindingNavigatorPositionItem
         '
@@ -385,14 +386,14 @@ Partial Class Prepinace
         Me.BindingNavigatorPositionItem.AutoSize = False
         Me.BindingNavigatorPositionItem.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.BindingNavigatorPositionItem.Name = "BindingNavigatorPositionItem"
-        Me.BindingNavigatorPositionItem.Size = New System.Drawing.Size(73, 31)
+        Me.BindingNavigatorPositionItem.Size = New System.Drawing.Size(50, 23)
         Me.BindingNavigatorPositionItem.Text = "0"
         Me.BindingNavigatorPositionItem.ToolTipText = "Current position"
         '
         'BindingNavigatorSeparator1
         '
         Me.BindingNavigatorSeparator1.Name = "BindingNavigatorSeparator1"
-        Me.BindingNavigatorSeparator1.Size = New System.Drawing.Size(6, 40)
+        Me.BindingNavigatorSeparator1.Size = New System.Drawing.Size(6, 26)
         '
         'BindingNavigatorMoveNextItem
         '
@@ -400,7 +401,7 @@ Partial Class Prepinace
         Me.BindingNavigatorMoveNextItem.Image = CType(resources.GetObject("BindingNavigatorMoveNextItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorMoveNextItem.Name = "BindingNavigatorMoveNextItem"
         Me.BindingNavigatorMoveNextItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorMoveNextItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorMoveNextItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorMoveNextItem.Text = "Move next"
         '
         'BindingNavigatorMoveLastItem
@@ -409,20 +410,20 @@ Partial Class Prepinace
         Me.BindingNavigatorMoveLastItem.Image = CType(resources.GetObject("BindingNavigatorMoveLastItem.Image"), System.Drawing.Image)
         Me.BindingNavigatorMoveLastItem.Name = "BindingNavigatorMoveLastItem"
         Me.BindingNavigatorMoveLastItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorMoveLastItem.Size = New System.Drawing.Size(34, 35)
+        Me.BindingNavigatorMoveLastItem.Size = New System.Drawing.Size(28, 23)
         Me.BindingNavigatorMoveLastItem.Text = "Move last"
         '
         'BindingNavigatorSeparator2
         '
         Me.BindingNavigatorSeparator2.Name = "BindingNavigatorSeparator2"
-        Me.BindingNavigatorSeparator2.Size = New System.Drawing.Size(6, 40)
+        Me.BindingNavigatorSeparator2.Size = New System.Drawing.Size(6, 26)
         '
         'TblPrepinaceBindingNavigatorSaveItem
         '
         Me.TblPrepinaceBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
         Me.TblPrepinaceBindingNavigatorSaveItem.Image = CType(resources.GetObject("TblPrepinaceBindingNavigatorSaveItem.Image"), System.Drawing.Image)
         Me.TblPrepinaceBindingNavigatorSaveItem.Name = "TblPrepinaceBindingNavigatorSaveItem"
-        Me.TblPrepinaceBindingNavigatorSaveItem.Size = New System.Drawing.Size(34, 35)
+        Me.TblPrepinaceBindingNavigatorSaveItem.Size = New System.Drawing.Size(28, 23)
         Me.TblPrepinaceBindingNavigatorSaveItem.Text = "Save Data"
         '
         'ButtonKonec
@@ -431,10 +432,9 @@ Partial Class Prepinace
         Me.ButtonKonec.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(128, Byte), Integer))
         Me.ButtonKonec.DialogResult = System.Windows.Forms.DialogResult.Cancel
         Me.ButtonKonec.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonKonec.Location = New System.Drawing.Point(1650, 850)
-        Me.ButtonKonec.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.ButtonKonec.Location = New System.Drawing.Point(584, 577)
         Me.ButtonKonec.Name = "ButtonKonec"
-        Me.ButtonKonec.Size = New System.Drawing.Size(189, 103)
+        Me.ButtonKonec.Size = New System.Drawing.Size(126, 67)
         Me.ButtonKonec.TabIndex = 45
         Me.ButtonKonec.Text = "Konec (ESC)"
         Me.ButtonKonec.UseVisualStyleBackColor = False
@@ -445,10 +445,9 @@ Partial Class Prepinace
         Me.AkceRestauraceCheckBox.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.AkceRestauraceCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.AkceRestauraceCheckBox.ForeColor = System.Drawing.Color.Black
-        Me.AkceRestauraceCheckBox.Location = New System.Drawing.Point(66, 55)
-        Me.AkceRestauraceCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.AkceRestauraceCheckBox.Location = New System.Drawing.Point(34, 37)
         Me.AkceRestauraceCheckBox.Name = "AkceRestauraceCheckBox"
-        Me.AkceRestauraceCheckBox.Size = New System.Drawing.Size(666, 55)
+        Me.AkceRestauraceCheckBox.Size = New System.Drawing.Size(444, 36)
         Me.AkceRestauraceCheckBox.TabIndex = 2
         Me.AkceRestauraceCheckBox.Text = "  zahrnout do exportu do kalendáře i akce které jsou jenom v restauraci"
         Me.AkceRestauraceCheckBox.UseVisualStyleBackColor = True
@@ -457,20 +456,18 @@ Partial Class Prepinace
         '
         Me.LogZaznamTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "LogZaznam", True))
         Me.LogZaznamTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.LogZaznamTextBox.Location = New System.Drawing.Point(1266, 66)
-        Me.LogZaznamTextBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.LogZaznamTextBox.Location = New System.Drawing.Point(844, 43)
         Me.LogZaznamTextBox.Name = "LogZaznamTextBox"
-        Me.LogZaznamTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.LogZaznamTextBox.Size = New System.Drawing.Size(203, 22)
         Me.LogZaznamTextBox.TabIndex = 14
         '
         'PocetMistStanyKaravanyTextBox
         '
         Me.PocetMistStanyKaravanyTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "PocetMistStanyKaravany", True))
         Me.PocetMistStanyKaravanyTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.PocetMistStanyKaravanyTextBox.Location = New System.Drawing.Point(1266, 104)
-        Me.PocetMistStanyKaravanyTextBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.PocetMistStanyKaravanyTextBox.Location = New System.Drawing.Point(844, 70)
         Me.PocetMistStanyKaravanyTextBox.Name = "PocetMistStanyKaravanyTextBox"
-        Me.PocetMistStanyKaravanyTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.PocetMistStanyKaravanyTextBox.Size = New System.Drawing.Size(203, 22)
         Me.PocetMistStanyKaravanyTextBox.TabIndex = 16
         '
         'Label1
@@ -479,10 +476,9 @@ Partial Class Prepinace
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label1.Location = New System.Drawing.Point(958, 109)
-        Me.Label1.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label1.Location = New System.Drawing.Point(639, 73)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(294, 25)
+        Me.Label1.Size = New System.Drawing.Size(200, 16)
         Me.Label1.TabIndex = 15
         Me.Label1.Text = "Počet míst pro stany a karavany:"
         '
@@ -490,10 +486,9 @@ Partial Class Prepinace
         '
         Me.CalendarPrirustkovyCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblPrepinaceBindingSource, "CalendarPrirustkovy", True))
         Me.CalendarPrirustkovyCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.CalendarPrirustkovyCheckBox.Location = New System.Drawing.Point(51, 700)
-        Me.CalendarPrirustkovyCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.CalendarPrirustkovyCheckBox.Location = New System.Drawing.Point(34, 455)
         Me.CalendarPrirustkovyCheckBox.Name = "CalendarPrirustkovyCheckBox"
-        Me.CalendarPrirustkovyCheckBox.Size = New System.Drawing.Size(38, 25)
+        Me.CalendarPrirustkovyCheckBox.Size = New System.Drawing.Size(25, 16)
         Me.CalendarPrirustkovyCheckBox.TabIndex = 46
         Me.CalendarPrirustkovyCheckBox.UseVisualStyleBackColor = True
         Me.CalendarPrirustkovyCheckBox.Visible = False
@@ -502,10 +497,9 @@ Partial Class Prepinace
         '
         Me.CalendarSouhrnnyCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblPrepinaceBindingSource, "CalendarSouhrnny", True))
         Me.CalendarSouhrnnyCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.CalendarSouhrnnyCheckBox.Location = New System.Drawing.Point(51, 732)
-        Me.CalendarSouhrnnyCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.CalendarSouhrnnyCheckBox.Location = New System.Drawing.Point(34, 476)
         Me.CalendarSouhrnnyCheckBox.Name = "CalendarSouhrnnyCheckBox"
-        Me.CalendarSouhrnnyCheckBox.Size = New System.Drawing.Size(38, 25)
+        Me.CalendarSouhrnnyCheckBox.Size = New System.Drawing.Size(25, 16)
         Me.CalendarSouhrnnyCheckBox.TabIndex = 48
         Me.CalendarSouhrnnyCheckBox.UseVisualStyleBackColor = True
         Me.CalendarSouhrnnyCheckBox.Visible = False
@@ -514,10 +508,9 @@ Partial Class Prepinace
         '
         Me.CalendarAutoCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblPrepinaceBindingSource, "CalendarAuto", True))
         Me.CalendarAutoCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.CalendarAutoCheckBox.Location = New System.Drawing.Point(51, 763)
-        Me.CalendarAutoCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.CalendarAutoCheckBox.Location = New System.Drawing.Point(34, 496)
         Me.CalendarAutoCheckBox.Name = "CalendarAutoCheckBox"
-        Me.CalendarAutoCheckBox.Size = New System.Drawing.Size(30, 25)
+        Me.CalendarAutoCheckBox.Size = New System.Drawing.Size(20, 16)
         Me.CalendarAutoCheckBox.TabIndex = 50
         Me.CalendarAutoCheckBox.UseVisualStyleBackColor = True
         Me.CalendarAutoCheckBox.Visible = False
@@ -526,30 +519,27 @@ Partial Class Prepinace
         '
         Me.PocetPokojuProInvalidy1TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "PocetPokojuProInvalidy1", True))
         Me.PocetPokojuProInvalidy1TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.PocetPokojuProInvalidy1TextBox.Location = New System.Drawing.Point(1266, 142)
-        Me.PocetPokojuProInvalidy1TextBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.PocetPokojuProInvalidy1TextBox.Location = New System.Drawing.Point(844, 96)
         Me.PocetPokojuProInvalidy1TextBox.Name = "PocetPokojuProInvalidy1TextBox"
-        Me.PocetPokojuProInvalidy1TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.PocetPokojuProInvalidy1TextBox.Size = New System.Drawing.Size(203, 22)
         Me.PocetPokojuProInvalidy1TextBox.TabIndex = 18
         '
         'PocetPokojuProInvalidy2TextBox
         '
         Me.PocetPokojuProInvalidy2TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "PocetPokojuProInvalidy2", True))
         Me.PocetPokojuProInvalidy2TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.PocetPokojuProInvalidy2TextBox.Location = New System.Drawing.Point(1266, 181)
-        Me.PocetPokojuProInvalidy2TextBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.PocetPokojuProInvalidy2TextBox.Location = New System.Drawing.Point(844, 122)
         Me.PocetPokojuProInvalidy2TextBox.Name = "PocetPokojuProInvalidy2TextBox"
-        Me.PocetPokojuProInvalidy2TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.PocetPokojuProInvalidy2TextBox.Size = New System.Drawing.Size(203, 22)
         Me.PocetPokojuProInvalidy2TextBox.TabIndex = 20
         '
         'PocetPokojuProInvalidy3TextBox
         '
         Me.PocetPokojuProInvalidy3TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "PocetPokojuProInvalidy3", True))
         Me.PocetPokojuProInvalidy3TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.PocetPokojuProInvalidy3TextBox.Location = New System.Drawing.Point(1266, 219)
-        Me.PocetPokojuProInvalidy3TextBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.PocetPokojuProInvalidy3TextBox.Location = New System.Drawing.Point(844, 148)
         Me.PocetPokojuProInvalidy3TextBox.Name = "PocetPokojuProInvalidy3TextBox"
-        Me.PocetPokojuProInvalidy3TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.PocetPokojuProInvalidy3TextBox.Size = New System.Drawing.Size(203, 22)
         Me.PocetPokojuProInvalidy3TextBox.TabIndex = 22
         '
         'MessageObsazeniPokojuCheckBox
@@ -557,10 +547,9 @@ Partial Class Prepinace
         Me.MessageObsazeniPokojuCheckBox.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.MessageObsazeniPokojuCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.MessageObsazeniPokojuCheckBox.ForeColor = System.Drawing.Color.Black
-        Me.MessageObsazeniPokojuCheckBox.Location = New System.Drawing.Point(51, 172)
-        Me.MessageObsazeniPokojuCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.MessageObsazeniPokojuCheckBox.Location = New System.Drawing.Point(34, 112)
         Me.MessageObsazeniPokojuCheckBox.Name = "MessageObsazeniPokojuCheckBox"
-        Me.MessageObsazeniPokojuCheckBox.Size = New System.Drawing.Size(592, 52)
+        Me.MessageObsazeniPokojuCheckBox.Size = New System.Drawing.Size(395, 34)
         Me.MessageObsazeniPokojuCheckBox.TabIndex = 4
         Me.MessageObsazeniPokojuCheckBox.Text = "  zobrazit zprávu o výsledku kontroly obsazení pokojů při každé" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "  kontrole (jina" &
     "k pouze po stlačení F10)"
@@ -571,9 +560,10 @@ Partial Class Prepinace
         Me.CheckBoxNavratovyKod.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.CheckBoxNavratovyKod.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.CheckBoxNavratovyKod.ForeColor = System.Drawing.Color.Black
-        Me.CheckBoxNavratovyKod.Location = New System.Drawing.Point(51, 238)
+        Me.CheckBoxNavratovyKod.Location = New System.Drawing.Point(34, 155)
+        Me.CheckBoxNavratovyKod.Margin = New System.Windows.Forms.Padding(2)
         Me.CheckBoxNavratovyKod.Name = "CheckBoxNavratovyKod"
-        Me.CheckBoxNavratovyKod.Size = New System.Drawing.Size(458, 25)
+        Me.CheckBoxNavratovyKod.Size = New System.Drawing.Size(305, 16)
         Me.CheckBoxNavratovyKod.TabIndex = 5
         Me.CheckBoxNavratovyKod.Text = "  zobrazit návratový kód"
         Me.CheckBoxNavratovyKod.UseVisualStyleBackColor = True
@@ -582,39 +572,43 @@ Partial Class Prepinace
         '
         Me.DatumZalohyTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "DatumZalohy", True))
         Me.DatumZalohyTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.DatumZalohyTextBox.Location = New System.Drawing.Point(1266, 667)
+        Me.DatumZalohyTextBox.Location = New System.Drawing.Point(844, 434)
+        Me.DatumZalohyTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.DatumZalohyTextBox.Name = "DatumZalohyTextBox"
         Me.DatumZalohyTextBox.ReadOnly = True
-        Me.DatumZalohyTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.DatumZalohyTextBox.Size = New System.Drawing.Size(203, 22)
         Me.DatumZalohyTextBox.TabIndex = 36
         '
         'Pxx4TextBox
         '
         Me.Pxx4TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "pxx4", True))
         Me.Pxx4TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Pxx4TextBox.Location = New System.Drawing.Point(1266, 705)
+        Me.Pxx4TextBox.Location = New System.Drawing.Point(844, 460)
+        Me.Pxx4TextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.Pxx4TextBox.Name = "Pxx4TextBox"
         Me.Pxx4TextBox.ReadOnly = True
-        Me.Pxx4TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.Pxx4TextBox.Size = New System.Drawing.Size(203, 22)
         Me.Pxx4TextBox.TabIndex = 38
         '
         'JmenoZalohyTextBox
         '
         Me.JmenoZalohyTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "JmenoZalohy", True))
         Me.JmenoZalohyTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.JmenoZalohyTextBox.Location = New System.Drawing.Point(1266, 628)
+        Me.JmenoZalohyTextBox.Location = New System.Drawing.Point(844, 408)
+        Me.JmenoZalohyTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.JmenoZalohyTextBox.Name = "JmenoZalohyTextBox"
         Me.JmenoZalohyTextBox.ReadOnly = True
-        Me.JmenoZalohyTextBox.Size = New System.Drawing.Size(483, 30)
+        Me.JmenoZalohyTextBox.Size = New System.Drawing.Size(203, 22)
         Me.JmenoZalohyTextBox.TabIndex = 34
         '
         'SlozkaKalendareTextBox
         '
         Me.SlozkaKalendareTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "SlozkaKalendare", True))
         Me.SlozkaKalendareTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.SlozkaKalendareTextBox.Location = New System.Drawing.Point(1266, 373)
+        Me.SlozkaKalendareTextBox.Location = New System.Drawing.Point(844, 252)
+        Me.SlozkaKalendareTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.SlozkaKalendareTextBox.Name = "SlozkaKalendareTextBox"
-        Me.SlozkaKalendareTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.SlozkaKalendareTextBox.Size = New System.Drawing.Size(203, 22)
         Me.SlozkaKalendareTextBox.TabIndex = 42
         '
         'ZobrazeniKontrolaPozadavkuZavazneCheckBox
@@ -622,10 +616,9 @@ Partial Class Prepinace
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.ForeColor = System.Drawing.Color.Black
-        Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Location = New System.Drawing.Point(51, 377)
-        Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Location = New System.Drawing.Point(34, 245)
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Name = "ZobrazeniKontrolaPozadavkuZavazneCheckBox"
-        Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Size = New System.Drawing.Size(628, 55)
+        Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Size = New System.Drawing.Size(419, 36)
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.TabIndex = 8
         Me.ZobrazeniKontrolaPozadavkuZavazneCheckBox.Text = "  zobrazit při spuštění kontrolu požadavku na ""Závazné potvrzení           objedn" &
     "ávky"" (jinak pouze po stlačení Alt+P)"
@@ -636,9 +629,10 @@ Partial Class Prepinace
         Me.KontrolaDuplicitySpusteniCheckBox.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.KontrolaDuplicitySpusteniCheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.KontrolaDuplicitySpusteniCheckBox.ForeColor = System.Drawing.Color.Black
-        Me.KontrolaDuplicitySpusteniCheckBox.Location = New System.Drawing.Point(51, 628)
+        Me.KontrolaDuplicitySpusteniCheckBox.Location = New System.Drawing.Point(34, 408)
+        Me.KontrolaDuplicitySpusteniCheckBox.Margin = New System.Windows.Forms.Padding(2)
         Me.KontrolaDuplicitySpusteniCheckBox.Name = "KontrolaDuplicitySpusteniCheckBox"
-        Me.KontrolaDuplicitySpusteniCheckBox.Size = New System.Drawing.Size(579, 29)
+        Me.KontrolaDuplicitySpusteniCheckBox.Size = New System.Drawing.Size(386, 19)
         Me.KontrolaDuplicitySpusteniCheckBox.TabIndex = 9
         Me.KontrolaDuplicitySpusteniCheckBox.Text = "  kontrola vícenásobného spuštění programu (není potřeba)"
         Me.KontrolaDuplicitySpusteniCheckBox.UseVisualStyleBackColor = True
@@ -648,27 +642,30 @@ Partial Class Prepinace
         '
         Me.SplatnostFakturyTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "pxx7", True))
         Me.SplatnostFakturyTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.SplatnostFakturyTextBox.Location = New System.Drawing.Point(1266, 258)
+        Me.SplatnostFakturyTextBox.Location = New System.Drawing.Point(844, 174)
+        Me.SplatnostFakturyTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.SplatnostFakturyTextBox.Name = "SplatnostFakturyTextBox"
-        Me.SplatnostFakturyTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.SplatnostFakturyTextBox.Size = New System.Drawing.Size(203, 22)
         Me.SplatnostFakturyTextBox.TabIndex = 24
         '
         'TextBoxCestaKalendare
         '
         Me.TextBoxCestaKalendare.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.TextBoxCestaKalendare.Location = New System.Drawing.Point(1266, 744)
+        Me.TextBoxCestaKalendare.Location = New System.Drawing.Point(844, 486)
+        Me.TextBoxCestaKalendare.Margin = New System.Windows.Forms.Padding(2)
         Me.TextBoxCestaKalendare.Name = "TextBoxCestaKalendare"
         Me.TextBoxCestaKalendare.ReadOnly = True
-        Me.TextBoxCestaKalendare.Size = New System.Drawing.Size(483, 30)
+        Me.TextBoxCestaKalendare.Size = New System.Drawing.Size(323, 22)
         Me.TextBoxCestaKalendare.TabIndex = 40
         '
         'Label2
         '
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label2.Location = New System.Drawing.Point(957, 373)
+        Me.Label2.Location = New System.Drawing.Point(634, 254)
+        Me.Label2.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(295, 25)
+        Me.Label2.Size = New System.Drawing.Size(203, 16)
         Me.Label2.TabIndex = 41
         Me.Label2.Text = "Složka pro soubor kalendáře .ics"
         '
@@ -678,10 +675,9 @@ Partial Class Prepinace
         Me.CheckBoxProjednanoSLiborem.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.CheckBoxProjednanoSLiborem.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.CheckBoxProjednanoSLiborem.ForeColor = System.Drawing.Color.Black
-        Me.CheckBoxProjednanoSLiborem.Location = New System.Drawing.Point(51, 331)
-        Me.CheckBoxProjednanoSLiborem.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.CheckBoxProjednanoSLiborem.Location = New System.Drawing.Point(34, 215)
         Me.CheckBoxProjednanoSLiborem.Name = "CheckBoxProjednanoSLiborem"
-        Me.CheckBoxProjednanoSLiborem.Size = New System.Drawing.Size(323, 30)
+        Me.CheckBoxProjednanoSLiborem.Size = New System.Drawing.Size(219, 21)
         Me.CheckBoxProjednanoSLiborem.TabIndex = 7
         Me.CheckBoxProjednanoSLiborem.Text = "  zobrazit Projednáno s Liborem"
         Me.CheckBoxProjednanoSLiborem.UseVisualStyleBackColor = True
@@ -690,9 +686,10 @@ Partial Class Prepinace
         '
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label3.Location = New System.Drawing.Point(46, 25)
+        Me.Label3.Location = New System.Drawing.Point(31, 16)
+        Me.Label3.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(209, 25)
+        Me.Label3.Size = New System.Drawing.Size(155, 17)
         Me.Label3.TabIndex = 1
         Me.Label3.Tag = "NoScale"
         Me.Label3.Text = "Společné nastavení:"
@@ -701,9 +698,10 @@ Partial Class Prepinace
         '
         Me.Label4.AutoSize = True
         Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label4.Location = New System.Drawing.Point(46, 135)
+        Me.Label4.Location = New System.Drawing.Point(31, 88)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(227, 25)
+        Me.Label4.Size = New System.Drawing.Size(170, 17)
         Me.Label4.TabIndex = 3
         Me.Label4.Tag = "NoScale"
         Me.Label4.Text = "Individuální nastavení:"
@@ -712,9 +710,10 @@ Partial Class Prepinace
         '
         Me.Label5.AutoSize = True
         Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label5.Location = New System.Drawing.Point(899, 32)
+        Me.Label5.Location = New System.Drawing.Point(599, 21)
+        Me.Label5.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(203, 25)
+        Me.Label5.Size = New System.Drawing.Size(152, 17)
         Me.Label5.TabIndex = 12
         Me.Label5.Tag = "NoScale"
         Me.Label5.Text = "Nastavení konstant:"
@@ -723,9 +722,10 @@ Partial Class Prepinace
         '
         Me.Label6.AutoSize = True
         Me.Label6.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label6.Location = New System.Drawing.Point(899, 590)
+        Me.Label6.Location = New System.Drawing.Point(599, 384)
+        Me.Label6.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(114, 25)
+        Me.Label6.Size = New System.Drawing.Size(84, 17)
         Me.Label6.TabIndex = 32
         Me.Label6.Tag = "NoScale"
         Me.Label6.Text = "Informace:"
@@ -736,10 +736,9 @@ Partial Class Prepinace
         Me.CheckBoxCenaZaDumBarva.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.CheckBoxCenaZaDumBarva.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.CheckBoxCenaZaDumBarva.ForeColor = System.Drawing.Color.Black
-        Me.CheckBoxCenaZaDumBarva.Location = New System.Drawing.Point(51, 446)
-        Me.CheckBoxCenaZaDumBarva.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.CheckBoxCenaZaDumBarva.Location = New System.Drawing.Point(34, 290)
         Me.CheckBoxCenaZaDumBarva.Name = "CheckBoxCenaZaDumBarva"
-        Me.CheckBoxCenaZaDumBarva.Size = New System.Drawing.Size(391, 30)
+        Me.CheckBoxCenaZaDumBarva.Size = New System.Drawing.Size(264, 21)
         Me.CheckBoxCenaZaDumBarva.TabIndex = 10
         Me.CheckBoxCenaZaDumBarva.Text = "  podbarvit jméno, když je Cena za dům"
         Me.CheckBoxCenaZaDumBarva.UseVisualStyleBackColor = True
@@ -748,18 +747,20 @@ Partial Class Prepinace
         '
         Me.Pxx3TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "pxx3", True))
         Me.Pxx3TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Pxx3TextBox.Location = New System.Drawing.Point(1266, 296)
+        Me.Pxx3TextBox.Location = New System.Drawing.Point(844, 200)
+        Me.Pxx3TextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.Pxx3TextBox.Name = "Pxx3TextBox"
-        Me.Pxx3TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.Pxx3TextBox.Size = New System.Drawing.Size(203, 22)
         Me.Pxx3TextBox.TabIndex = 26
         '
         'Label7
         '
         Me.Label7.AutoSize = True
         Me.Label7.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label7.Location = New System.Drawing.Point(1581, 299)
+        Me.Label7.Location = New System.Drawing.Point(1054, 202)
+        Me.Label7.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(168, 25)
+        Me.Label7.Size = New System.Drawing.Size(113, 16)
         Me.Label7.TabIndex = 27
         Me.Label7.Text = "( ""0"" porovná vše)"
         '
@@ -767,9 +768,10 @@ Partial Class Prepinace
         '
         Me.Label8.AutoSize = True
         Me.Label8.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label8.Location = New System.Drawing.Point(1006, 748)
+        Me.Label8.Location = New System.Drawing.Point(671, 488)
+        Me.Label8.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(246, 25)
+        Me.Label8.Size = New System.Drawing.Size(168, 16)
         Me.Label8.TabIndex = 39
         Me.Label8.Text = "Cesta k souboru kalendáře"
         '
@@ -777,10 +779,11 @@ Partial Class Prepinace
         '
         Me.Pxx2TextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "pxx2", True, System.Windows.Forms.DataSourceUpdateMode.OnValidation, Nothing, "d"))
         Me.Pxx2TextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Pxx2TextBox.Location = New System.Drawing.Point(1266, 782)
+        Me.Pxx2TextBox.Location = New System.Drawing.Point(844, 512)
+        Me.Pxx2TextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.Pxx2TextBox.Name = "Pxx2TextBox"
         Me.Pxx2TextBox.ReadOnly = True
-        Me.Pxx2TextBox.Size = New System.Drawing.Size(302, 30)
+        Me.Pxx2TextBox.Size = New System.Drawing.Size(203, 22)
         Me.Pxx2TextBox.TabIndex = 29
         '
         'CheckBoxProtokolNK
@@ -788,9 +791,10 @@ Partial Class Prepinace
         Me.CheckBoxProtokolNK.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.CheckBoxProtokolNK.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.CheckBoxProtokolNK.ForeColor = System.Drawing.Color.Black
-        Me.CheckBoxProtokolNK.Location = New System.Drawing.Point(51, 285)
+        Me.CheckBoxProtokolNK.Location = New System.Drawing.Point(34, 185)
+        Me.CheckBoxProtokolNK.Margin = New System.Windows.Forms.Padding(2)
         Me.CheckBoxProtokolNK.Name = "CheckBoxProtokolNK"
-        Me.CheckBoxProtokolNK.Size = New System.Drawing.Size(526, 25)
+        Me.CheckBoxProtokolNK.Size = New System.Drawing.Size(351, 16)
         Me.CheckBoxProtokolNK.TabIndex = 6
         Me.CheckBoxProtokolNK.Text = "  vytvořit protokol návratového kódu (VYP/ZAP tisk)"
         Me.CheckBoxProtokolNK.UseVisualStyleBackColor = True
@@ -800,9 +804,10 @@ Partial Class Prepinace
         Me.CheckBoxAdresyMailKopie.FlatStyle = System.Windows.Forms.FlatStyle.System
         Me.CheckBoxAdresyMailKopie.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.CheckBoxAdresyMailKopie.ForeColor = System.Drawing.Color.Black
-        Me.CheckBoxAdresyMailKopie.Location = New System.Drawing.Point(51, 475)
+        Me.CheckBoxAdresyMailKopie.Location = New System.Drawing.Point(34, 309)
+        Me.CheckBoxAdresyMailKopie.Margin = New System.Windows.Forms.Padding(2)
         Me.CheckBoxAdresyMailKopie.Name = "CheckBoxAdresyMailKopie"
-        Me.CheckBoxAdresyMailKopie.Size = New System.Drawing.Size(608, 80)
+        Me.CheckBoxAdresyMailKopie.Size = New System.Drawing.Size(405, 52)
         Me.CheckBoxAdresyMailKopie.TabIndex = 11
         Me.CheckBoxAdresyMailKopie.Text = "  v Mailu zákazníkovi zobrazit combobox přepínání OD a " & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "  přepínače pro odeslání" &
     " kopií mailů"
@@ -812,9 +817,10 @@ Partial Class Prepinace
         '
         Me.RokHistorieTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "RokHistorie", True))
         Me.RokHistorieTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.RokHistorieTextBox.Location = New System.Drawing.Point(1266, 335)
+        Me.RokHistorieTextBox.Location = New System.Drawing.Point(844, 226)
+        Me.RokHistorieTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.RokHistorieTextBox.Name = "RokHistorieTextBox"
-        Me.RokHistorieTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.RokHistorieTextBox.Size = New System.Drawing.Size(203, 22)
         Me.RokHistorieTextBox.TabIndex = 31
         '
         'TblPrepinaceTableAdapter
@@ -876,9 +882,10 @@ Partial Class Prepinace
         '
         Me.UKprepinacAltF12CheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblPrepinaceBindingSource, "UKprepinacAltF12", True))
         Me.UKprepinacAltF12CheckBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.UKprepinacAltF12CheckBox.Location = New System.Drawing.Point(51, 563)
+        Me.UKprepinacAltF12CheckBox.Location = New System.Drawing.Point(34, 366)
+        Me.UKprepinacAltF12CheckBox.Margin = New System.Windows.Forms.Padding(2)
         Me.UKprepinacAltF12CheckBox.Name = "UKprepinacAltF12CheckBox"
-        Me.UKprepinacAltF12CheckBox.Size = New System.Drawing.Size(628, 34)
+        Me.UKprepinacAltF12CheckBox.Size = New System.Drawing.Size(419, 22)
         Me.UKprepinacAltF12CheckBox.TabIndex = 53
         Me.UKprepinacAltF12CheckBox.Text = " skrýt button Výběr pro UK (zobrazit až po Alt+F12)"
         Me.UKprepinacAltF12CheckBox.UseVisualStyleBackColor = True
@@ -887,49 +894,46 @@ Partial Class Prepinace
         '
         Me.TextBoxUserPath.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.TextBoxUserPath.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.TextBoxUserPath.Location = New System.Drawing.Point(1266, 821)
-        Me.TextBoxUserPath.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.TextBoxUserPath.Location = New System.Drawing.Point(844, 538)
         Me.TextBoxUserPath.Name = "TextBoxUserPath"
         Me.TextBoxUserPath.ReadOnly = True
-        Me.TextBoxUserPath.Size = New System.Drawing.Size(483, 30)
+        Me.TextBoxUserPath.Size = New System.Drawing.Size(323, 22)
         Me.TextBoxUserPath.TabIndex = 44
         '
         'Label9
         '
         Me.Label9.AutoSize = True
         Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label9.Location = New System.Drawing.Point(1079, 825)
+        Me.Label9.Location = New System.Drawing.Point(719, 540)
+        Me.Label9.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(173, 25)
+        Me.Label9.Size = New System.Drawing.Size(119, 16)
         Me.Label9.TabIndex = 54
         Me.Label9.Text = "Uživatelská složka"
         '
         'TextBoxPismo
         '
         Me.TextBoxPismo.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.TextBoxPismo.Location = New System.Drawing.Point(1266, 412)
-        Me.TextBoxPismo.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.TextBoxPismo.Location = New System.Drawing.Point(844, 278)
         Me.TextBoxPismo.Name = "TextBoxPismo"
-        Me.TextBoxPismo.Size = New System.Drawing.Size(302, 30)
+        Me.TextBoxPismo.Size = New System.Drawing.Size(203, 23)
         Me.TextBoxPismo.TabIndex = 55
         '
         'TextBoxTypPisma
         '
         Me.TextBoxTypPisma.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.TextBoxTypPisma.Location = New System.Drawing.Point(1266, 450)
-        Me.TextBoxTypPisma.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.TextBoxTypPisma.Location = New System.Drawing.Point(844, 305)
         Me.TextBoxTypPisma.Name = "TextBoxTypPisma"
-        Me.TextBoxTypPisma.Size = New System.Drawing.Size(302, 30)
+        Me.TextBoxTypPisma.Size = New System.Drawing.Size(203, 23)
         Me.TextBoxTypPisma.TabIndex = 56
         '
         'Label10
         '
         Me.Label10.AutoSize = True
         Me.Label10.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label10.Location = New System.Drawing.Point(1114, 411)
-        Me.Label10.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label10.Location = New System.Drawing.Point(743, 277)
         Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(138, 25)
+        Me.Label10.Size = New System.Drawing.Size(95, 16)
         Me.Label10.TabIndex = 57
         Me.Label10.Text = "Velikost písma"
         '
@@ -937,10 +941,9 @@ Partial Class Prepinace
         '
         Me.Label11.AutoSize = True
         Me.Label11.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label11.Location = New System.Drawing.Point(1149, 449)
-        Me.Label11.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label11.Location = New System.Drawing.Point(766, 305)
         Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(103, 25)
+        Me.Label11.Size = New System.Drawing.Size(71, 16)
         Me.Label11.TabIndex = 58
         Me.Label11.Text = "Typ písma"
         '
@@ -948,9 +951,10 @@ Partial Class Prepinace
         '
         Me.Label12.AutoSize = True
         Me.Label12.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label12.Location = New System.Drawing.Point(1581, 411)
+        Me.Label12.Location = New System.Drawing.Point(1054, 277)
+        Me.Label12.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label12.Name = "Label12"
-        Me.Label12.Size = New System.Drawing.Size(130, 25)
+        Me.Label12.Size = New System.Drawing.Size(85, 16)
         Me.Label12.TabIndex = 59
         Me.Label12.Text = "( ""0"" vypnuto)"
         '
@@ -958,9 +962,10 @@ Partial Class Prepinace
         '
         Me.Label13.AutoSize = True
         Me.Label13.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.Label13.Location = New System.Drawing.Point(1581, 376)
+        Me.Label13.Location = New System.Drawing.Point(1054, 254)
+        Me.Label13.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label13.Name = "Label13"
-        Me.Label13.Size = New System.Drawing.Size(82, 25)
+        Me.Label13.Size = New System.Drawing.Size(59, 17)
         Me.Label13.TabIndex = 60
         Me.Label13.Text = "Label13"
         '
@@ -968,19 +973,20 @@ Partial Class Prepinace
         '
         Me.PrihlasenyUzivatelTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblPrepinaceBindingSource, "PrihlasenyUzivatel", True))
         Me.PrihlasenyUzivatelTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.PrihlasenyUzivatelTextBox.Location = New System.Drawing.Point(1266, 493)
+        Me.PrihlasenyUzivatelTextBox.Location = New System.Drawing.Point(844, 333)
+        Me.PrihlasenyUzivatelTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.PrihlasenyUzivatelTextBox.Name = "PrihlasenyUzivatelTextBox"
         Me.PrihlasenyUzivatelTextBox.ReadOnly = True
-        Me.PrihlasenyUzivatelTextBox.Size = New System.Drawing.Size(302, 30)
+        Me.PrihlasenyUzivatelTextBox.Size = New System.Drawing.Size(203, 23)
         Me.PrihlasenyUzivatelTextBox.TabIndex = 61
         '
         'Prepinace
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.AutoSize = True
         Me.CancelButton = Me.ButtonKonec
-        Me.ClientSize = New System.Drawing.Size(1939, 1024)
+        Me.ClientSize = New System.Drawing.Size(1280, 666)
         Me.Controls.Add(PrihlasenyUzivatelLabel)
         Me.Controls.Add(Me.PrihlasenyUzivatelTextBox)
         Me.Controls.Add(Me.Label13)
@@ -1045,13 +1051,11 @@ Partial Class Prepinace
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.KeyPreview = True
-        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.MaximizeBox = False
         Me.MinimizeBox = False
         Me.Name = "Prepinace"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Přepínače a nastavení"
-        Me.WindowState = System.Windows.Forms.FormWindowState.Maximized
         CType(Me.TblPrepinaceBindingNavigator, System.ComponentModel.ISupportInitialize).EndInit()
         Me.TblPrepinaceBindingNavigator.ResumeLayout(False)
         Me.TblPrepinaceBindingNavigator.PerformLayout()
