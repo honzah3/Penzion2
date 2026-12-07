@@ -29,30 +29,24 @@
 
     End Sub
 
-    Private Sub ServisLogy_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
-
-        My.Forms.Servis.Show()
-
-    End Sub
-
     Private Sub ServisLogy_FormClosing(sender As Object, e As FormClosingEventArgs) Handles Me.FormClosing
 
-        Try
-            Me.Validate()
-            Me.TblLogyBindingSource.EndEdit()
-            Me.TableAdapterManager.UpdateAll(Me.DataPenzionDataSet)
-            'MsgBox("Tabulka byla uložena.", MsgBoxStyle.Information, "Systémová zpráva")
-            Cursor = Cursors.WaitCursor
-
-        Catch
-            MsgBox("Tabulka nebyla uložena !!!", MsgBoxStyle.Critical, "Systémová zpráva")
-        End Try
+        Me.Validate()
+        Me.TblLogyBindingSource.EndEdit()
+        Call subSaveData(Me.DataPenzionDataSet, Me.TableAdapterManager)
+        Cursor = Cursors.WaitCursor
 
     End Sub
 
     Private Sub ServisLogy_KeyDown(sender As Object, e As KeyEventArgs) Handles Me.KeyDown
 
         If e.KeyCode = Keys.Escape Then Me.Close()
+
+    End Sub
+
+    Private Sub ServisLogy_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
+
+        My.Forms.Servis.Show()
 
     End Sub
 

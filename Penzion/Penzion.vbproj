@@ -40,7 +40,7 @@
     <SuiteName>Jan Hirsch</SuiteName>
     <WebPage>publish.htm</WebPage>
     <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
-    <ApplicationRevision>2588</ApplicationRevision>
+    <ApplicationRevision>2589</ApplicationRevision>
     <ApplicationVersion>1.17.3.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <PublishWizardCompleted>true</PublishWizardCompleted>
@@ -373,10 +373,10 @@
     <Compile Include="ProtokolZmenPopisZmen.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ServisLogQry.Designer.vb">
-      <DependentUpon>ServisLogQry.vb</DependentUpon>
+    <Compile Include="ServisLogy.Designer.vb">
+      <DependentUpon>ServisLogy.vb</DependentUpon>
     </Compile>
-    <Compile Include="ServisLogQry.vb">
+    <Compile Include="ServisLogy.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="SeznamUbytovanych.Designer.vb">
@@ -967,8 +967,8 @@
     <EmbeddedResource Include="ProtokolZmenPopisZmen.resx">
       <DependentUpon>ProtokolZmenPopisZmen.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ServisLogQry.resx">
-      <DependentUpon>ServisLogQry.vb</DependentUpon>
+    <EmbeddedResource Include="ServisLogy.resx">
+      <DependentUpon>ServisLogy.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ServisStatistika.resx">
       <DependentUpon>ServisStatistika.vb</DependentUpon>

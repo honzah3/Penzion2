@@ -29,19 +29,19 @@ Partial Class ServisLogy
         Me.TblLogyTableAdapter = New WindowsApplication1.DataPenzionDataSetTableAdapters.tblLogyTableAdapter()
         Me.TableAdapterManager = New WindowsApplication1.DataPenzionDataSetTableAdapters.TableAdapterManager()
         Me.TblLogyBindingNavigator = New System.Windows.Forms.BindingNavigator(Me.components)
-        Me.BindingNavigatorAddNewItem = New System.Windows.Forms.ToolStripButton()
+        Me.BindingNavigatorSeparator = New System.Windows.Forms.ToolStripSeparator()
+        Me.BindingNavigatorPositionItem = New System.Windows.Forms.ToolStripTextBox()
         Me.BindingNavigatorCountItem = New System.Windows.Forms.ToolStripLabel()
+        Me.BindingNavigatorSeparator1 = New System.Windows.Forms.ToolStripSeparator()
+        Me.BindingNavigatorSeparator2 = New System.Windows.Forms.ToolStripSeparator()
+        Me.TblLogyDataGridView = New System.Windows.Forms.DataGridView()
+        Me.BindingNavigatorAddNewItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorDeleteItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorMoveFirstItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorMovePreviousItem = New System.Windows.Forms.ToolStripButton()
-        Me.BindingNavigatorSeparator = New System.Windows.Forms.ToolStripSeparator()
-        Me.BindingNavigatorPositionItem = New System.Windows.Forms.ToolStripTextBox()
-        Me.BindingNavigatorSeparator1 = New System.Windows.Forms.ToolStripSeparator()
         Me.BindingNavigatorMoveNextItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorMoveLastItem = New System.Windows.Forms.ToolStripButton()
-        Me.BindingNavigatorSeparator2 = New System.Windows.Forms.ToolStripSeparator()
         Me.TblLogyBindingNavigatorSaveItem = New System.Windows.Forms.ToolStripButton()
-        Me.TblLogyDataGridView = New System.Windows.Forms.DataGridView()
         Me.DataGridViewTextBoxColumn1 = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.DataGridViewTextBoxColumn2 = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.DataGridViewTextBoxColumn3 = New System.Windows.Forms.DataGridViewTextBoxColumn()
@@ -139,6 +139,51 @@ Partial Class ServisLogy
         Me.TblLogyBindingNavigator.TabIndex = 0
         Me.TblLogyBindingNavigator.Text = "BindingNavigator1"
         '
+        'BindingNavigatorSeparator
+        '
+        Me.BindingNavigatorSeparator.Name = "BindingNavigatorSeparator"
+        Me.BindingNavigatorSeparator.Size = New System.Drawing.Size(6, 30)
+        '
+        'BindingNavigatorPositionItem
+        '
+        Me.BindingNavigatorPositionItem.AccessibleName = "Umístění"
+        Me.BindingNavigatorPositionItem.AutoSize = False
+        Me.BindingNavigatorPositionItem.Font = New System.Drawing.Font("Segoe UI", 12.75!)
+        Me.BindingNavigatorPositionItem.Name = "BindingNavigatorPositionItem"
+        Me.BindingNavigatorPositionItem.Size = New System.Drawing.Size(50, 30)
+        Me.BindingNavigatorPositionItem.Text = "0"
+        Me.BindingNavigatorPositionItem.ToolTipText = "Aktuální pozice"
+        '
+        'BindingNavigatorCountItem
+        '
+        Me.BindingNavigatorCountItem.Name = "BindingNavigatorCountItem"
+        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(42, 27)
+        Me.BindingNavigatorCountItem.Text = "z {0}"
+        Me.BindingNavigatorCountItem.ToolTipText = "Celkový počet položek"
+        '
+        'BindingNavigatorSeparator1
+        '
+        Me.BindingNavigatorSeparator1.Name = "BindingNavigatorSeparator"
+        Me.BindingNavigatorSeparator1.Size = New System.Drawing.Size(6, 30)
+        '
+        'BindingNavigatorSeparator2
+        '
+        Me.BindingNavigatorSeparator2.Name = "BindingNavigatorSeparator"
+        Me.BindingNavigatorSeparator2.Size = New System.Drawing.Size(6, 30)
+        '
+        'TblLogyDataGridView
+        '
+        Me.TblLogyDataGridView.AutoGenerateColumns = False
+        Me.TblLogyDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        Me.TblLogyDataGridView.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.DataGridViewTextBoxColumn1, Me.DataGridViewTextBoxColumn2, Me.DataGridViewTextBoxColumn3, Me.DataGridViewTextBoxColumn4, Me.DataGridViewTextBoxColumn5, Me.DataGridViewTextBoxColumn6, Me.DataGridViewTextBoxColumn7})
+        Me.TblLogyDataGridView.DataSource = Me.TblLogyBindingSource
+        Me.TblLogyDataGridView.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TblLogyDataGridView.Location = New System.Drawing.Point(0, 30)
+        Me.TblLogyDataGridView.Margin = New System.Windows.Forms.Padding(4, 4, 4, 4)
+        Me.TblLogyDataGridView.Name = "TblLogyDataGridView"
+        Me.TblLogyDataGridView.Size = New System.Drawing.Size(1067, 633)
+        Me.TblLogyDataGridView.TabIndex = 1
+        '
         'BindingNavigatorAddNewItem
         '
         Me.BindingNavigatorAddNewItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
@@ -147,13 +192,6 @@ Partial Class ServisLogy
         Me.BindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = True
         Me.BindingNavigatorAddNewItem.Size = New System.Drawing.Size(23, 27)
         Me.BindingNavigatorAddNewItem.Text = "Přidat nový"
-        '
-        'BindingNavigatorCountItem
-        '
-        Me.BindingNavigatorCountItem.Name = "BindingNavigatorCountItem"
-        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(42, 27)
-        Me.BindingNavigatorCountItem.Text = "z {0}"
-        Me.BindingNavigatorCountItem.ToolTipText = "Celkový počet položek"
         '
         'BindingNavigatorDeleteItem
         '
@@ -182,26 +220,6 @@ Partial Class ServisLogy
         Me.BindingNavigatorMovePreviousItem.Size = New System.Drawing.Size(23, 27)
         Me.BindingNavigatorMovePreviousItem.Text = "Přesunout na předchozí"
         '
-        'BindingNavigatorSeparator
-        '
-        Me.BindingNavigatorSeparator.Name = "BindingNavigatorSeparator"
-        Me.BindingNavigatorSeparator.Size = New System.Drawing.Size(6, 30)
-        '
-        'BindingNavigatorPositionItem
-        '
-        Me.BindingNavigatorPositionItem.AccessibleName = "Umístění"
-        Me.BindingNavigatorPositionItem.AutoSize = False
-        Me.BindingNavigatorPositionItem.Font = New System.Drawing.Font("Segoe UI", 12.75!)
-        Me.BindingNavigatorPositionItem.Name = "BindingNavigatorPositionItem"
-        Me.BindingNavigatorPositionItem.Size = New System.Drawing.Size(50, 30)
-        Me.BindingNavigatorPositionItem.Text = "0"
-        Me.BindingNavigatorPositionItem.ToolTipText = "Aktuální pozice"
-        '
-        'BindingNavigatorSeparator1
-        '
-        Me.BindingNavigatorSeparator1.Name = "BindingNavigatorSeparator1"
-        Me.BindingNavigatorSeparator1.Size = New System.Drawing.Size(6, 30)
-        '
         'BindingNavigatorMoveNextItem
         '
         Me.BindingNavigatorMoveNextItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
@@ -220,11 +238,6 @@ Partial Class ServisLogy
         Me.BindingNavigatorMoveLastItem.Size = New System.Drawing.Size(23, 27)
         Me.BindingNavigatorMoveLastItem.Text = "Přesunout na poslední"
         '
-        'BindingNavigatorSeparator2
-        '
-        Me.BindingNavigatorSeparator2.Name = "BindingNavigatorSeparator2"
-        Me.BindingNavigatorSeparator2.Size = New System.Drawing.Size(6, 30)
-        '
         'TblLogyBindingNavigatorSaveItem
         '
         Me.TblLogyBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
@@ -232,18 +245,6 @@ Partial Class ServisLogy
         Me.TblLogyBindingNavigatorSaveItem.Name = "TblLogyBindingNavigatorSaveItem"
         Me.TblLogyBindingNavigatorSaveItem.Size = New System.Drawing.Size(23, 27)
         Me.TblLogyBindingNavigatorSaveItem.Text = "Uložit data"
-        '
-        'TblLogyDataGridView
-        '
-        Me.TblLogyDataGridView.AutoGenerateColumns = False
-        Me.TblLogyDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.TblLogyDataGridView.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.DataGridViewTextBoxColumn1, Me.DataGridViewTextBoxColumn2, Me.DataGridViewTextBoxColumn3, Me.DataGridViewTextBoxColumn4, Me.DataGridViewTextBoxColumn5, Me.DataGridViewTextBoxColumn6, Me.DataGridViewTextBoxColumn7})
-        Me.TblLogyDataGridView.DataSource = Me.TblLogyBindingSource
-        Me.TblLogyDataGridView.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TblLogyDataGridView.Location = New System.Drawing.Point(0, 30)
-        Me.TblLogyDataGridView.Name = "TblLogyDataGridView"
-        Me.TblLogyDataGridView.Size = New System.Drawing.Size(1067, 560)
-        Me.TblLogyDataGridView.TabIndex = 1
         '
         'DataGridViewTextBoxColumn1
         '
@@ -256,7 +257,6 @@ Partial Class ServisLogy
         Me.DataGridViewTextBoxColumn2.DataPropertyName = "Datum"
         Me.DataGridViewTextBoxColumn2.HeaderText = "Datum"
         Me.DataGridViewTextBoxColumn2.Name = "DataGridViewTextBoxColumn2"
-        Me.DataGridViewTextBoxColumn2.Width = 150
         '
         'DataGridViewTextBoxColumn3
         '
@@ -282,25 +282,24 @@ Partial Class ServisLogy
         Me.DataGridViewTextBoxColumn6.DataPropertyName = "Login"
         Me.DataGridViewTextBoxColumn6.HeaderText = "Login"
         Me.DataGridViewTextBoxColumn6.Name = "DataGridViewTextBoxColumn6"
-        Me.DataGridViewTextBoxColumn6.Width = 200
         '
         'DataGridViewTextBoxColumn7
         '
         Me.DataGridViewTextBoxColumn7.DataPropertyName = "IDGuid"
         Me.DataGridViewTextBoxColumn7.HeaderText = "IDGuid"
         Me.DataGridViewTextBoxColumn7.Name = "DataGridViewTextBoxColumn7"
-        Me.DataGridViewTextBoxColumn7.Width = 150
         '
         'ServisLogy
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1067, 590)
+        Me.ClientSize = New System.Drawing.Size(1067, 663)
         Me.Controls.Add(Me.TblLogyDataGridView)
         Me.Controls.Add(Me.TblLogyBindingNavigator)
         Me.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.KeyPreview = True
-        Me.Margin = New System.Windows.Forms.Padding(4)
+        Me.Margin = New System.Windows.Forms.Padding(4, 4, 4, 4)
         Me.Name = "ServisLogy"
         Me.Text = "ServisLogy"
         Me.WindowState = System.Windows.Forms.FormWindowState.Maximized
