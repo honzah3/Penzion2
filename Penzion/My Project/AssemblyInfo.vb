@@ -31,5 +31,5 @@ Imports System.Runtime.InteropServices
 ' by using the '*' as shown below:
 ' <Assembly: AssemblyVersion("1.0.*")> 
 
-<Assembly: AssemblyVersion("5.2026.15.611")>
-<Assembly: AssemblyFileVersion("5.2026.15.869")>
+<Assembly: AssemblyVersion("5.2026.15.614")>
+<Assembly: AssemblyFileVersion("5.2026.15.873")>

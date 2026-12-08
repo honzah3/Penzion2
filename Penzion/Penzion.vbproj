@@ -40,7 +40,7 @@
     <SuiteName>Jan Hirsch</SuiteName>
     <WebPage>publish.htm</WebPage>
     <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
-    <ApplicationRevision>2590</ApplicationRevision>
+    <ApplicationRevision>2591</ApplicationRevision>
     <ApplicationVersion>1.17.3.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <PublishWizardCompleted>true</PublishWizardCompleted>
