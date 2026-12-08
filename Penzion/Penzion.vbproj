@@ -379,6 +379,12 @@
     <Compile Include="ServisLogQry.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="ServisLogy.Designer.vb">
+      <DependentUpon>ServisLogy.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServisLogy.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="SeznamUbytovanych.Designer.vb">
       <DependentUpon>SeznamUbytovanych.vb</DependentUpon>
     </Compile>
@@ -969,6 +975,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ServisLogQry.resx">
       <DependentUpon>ServisLogQry.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServisLogy.resx">
+      <DependentUpon>ServisLogy.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ServisStatistika.resx">
       <DependentUpon>ServisStatistika.vb</DependentUpon>

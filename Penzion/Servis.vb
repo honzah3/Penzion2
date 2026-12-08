@@ -193,7 +193,7 @@ Public Class Servis
     Private Sub ButtonLogy_Click(sender As Object, e As EventArgs) Handles ButtonLogy.Click
 
         Cursor = Cursors.WaitCursor
-        My.Forms.ServisLogQry.Show()
+        My.Forms.ServisLogy.Show()
         Me.Hide()
 
     End Sub
