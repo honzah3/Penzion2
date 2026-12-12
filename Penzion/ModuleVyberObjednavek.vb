@@ -32,7 +32,7 @@
             If boolZruseno = False Then
                 strFilter = strFilter & " AND Zruseno=False"
             Else
-                strFilter = strFilter & " AND Zruseno=True"
+                'strFilter = strFilter & " AND Zruseno=True"
             End If
 
             rsObj.Filter = strFilter

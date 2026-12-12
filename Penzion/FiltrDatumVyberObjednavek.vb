@@ -1,9 +1,14 @@
 ﻿Imports System.ComponentModel
 
 Public Class FiltrDatumVyberObjednavek
+    Private zaviraniProgramove As Boolean
 
     Private Sub ButtonKonec_Click(sender As System.Object, e As System.EventArgs) Handles ButtonKonec.Click
 
+        Cursor = Cursors.WaitCursor
+        'Call SubVyberObjednavek()
+
+        zaviraniProgramove = True
         Me.Close()
 
     End Sub
@@ -19,9 +24,10 @@ Public Class FiltrDatumVyberObjednavek
         ' F2 - Výběr objednávek
         If e.KeyCode = Keys.F2 Then
 
-            'Cursor = Cursors.WaitCursor
+            Cursor = Cursors.WaitCursor
             'Call SubVyberObjednavek()
 
+            zaviraniProgramove = True
             Me.Close()
 
         End If
@@ -87,6 +93,8 @@ Public Class FiltrDatumVyberObjednavek
         Me.CheckBoxBudova2.Checked = boolBudova2
         Me.CheckBoxBudova3.Checked = boolBudova3
 
+        zaviraniProgramove = False
+
     End Sub
 
     Private Sub CheckBoxRest_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBoxRest.CheckedChanged
@@ -129,8 +137,13 @@ Public Class FiltrDatumVyberObjednavek
 
     Private Sub FiltrDatumVyberObjednavek_FormClosing(sender As Object, e As FormClosingEventArgs) Handles Me.FormClosing
 
-        Cursor = Cursors.WaitCursor
-        Call SubVyberObjednavek()
+        If e.CloseReason = CloseReason.UserClosing AndAlso zaviraniProgramove Then
+
+            'MsgBox("strFilterObjednavek=" & strFilterObjednavek & vbCrLf & "strFilterObjednavekOld=" & strFilterObjednavekOld)
+            Call SubVyberObjednavek()
+        Else
+            strFilterObjednavek = strFilterObjednavekOld
+        End If
 
     End Sub
 
