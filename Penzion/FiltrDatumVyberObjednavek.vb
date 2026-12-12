@@ -1,11 +1,9 @@
 ﻿Imports System.ComponentModel
 
 Public Class FiltrDatumVyberObjednavek
+
     Private Sub ButtonKonec_Click(sender As System.Object, e As System.EventArgs) Handles ButtonKonec.Click
 
-        strFilterObjednavek = "VyberDatumu"
-        strFilterObjednavekOld = strFilterObjednavek
-        Cursor = Cursors.WaitCursor
         Me.Close()
 
     End Sub
@@ -20,9 +18,12 @@ Public Class FiltrDatumVyberObjednavek
 
         ' F2 - Výběr objednávek
         If e.KeyCode = Keys.F2 Then
-            strFilterObjednavek = "VyberDatumu"
-            strFilterObjednavekOld = strFilterObjednavek
+
+            'Cursor = Cursors.WaitCursor
+            'Call SubVyberObjednavek()
+
             Me.Close()
+
         End If
 
     End Sub
@@ -128,37 +129,8 @@ Public Class FiltrDatumVyberObjednavek
 
     Private Sub FiltrDatumVyberObjednavek_FormClosing(sender As Object, e As FormClosingEventArgs) Handles Me.FormClosing
 
-        DOd = datVybObjedOd
-        DDo = datVybObjedDo
-
-        If boolBudova1 = True And boolBudova2 = False And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(1)
-        If boolBudova1 = False And boolBudova2 = True And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(2)
-        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(3)
-        If boolBudova1 = True And boolBudova2 = True And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(12)
-        If boolBudova1 = True And boolBudova2 = False And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(13)
-        If boolBudova1 = False And boolBudova2 = True And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(23)
-        If boolBudova1 = True And boolBudova2 = True And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(123)
-
-        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = False Then
-            boolBudova1 = True
-            boolBudova2 = True
-            boolBudova3 = True
-            Call SubVyberObjednavekDleBudovy(123)
-        End If
-
-
-        ' Nastavení textu nadpisu v Přehledu objednávek
-        strTextNadpisu = "Výběr objednávek podle datumů " & DOd & " - " & DDo
-
-        If boolBudova1 = True And boolBudova2 = False And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budova 1"
-        If boolBudova1 = False And boolBudova2 = True And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budova 2"
-        If boolBudova1 = False And boolBudova2 = False And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budova 3"
-        If boolBudova1 = True And boolBudova2 = True And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budovy 1 a 2"
-        If boolBudova1 = True And boolBudova2 = False And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 1 a 3"
-        If boolBudova1 = False And boolBudova2 = True And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 2 a 3"
-        If boolBudova1 = True And boolBudova2 = True And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 1, 2, 3"
-
         Cursor = Cursors.WaitCursor
+        Call SubVyberObjednavek()
 
     End Sub
 
@@ -233,22 +205,7 @@ Public Class FiltrDatumVyberObjednavek
             MsgBox("Musí být vybrána alespoň jedna budova.", MsgBoxStyle.Critical, "Systémová zpráva")
         End If
 
-        '''Call SubUbytovaniCheckBox()
-
     End Sub
-
-
-    'Private Sub SubUbytovaniCheckBox()
-
-    '    If CheckBoxBudova1.CheckState = CheckState.Unchecked And CheckBoxBudova2.CheckState = CheckState.Unchecked And CheckBoxBudova3.CheckState = CheckState.Checked Then
-    '        CheckBoxRest.Enabled = False
-    '        CheckBoxRest.CheckState = CheckState.Unchecked
-    '    Else
-    '        CheckBoxRest.Enabled = True
-    '        CheckBoxRest.CheckState = CheckState.Checked
-    '    End If
-
-    'End Sub
 
     Private Sub FiltrDatumVyberObjednavek_Activated(sender As Object, e As EventArgs) Handles Me.Activated
 
@@ -265,5 +222,52 @@ Public Class FiltrDatumVyberObjednavek
         End If
 
     End Sub
+
+
+    Public Sub SubVyberObjednavek()
+
+        Try
+
+            Cursor = Cursors.WaitCursor
+
+            strFilterObjednavek = "VyberDatumu"
+            strFilterObjednavekOld = strFilterObjednavek
+
+            DOd = datVybObjedOd
+            DDo = datVybObjedDo
+
+            If boolBudova1 = True And boolBudova2 = False And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(1)
+            If boolBudova1 = False And boolBudova2 = True And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(2)
+            If boolBudova1 = False And boolBudova2 = False And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(3)
+            If boolBudova1 = True And boolBudova2 = True And boolBudova3 = False Then Call SubVyberObjednavekDleBudovy(12)
+            If boolBudova1 = True And boolBudova2 = False And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(13)
+            If boolBudova1 = False And boolBudova2 = True And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(23)
+            If boolBudova1 = True And boolBudova2 = True And boolBudova3 = True Then Call SubVyberObjednavekDleBudovy(123)
+
+            If boolBudova1 = False And boolBudova2 = False And boolBudova3 = False Then
+                boolBudova1 = True
+                boolBudova2 = True
+                boolBudova3 = True
+                Call SubVyberObjednavekDleBudovy(123)
+            End If
+
+
+            ' Nastavení textu nadpisu v Přehledu objednávek
+            strTextNadpisu = "Výběr objednávek podle datumů " & DOd & " - " & DDo
+
+            If boolBudova1 = True And boolBudova2 = False And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budova 1"
+            If boolBudova1 = False And boolBudova2 = True And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budova 2"
+            If boolBudova1 = False And boolBudova2 = False And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budova 3"
+            If boolBudova1 = True And boolBudova2 = True And boolBudova3 = False Then strTextNadpisu = strTextNadpisu & ", budovy 1 a 2"
+            If boolBudova1 = True And boolBudova2 = False And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 1 a 3"
+            If boolBudova1 = False And boolBudova2 = True And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 2 a 3"
+            If boolBudova1 = True And boolBudova2 = True And boolBudova3 = True Then strTextNadpisu = strTextNadpisu & ", budovy 1, 2, 3"
+
+        Catch ex As Exception
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
+        End Try
+
+    End Sub
+
 
 End Class
