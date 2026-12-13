@@ -1,7 +1,11 @@
 ﻿Imports System.ComponentModel
+Imports System.Globalization
 Imports System.Math
+
+
 Public Class Platby
 
+    Private zobrazujeZpravu As Boolean = False
     Private strCloseToPrehled As Boolean = True
 
     Private Sub TblPlatbyZaUbytovaniSouhrnBindingNavigatorSaveItem_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles TblPlatbyZaUbytovaniSouhrnBindingNavigatorSaveItem.Click
@@ -35,7 +39,7 @@ Public Class Platby
             Call SubNavratovyKod(Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -64,7 +68,7 @@ Public Class Platby
             'strNovaObjednavka = "False"
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -150,7 +154,7 @@ Public Class Platby
             End If
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -173,7 +177,7 @@ Public Class Platby
             Me.ID_ObjTextBox.Text = strObj
             Me.ID_ZakTextBox.Text = strZak
 
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             strCloseToPrehled = True
 
@@ -477,7 +481,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Sleva % - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -544,7 +548,7 @@ Public Class Platby
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             If strJednotnaCena = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Nastavení jednotné ceny", strObj, strZak)
@@ -610,7 +614,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Sleva Kč - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -664,7 +668,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum splatnosti - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -707,6 +711,19 @@ Public Class Platby
     Private Sub DatumVystaveniTextBox_Leave(ByVal sender As Object, ByVal e As System.EventArgs) Handles DatumVystaveniTextBox.Leave
 
         Try
+
+            'Dim d As Date
+            'If Me.DatumVystaveniTextBox.Text <> "" And Me.DatumVystaveniTextBox.Text <> "?" Then
+            '    If JePlatneDatum(Me.DatumVystaveniTextBox.Text, d) = False Then
+
+            '        MsgBox("Není zadáno platné datum vystavení faktury.", MsgBoxStyle.Exclamation, "Chyba v položce")
+            '        Me.DatumVystaveniTextBox.Select()
+
+            '        Exit Sub
+            '    End If
+            'End If
+
+
             strNew = Me.DatumVystaveniTextBox.Text
 
             If IsDBNull(strNew) Or strNew = "" Then
@@ -714,14 +731,14 @@ Public Class Platby
                 Me.DatumVystaveniTextBox.Text = "?"
             End If
 
-            Call SubSplatnostFaktury()
+            'Call SubSplatnostFaktury()
 
             If strNew <> strOld And strNew <> "?" Then
 
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum vystavení - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -775,7 +792,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Datum zaplacení - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -816,7 +833,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Číslo faktury - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -852,7 +869,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Placeno komu - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -888,7 +905,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Způsob úhrady - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -953,7 +970,7 @@ Public Class Platby
                 ' Načtení proměnných a jména pro logy
                 strObj = strID_Objednavka
                 strZak = strID_Zakaznik
-                StrJmenoLog=fncJmenoZakaznika(strZak)
+                strJmenoLog = fncJmenoZakaznika(strZak)
 
                 Call subLog("PLATBY (" & strJmenoLog & ") změna Platba celkem - z: " & strOld & " - na: " & strNew, strObj, strZak)
                 Call subCopyToDiskGoogle()
@@ -1032,7 +1049,7 @@ Public Class Platby
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             If strCenaZaDum = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena za dům zapnuto", strObj, strZak)
@@ -1073,7 +1090,7 @@ Public Class Platby
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             ''''''''''''''''''''''''''''''''''''''
             ' Změna položky ZAPLACENO
@@ -1224,7 +1241,7 @@ Public Class Platby
             ' Načtení proměnných a jména pro logy
             strObj = strID_Objednavka
             strZak = strID_Zakaznik
-            StrJmenoLog=fncJmenoZakaznika(strZak)
+            strJmenoLog = fncJmenoZakaznika(strZak)
 
             If strPlatneCeniky = True Then
                 Call subLog("PLATBY (" & strJmenoLog & ") - Cena dle ceníku zapnuto", strObj, strZak)
@@ -1603,7 +1620,7 @@ Public Class Platby
 
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
 
@@ -1634,7 +1651,7 @@ Public Class Platby
             End If
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -1672,7 +1689,7 @@ Public Class Platby
             Me.TblPlatbyZaUbytovaniSouhrnBindingSource.Position = Me.TblPlatbyZaUbytovaniSouhrnBindingSource.Find("ID_Obj", strID_Objednavka)
 
         Catch ex As Exception
-            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " &  System.Reflection.MethodBase.GetCurrentMethod.Name)
+            MsgBox(ex.Message, MsgBoxStyle.Critical, Me.Name & " - " & System.Reflection.MethodBase.GetCurrentMethod.Name)
         End Try
 
     End Sub
@@ -1688,9 +1705,40 @@ Public Class Platby
     Private Sub Platby_Activated(sender As Object, e As EventArgs) Handles Me.Activated
 
         Cursor = Cursors.Default
-        Me.ButtonKonec.Select()
+        'Me.ButtonKonec.Select()
 
     End Sub
+
+    Private Sub DatumVystaveniTextBox_Validating(sender As Object, e As CancelEventArgs) Handles DatumVystaveniTextBox.Validating
+
+        If zobrazujeZpravu Then Return
+
+        Dim d As Date
+        If DatumVystaveniTextBox.Text.Trim() <> "" AndAlso DatumVystaveniTextBox.Text.Trim() <> "?" AndAlso Not JePlatneDatum(DatumVystaveniTextBox.Text, d) Then
+            e.Cancel = True
+            zobrazujeZpravu = True
+            Try
+                MessageBox.Show("Neplatné datum.", "Chyba", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Finally
+                zobrazujeZpravu = False
+            End Try
+        Else
+
+            Call SubSplatnostFaktury()
+
+        End If
+
+    End Sub
+
+    Private Function JePlatneDatum(text As String, ByRef datum As Date) As Boolean
+        text = text.Replace("/", ".")
+        Dim formaty() As String = {"d.M.yyyy", "dd.MM.yyyy", "d. M. yyyy", "d.M.yy"}
+        Return Date.TryParseExact(text.Trim(), formaty,
+                                  CultureInfo.GetCultureInfo("cs-CZ"),
+                                  DateTimeStyles.None, datum)
+    End Function
+
+
 
 
 End Class
