@@ -2238,6 +2238,7 @@ Public Class Objednavka
 
         strID_Objednavka = Me.IDTextBox.Text
         strID_Zakaznik = Me.ID_ZakaznikTextBox.Text
+        strJmenoZakaznika = Trim(Me.PrijmeniTextBox.Text & " " & Me.JmenoTextBox.Text)
 
         Call SubSaveObjednavka()
 

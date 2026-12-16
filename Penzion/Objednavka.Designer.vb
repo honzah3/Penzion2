@@ -996,7 +996,7 @@ Partial Class Objednavka
         Me.ButtonZakaznik.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ButtonZakaznik.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(224, Byte), Integer), CType(CType(192, Byte), Integer))
         Me.ButtonZakaznik.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonZakaznik.Location = New System.Drawing.Point(977, 123)
+        Me.ButtonZakaznik.Location = New System.Drawing.Point(957, 123)
         Me.ButtonZakaznik.Name = "ButtonZakaznik"
         Me.ButtonZakaznik.Size = New System.Drawing.Size(133, 67)
         Me.ButtonZakaznik.TabIndex = 90
@@ -1010,7 +1010,7 @@ Partial Class Objednavka
         Me.ButtonKonec.DialogResult = System.Windows.Forms.DialogResult.Cancel
         Me.ButtonKonec.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ButtonKonec.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.ButtonKonec.Location = New System.Drawing.Point(977, 632)
+        Me.ButtonKonec.Location = New System.Drawing.Point(957, 632)
         Me.ButtonKonec.Name = "ButtonKonec"
         Me.ButtonKonec.Size = New System.Drawing.Size(133, 67)
         Me.ButtonKonec.TabIndex = 98
@@ -1074,7 +1074,7 @@ Partial Class Objednavka
         Me.ButtonZruseniObjednavky.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ButtonZruseniObjednavky.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer))
         Me.ButtonZruseniObjednavky.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonZruseniObjednavky.Location = New System.Drawing.Point(977, 504)
+        Me.ButtonZruseniObjednavky.Location = New System.Drawing.Point(957, 504)
         Me.ButtonZruseniObjednavky.Name = "ButtonZruseniObjednavky"
         Me.ButtonZruseniObjednavky.Size = New System.Drawing.Size(133, 67)
         Me.ButtonZruseniObjednavky.TabIndex = 96
@@ -1205,7 +1205,7 @@ Partial Class Objednavka
         Me.ButtonObsazeniPokoju.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ButtonObsazeniPokoju.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(224, Byte), Integer), CType(CType(192, Byte), Integer))
         Me.ButtonObsazeniPokoju.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonObsazeniPokoju.Location = New System.Drawing.Point(977, 209)
+        Me.ButtonObsazeniPokoju.Location = New System.Drawing.Point(957, 209)
         Me.ButtonObsazeniPokoju.Name = "ButtonObsazeniPokoju"
         Me.ButtonObsazeniPokoju.Size = New System.Drawing.Size(133, 67)
         Me.ButtonObsazeniPokoju.TabIndex = 91
@@ -1233,7 +1233,7 @@ Partial Class Objednavka
         Me.ButtonPlatby.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ButtonPlatby.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(224, Byte), Integer), CType(CType(192, Byte), Integer))
         Me.ButtonPlatby.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonPlatby.Location = New System.Drawing.Point(977, 297)
+        Me.ButtonPlatby.Location = New System.Drawing.Point(957, 297)
         Me.ButtonPlatby.Name = "ButtonPlatby"
         Me.ButtonPlatby.Size = New System.Drawing.Size(133, 67)
         Me.ButtonPlatby.TabIndex = 92
@@ -1530,7 +1530,7 @@ Partial Class Objednavka
         Me.ButtonMail.BackColor = System.Drawing.Color.PowderBlue
         Me.ButtonMail.Enabled = False
         Me.ButtonMail.Location = New System.Drawing.Point(438, 411)
-        Me.ButtonMail.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ButtonMail.Margin = New System.Windows.Forms.Padding(2)
         Me.ButtonMail.Name = "ButtonMail"
         Me.ButtonMail.Size = New System.Drawing.Size(103, 49)
         Me.ButtonMail.TabIndex = 106
@@ -1541,7 +1541,7 @@ Partial Class Objednavka
         '
         Me.KontrolaPrekroceniPoctuLuzekCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblObjednavkaBindingSource, "KontrolaPrekroceniPoctuLuzek", True))
         Me.KontrolaPrekroceniPoctuLuzekCheckBox.Location = New System.Drawing.Point(795, 520)
-        Me.KontrolaPrekroceniPoctuLuzekCheckBox.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.KontrolaPrekroceniPoctuLuzekCheckBox.Margin = New System.Windows.Forms.Padding(2)
         Me.KontrolaPrekroceniPoctuLuzekCheckBox.Name = "KontrolaPrekroceniPoctuLuzekCheckBox"
         Me.KontrolaPrekroceniPoctuLuzekCheckBox.Size = New System.Drawing.Size(34, 16)
         Me.KontrolaPrekroceniPoctuLuzekCheckBox.TabIndex = 108
@@ -1564,7 +1564,7 @@ Partial Class Objednavka
         '
         Me.ZavaznePozadavekCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.TblObjednavkaBindingSource, "ZavaznePozadavek", True))
         Me.ZavaznePozadavekCheckBox.Location = New System.Drawing.Point(404, 477)
-        Me.ZavaznePozadavekCheckBox.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ZavaznePozadavekCheckBox.Margin = New System.Windows.Forms.Padding(2)
         Me.ZavaznePozadavekCheckBox.Name = "ZavaznePozadavekCheckBox"
         Me.ZavaznePozadavekCheckBox.Size = New System.Drawing.Size(35, 16)
         Me.ZavaznePozadavekCheckBox.TabIndex = 75
@@ -1575,7 +1575,7 @@ Partial Class Objednavka
         Me.ZavaznePozadavekDatumTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblObjednavkaBindingSource, "ZavaznePozadavekDatum", True, System.Windows.Forms.DataSourceUpdateMode.OnValidation, "0", "d"))
         Me.ZavaznePozadavekDatumTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ZavaznePozadavekDatumTextBox.Location = New System.Drawing.Point(237, 507)
-        Me.ZavaznePozadavekDatumTextBox.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ZavaznePozadavekDatumTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.ZavaznePozadavekDatumTextBox.Name = "ZavaznePozadavekDatumTextBox"
         Me.ZavaznePozadavekDatumTextBox.Size = New System.Drawing.Size(183, 23)
         Me.ZavaznePozadavekDatumTextBox.TabIndex = 77
@@ -1585,7 +1585,7 @@ Partial Class Objednavka
         Me.ZalohaZaplacenaDneTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.TblObjednavkaBindingSource, "ZalohaZaplacenaDne", True))
         Me.ZalohaZaplacenaDneTextBox.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
         Me.ZalohaZaplacenaDneTextBox.Location = New System.Drawing.Point(795, 409)
-        Me.ZalohaZaplacenaDneTextBox.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.ZalohaZaplacenaDneTextBox.Margin = New System.Windows.Forms.Padding(2)
         Me.ZalohaZaplacenaDneTextBox.Name = "ZalohaZaplacenaDneTextBox"
         Me.ZalohaZaplacenaDneTextBox.Size = New System.Drawing.Size(134, 23)
         Me.ZalohaZaplacenaDneTextBox.TabIndex = 113
@@ -1595,7 +1595,7 @@ Partial Class Objednavka
         Me.ButtonPrint.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.ButtonPrint.BackColor = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.ButtonPrint.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(238, Byte))
-        Me.ButtonPrint.Location = New System.Drawing.Point(977, 411)
+        Me.ButtonPrint.Location = New System.Drawing.Point(957, 411)
         Me.ButtonPrint.Name = "ButtonPrint"
         Me.ButtonPrint.Size = New System.Drawing.Size(133, 67)
         Me.ButtonPrint.TabIndex = 114

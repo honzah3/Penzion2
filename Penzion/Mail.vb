@@ -582,6 +582,10 @@ Public Class Mail
 
         ' Zápis do Logů
         Call subLog("AUTOMATICKY GENEROVANÝ MAIL     " & strCisloMailu & "     OD:  " & Me.TextBoxOd.Text & "     KOMU:  " & TextBoxKomu.Text, strObj, strZak)
+        If strID_Mailu = 5 Then
+            Call subLog("OBJEDNÁVKA     (" & strJmenoZakaznika & ")     zrušení objednávky", strObj, strZak)
+        End If
+
         Call subCopyToDiskGoogle()
 
         ' Zápis do Poznámky
