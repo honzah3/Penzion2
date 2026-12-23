@@ -12,7 +12,7 @@ Imports System.Runtime.InteropServices
 <Assembly: AssemblyDescription("Evidence zákazníků, objednávek, obsazení pokojů a plateb za ubytování")>
 <Assembly: AssemblyCompany("Penzion a restaurace Žlebská Lhotka")> 
 <Assembly: AssemblyProduct("Jan Hirsch")>
-<Assembly: AssemblyCopyright("Copyright © JH 2026")>
+<Assembly: AssemblyCopyright("Copyright © JH 2027")>
 <Assembly: AssemblyTrademark("")> 
 
 <Assembly: ComVisible(False)> 
